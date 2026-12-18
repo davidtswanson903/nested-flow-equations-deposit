@@ -1,0 +1,88 @@
+{
+ "working": "workings/newtonian_loop.py",
+ "passed": 6,
+ "failed": 0,
+ "seconds": 1.2,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/newtonian_loop.py": "4a12468463584ac83f5e2c5a59f9baadf0301e5a877e5f23513eb7d08d5b69eb"
+ },
+ "checks": [
+  {
+   "step": "step.loop.poisson",
+   "name": "scalar constraint",
+   "route": "first",
+   "label": "the scalar constraint of Einstein’s member on the held form, ½(R + K² − K:K) = κE with κ = 8πG/c⁴, has no terms below order 1/c², and at that order it is 2(∇²V − 4πGρ): Poisson’s equation",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.loop.poisson",
+   "name": "balance trace",
+   "route": "second",
+   "label": "the balance’s trace alone, at its leading order 1/c where ∂_tK drops out, 0 = −D²N + NR + κN(S/2 − 3E/2), is 3(∇²V − 4πGρ)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.loop.stress",
+   "name": "energy",
+   "route": "first",
+   "label": "E = ρc²(u^t e^{−U})² is free of τ for every τ spatial in the slice, exactly, and leads with ρc², so τ enters the scalar constraint, and Poisson’s equation from it, at no order",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.8
+  },
+  {
+   "step": "step.loop.stress",
+   "name": "balance",
+   "route": "second",
+   "label": "in the balance’s trace τ enters through S, whose terms in τ are tr τ at order 1, two orders of 1/c below E’s ρc²: it would move Poisson’s equation at relative order 1/c²",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.8
+  },
+  {
+   "step": "step.loop.closure",
+   "name": "pair",
+   "route": "first",
+   "label": "with ρ = m|ψ|², Poisson’s equation is ∇²V = 4πGm|ψ|², and m times Schrödinger’s equation in V, iλ∂_tψ = −(λ²/2)∇²ψ + Vψ with λ = ħ/m, is iħ∂_tψ = −(ħ²/2m)∇²ψ + mVψ: the Schrödinger–Newton pair",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.8
+  },
+  {
+   "step": "step.loop.closure",
+   "name": "green",
+   "route": "second",
+   "label": "the Schrödinger–Newton potential −Gm∫n(y)/|x − y| d³y solves ∇²V = 4πGm n: on the Gaussian n = e^{−r²}, from its shells, V = −Gmπ^{3/2}erf(r)/r and ∇²V = 4πGm e^{−r²}; and −Gm/r has flux 4πGm through every sphere",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.1
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.loop.poisson",
+   "step": "step.loop.poisson",
+   "file": "paper/displays/display.loop.poisson.tex",
+   "sha256": "2bddafea6c3d247816626b9d4fd44cdafd68449d86312f118078a0832c715356"
+  },
+  {
+   "key": "display.loop.scalar_order",
+   "step": "step.loop.poisson",
+   "file": "paper/displays/display.loop.scalar_order.tex",
+   "sha256": "2e7638d4ad068e87a36100cf0d407e18a55c9e74493f3de0c8d19fd79f138aa3"
+  },
+  {
+   "key": "display.loop.schrodinger_newton",
+   "step": "step.loop.closure",
+   "file": "paper/displays/display.loop.schrodinger_newton.tex",
+   "sha256": "4361710b28db83f4b2da78a8251f6a1d9c361bed34387c71146c3ff062b76afd"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "working": "workings/connection_selection.py",
+ "passed": 16,
+ "failed": 0,
+ "seconds": 53.0,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/connection_selection.py": "f040786b3dde56c188302373309770a441e575e0c3ae0011ce1d16c58278edbc"
+ },
+ "checks": [
+  {
+   "step": "step.maxwell.class",
+   "name": "count",
+   "route": "first",
+   "label": "on curved jets the linear candidates span four dimensions (∇_μ∇^νA^μ = ∇^ν∇_μA^μ + R^ν_μA^μ), the volume-form one vanishes, the quadratic ones span four and the cubic one one, all independent",
+   "pass": true,
+   "detail": "linear 4; quadratic 4; all 9",
+   "seconds": 15.3
+  },
+  {
+   "step": "step.maxwell.class",
+   "name": "evenness",
+   "route": "first",
+   "label": "under time reversal every linear term, the cubic one and ε^{νμαβ}A_μ∇_αA_β turn as the current does, and A^μ∇_μA^ν, A^ν∇_μA^μ and A_μ∇^νA^μ the other way: evenness removes those three",
+   "pass": true,
+   "detail": "removed 3",
+   "seconds": 15.3
+  },
+  {
+   "step": "step.maxwell.class",
+   "name": "contractions",
+   "route": "second",
+   "label": "counted apart, every contraction of the blocks to one free index: the linear ones span four dimensions, those with the volume form vanish, the quadratic ones span four and the cubic ones one, nine in all",
+   "pass": true,
+   "detail": "contractions 1284; linear 4; quadratic 4; cubic 1; all 9",
+   "seconds": 17.0
+  },
+  {
+   "step": "step.maxwell.class",
+   "name": "contractions_evenness",
+   "route": "second",
+   "label": "counted apart, under t → −t the linear and cubic contractions and the quadratic one with the volume form turn as the current does, and the quadratic ones without it the other way, spanning three: evenness removes three",
+   "pass": true,
+   "detail": "removed 3",
+   "seconds": 17.6
+  },
+  {
+   "step": "step.maxwell.class",
+   "name": "contractions_plant",
+   "route": "second",
+   "label": "the count tells a wrong curvature apart: without the first Bianchi identity the linear contractions span more than four",
+   "pass": true,
+   "detail": "planted linear 5",
+   "seconds": 18.1
+  },
+  {
+   "step": "step.maxwell.selection",
+   "name": "jets",
+   "route": "first",
+   "label": "the change under A → A + (1/k)∂ζ vanishes for every ζ and A only on the line of (□A^ν, ∇^ν∇_μA^μ, R^ν_μA^μ, RA^ν) = (1, −1, −1, 0) with every nonlinear term zero, which is ∇_μF^{μν}; without evenness the same",
+   "pass": true,
+   "detail": "null 1; without evenness null 1",
+   "seconds": 30.5
+  },
+  {
+   "step": "step.maxwell.selection",
+   "name": "held form",
+   "route": "second",
+   "label": "on the held form, for every U(t, x) and ζ, □∇^νζ − ∇^ν□ζ = R^ν_μ∇^μζ, computed whole, and ∇^ν□ζ, R^ν_μ∇^μζ and R∇^νζ are independent there: the linear terms change by (c₁ + c₂)∇^ν□ζ + (c₁ + c₃)R^ν_μ∇^μζ + c₄R∇^νζ, zero only at (1, −1, −1, 0)",
+   "pass": true,
+   "detail": "rank 3",
+   "seconds": 31.5
+  },
+  {
+   "step": "step.maxwell.charge",
+   "name": "identity",
+   "route": "first",
+   "label": "for every connection on a curved metric ∇_ν∇_μF^{μν} = 0, on random rational jets at a point",
+   "pass": true,
+   "detail": "",
+   "seconds": 52.4
+  },
+  {
+   "step": "step.maxwell.charge",
+   "name": "held form",
+   "route": "second",
+   "label": "on the held form, for every U and connection, (1/√−g)∂_ν(√−g ∇_μF^{μν}) = 0, computed whole",
+   "pass": true,
+   "detail": "",
+   "seconds": 52.6
+  },
+  {
+   "step": "step.maxwell.charge",
+   "name": "current",
+   "route": "first",
+   "label": "the current q n u^ν is conserved exactly when the charge’s coordinate density n_q = √−g n u^t obeys continuity, ∂_t n_q + ∂_i(n_q v^i) = 0",
+   "pass": true,
+   "detail": "",
+   "seconds": 52.6
+  },
+  {
+   "step": "step.maxwell.charge",
+   "name": "coulomb",
+   "route": "first",
+   "label": "the coupling fixes A_t = −φ, and the Coulomb limit, ∇²φ = −q n/ε₀, then fixes μ₀ in ∇_μF^{νμ} = μ₀ j^ν, the order this signature sets, at 1/(ε₀c²), the vacuum permeability",
+   "pass": true,
+   "detail": "",
+   "seconds": 52.7
+  },
+  {
+   "step": "step.maxwell.charge",
+   "name": "point charge",
+   "route": "second",
+   "label": "the same from a point charge’s flux through a sphere about it",
+   "pass": true,
+   "detail": "",
+   "seconds": 52.7
+  },
+  {
+   "step": "step.maxwell.gauss",
+   "name": "time component",
+   "route": "first",
+   "label": "on the held form’s metric with g̃ flat, for every U(t, x), the time component ∇_μF^{tμ} = μ₀ j^t is ∂_iΠ^i = q n_q with Π^i = √−g F^{ti}/(μ₀c) and n_q = √−g n u^t/c; with μ₀ as the Coulomb limit fixes it Π = ε₀e^{2U}E, and Π = ε₀E in flat space",
+   "pass": true,
+   "detail": "",
+   "seconds": 52.9
+  },
+  {
+   "step": "step.maxwell.gauss",
+   "name": "minkowski",
+   "route": "second",
+   "label": "in Minkowski space ∂_μF^{tμ}√−η/(μ₀c) = ∇·(ε₀E)",
+   "pass": true,
+   "detail": "",
+   "seconds": 52.9
+  },
+  {
+   "step": "step.maxwell.medium",
+   "name": "constitutive",
+   "route": "first",
+   "label": "on the held form’s metric with g̃ flat √−g F^{μν} gives D = ε₀εE and H = B/(μ_v μ) with ε = μ = e^{2U}",
+   "pass": true,
+   "detail": "",
+   "seconds": 52.9
+  },
+  {
+   "step": "step.maxwell.medium",
+   "name": "conformal",
+   "route": "second",
+   "label": "g = e^{2U}ĝ, and √−g g^{μα}g^{νβ} = √−ĝ ĝ^{μα}ĝ^{νβ} in four dimensions: Maxwell’s equations are ĝ’s, whose light moves at ce^{−2U}, an index e^{2U} with index² = εμ",
+   "pass": true,
+   "detail": "",
+   "seconds": 52.9
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.maxwell.class_terms",
+   "step": "step.maxwell.class",
+   "file": "paper/displays/display.maxwell.class_terms.tex",
+   "sha256": "9712c42f05874bdf449949b0f53c2c710498324c431151baa9778226f5836fa4"
+  },
+  {
+   "key": "display.maxwell.odd_terms",
+   "step": "step.maxwell.class",
+   "file": "paper/displays/display.maxwell.odd_terms.tex",
+   "sha256": "0b16b8f683e1d05082887c88116cbae4b0539d81d50ccbb1aa72c2ac081a8af8"
+  },
+  {
+   "key": "display.maxwell.selection",
+   "step": "step.maxwell.selection",
+   "file": "paper/displays/display.maxwell.selection.tex",
+   "sha256": "86f08d45f09d70811ab85c0db3cc83d91eb0eb3035910a9a998330df40df29e9"
+  },
+  {
+   "key": "display.maxwell.commutator",
+   "step": "step.maxwell.selection",
+   "file": "paper/displays/display.maxwell.commutator.tex",
+   "sha256": "f5e6bfad772549cc1682c6d968a3c1d54ef73bf09e912a9b27d8ff4abf68217f"
+  },
+  {
+   "key": "display.maxwell.coulomb",
+   "step": "step.maxwell.charge",
+   "file": "paper/displays/display.maxwell.coulomb.tex",
+   "sha256": "c5a3dd24cd6abe0b02aa511998136ebc234c48e68bbb32bf399e98d04e46affb"
+  },
+  {
+   "key": "display.maxwell.gauss",
+   "step": "step.maxwell.gauss",
+   "file": "paper/displays/display.maxwell.gauss.tex",
+   "sha256": "801d4277eb18d69967fe355bb9e874b9d75e048ac0f1e2da042558fe3846b512"
+  },
+  {
+   "key": "display.maxwell.medium",
+   "step": "step.maxwell.medium",
+   "file": "paper/displays/display.maxwell.medium.tex",
+   "sha256": "cb6b2084ea9311a7772220c959bb9b3bff363d9b05bf9af728503cadd7a552bf"
+  }
+ ]
+}

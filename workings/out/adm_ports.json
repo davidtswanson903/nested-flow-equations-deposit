@@ -1,0 +1,150 @@
+{
+ "working": "workings/adm_ports.py",
+ "passed": 15,
+ "failed": 0,
+ "seconds": 0.9,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/adm_ports.py": "da590c6bcc2117b9a6d7f33b3d7400b8dbd772d8624b22bce92efec96ceaf289"
+ },
+ "checks": [
+  {
+   "step": "step.adm_equations.einstein_member",
+   "name": "scalar",
+   "route": "first",
+   "label": "at the selected coefficients and ξ = 1, with κ = 8π, H − κE is half of Gourgoulhon’s R + K² − K_ij K^ij − 16πE, monomial by monomial",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.adm_equations.einstein_member",
+   "name": "balance",
+   "route": "first",
+   "label": "and the balance’s right side is Gourgoulhon’s, monomial by monomial",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.adm_equations.einstein_member",
+   "name": "only",
+   "route": "first",
+   "label": "the term-by-term equations have the selected member as their one solution",
+   "pass": true,
+   "detail": "[{alpha: 1, beta: -1, c1: 1, c2: -2, c3: 0, c4: 0, c5: 0, c6: 0, xi: 1}]",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.adm_equations.einstein_member",
+   "name": "strain",
+   "route": "first",
+   "label": "ℒ_β γ_ij = D_iβ_j + D_jβ_i for a general metric and shift, so Gourgoulhon’s extrinsic curvature is the class’s strain with b = β",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.adm_equations.einstein_member",
+   "name": "kasner_solution",
+   "route": "second",
+   "label": "kasner: its four-dimensional Einstein tensor, computed apart, is κT_μν",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.adm_equations.einstein_member",
+   "name": "dust_solution",
+   "route": "second",
+   "label": "dust: its four-dimensional Einstein tensor, computed apart, is κT_μν",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.adm_equations.einstein_member",
+   "name": "schwarzschild_solution",
+   "route": "second",
+   "label": "schwarzschild: its four-dimensional Einstein tensor, computed apart, is κT_μν",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.adm_equations.einstein_member",
+   "name": "meets",
+   "route": "second",
+   "label": "Kasner’s vacuum, the dust-filled cosmology and Schwarzschild’s static field each meet the selected member",
+   "pass": true,
+   "detail": "{'kasner': True, 'dust': True, 'schwarzschild': True}",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.adm_equations.einstein_member",
+   "name": "moved",
+   "route": "second",
+   "label": "a member with any one of α, β, c1 to c4 or ξ moved by one fails on one of them; c5 and c6 multiply D²N/N, zero in all three, and only the first route sets them",
+   "pass": true,
+   "detail": "{'alpha': True, 'beta': True, 'c1': True, 'c2': True, 'c3': True, 'c4': True, 'xi': True}",
+   "seconds": 0.5
+  },
+  {
+   "step": "step.river_model.shift",
+   "name": "normal",
+   "route": "first",
+   "label": "for every lapse, shift and metric, n^μ = (1/N, −b^i/N) lowers to n_μ = (−N, 0, 0, 0), which annihilates every tangent ∂_i of the slice, and n·n = −1",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.river_model.shift",
+   "name": "points",
+   "route": "first",
+   "label": "∂_t = N n + b^i∂_i: the slices’ points, at fixed x, move against the normal observers by b^i per unit of t, b^i/N per unit of their proper time",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.river_model.shift",
+   "name": "vacuum",
+   "route": "first",
+   "label": "with flat slices, unit lapse and b^i = √(2M/r) x^i/r, stationary, the selected member holds: H = 0, the balance, and D^j(K_ij − γ_ij K) = 0",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.7
+  },
+  {
+   "step": "step.river_model.shift",
+   "name": "schwarzschild",
+   "route": "first",
+   "label": "the time change dt = dt_S + √(2M/r)/(1 − 2M/r) dr carries −dt² + (dr + √(2M/r)dt)² to −(1 − 2M/r)dt_S² + dr²/(1 − 2M/r), the angular part r²dΩ² unchanged",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.7
+  },
+  {
+   "step": "step.river_model.shift",
+   "name": "fall",
+   "route": "first",
+   "label": "the normal observers have a_i = ∂_i ln N = 0, proper time t, dr/dτ = −√(2M/r), so (dr/dτ)² = 2M/r and their Schwarzschild energy (1 − 2M/r)dt_S/dτ is 1: a radial fall from rest at infinity",
+   "pass": true,
+   "detail": "E = 1 is rest at infinity",
+   "seconds": 0.7
+  },
+  {
+   "step": "step.river_model.shift",
+   "name": "ricci",
+   "route": "second",
+   "label": "the four-dimensional Ricci tensor of ds² = −dt² + (dr + √(2M/r)dt)² + r²dΩ², computed apart, vanishes",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.9
+  }
+ ],
+ "displays": []
+}

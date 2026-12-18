@@ -1,0 +1,60 @@
+{
+ "working": "workings/drifts_direct.py",
+ "passed": 5,
+ "failed": 0,
+ "seconds": 1.0,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/drifts_direct.py": "080fd593b634fd7e6d27333595404f33492ad096b0cf8871bb913005c3e65a37"
+ },
+ "checks": [
+  {
+   "step": "step.static_pair.drifts",
+   "name": "line",
+   "route": "second",
+   "label": "in one dimension, with the pair put in for ∂_τη and ∂_τη*, n = ηη* obeys the forward equation at b₊ = λη′/η and the backward one at b₋ = −λη*′/η*, and the drifts’ half difference and half sum are (λ/2)n′/n and (λ/2)(η′/η − η*′/η*)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.static_pair.drifts",
+   "name": "space",
+   "route": "second",
+   "label": "the same in three dimensions, component by component in x, y and z",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.static_pair.euclidean_law",
+   "name": "line",
+   "route": "second",
+   "label": "in one dimension, with the pair put in, ∂_τb₊ + b₊b₊′ + (λ/2)b₊″ = V′ and ∂_τb₋ + b₋b₋′ − (λ/2)b₋″ = V′",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.static_pair.euclidean_law",
+   "name": "space",
+   "route": "second",
+   "label": "in three dimensions, each component of D₊b₊ and of D₋b₋ is the matching component of ∇V",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.static_pair.drag",
+   "name": "line",
+   "route": "second",
+   "label": "in one dimension with V = x⁴, the drift −μV′ and n = e^{−μV/λ}φ give λ∂_τφ = (λ²/2)φ″ − V_μφ with V_μ = (μ²/2)V′² − (λμ/2)V″, and the two-ended drift λφ̃′/φ̃ accelerates at V_μ′, which differs from V′ = 4x³ at every μ",
+   "pass": true,
+   "detail": "acceleration minus V′: -12*lambda*mu*x + 48*mu**2*x**5 - 4*x**3",
+   "seconds": 0.9
+  }
+ ],
+ "displays": []
+}

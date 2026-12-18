@@ -1,0 +1,166 @@
+{
+ "working": "workings/class_fields.py",
+ "passed": 14,
+ "failed": 0,
+ "seconds": 31.0,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/class_fields.py": "bfdcd0afb8fc6926a4e05ceab0648d9e6b0f1b8fd68201052ced1a07112b3407"
+ },
+ "checks": [
+  {
+   "step": "step.completeness.blocks",
+   "name": "time reversal",
+   "route": "first",
+   "label": "under t → −t (b → −b) K, D_kK_ij, ν and D_iν change sign and a_i, D_ia_j, R_ij and ν̇ do not, on random rational data at a point",
+   "pass": true,
+   "detail": "",
+   "seconds": 4.8
+  },
+  {
+   "step": "step.completeness.blocks",
+   "name": "weights",
+   "route": "first",
+   "label": "under a change of the unit of length by λ each block scales as λ to minus its weight: one for K, a and ν, two for D_kK_ij, D_ia_j, R_ij, D_iν and ν̇",
+   "pass": true,
+   "detail": "λ 3/2",
+   "seconds": 4.8
+  },
+  {
+   "step": "step.completeness.blocks",
+   "name": "three dimensions",
+   "route": "first",
+   "label": "in three dimensions the curvature is its Ricci tensor’s: the identity holds on a random rational metric at a point, and its Ricci tensor agrees with adm.py’s",
+   "pass": true,
+   "detail": "",
+   "seconds": 5.9
+  },
+  {
+   "step": "step.completeness.blocks",
+   "name": "conformally flat",
+   "route": "second",
+   "label": "the identity holds on e^{2U}δ for every U, computed whole",
+   "pass": true,
+   "detail": "",
+   "seconds": 6.1
+  },
+  {
+   "step": "step.completeness.blocks",
+   "name": "flat slicings",
+   "route": "second",
+   "label": "on a flat slicing, its embedding’s fields: χ → −χ changes the sign of K, D_kK_ij, ν and D_iν alone, and χ → λχ(x/λ) scales each block as λ to minus its weight",
+   "pass": true,
+   "detail": "",
+   "seconds": 8.6
+  },
+  {
+   "step": "step.completeness.flat",
+   "name": "einstein",
+   "route": "first",
+   "label": "Einstein’s member solves every flat slicing used: its scalar constraint, balance and momentum constraint vanish at each point",
+   "pass": true,
+   "detail": "slicings 10",
+   "seconds": 25.9
+  },
+  {
+   "step": "step.completeness.flat",
+   "name": "null spaces",
+   "route": "first",
+   "label": "on flat slicings the only deviations from Einstein’s member that vanish are R + K² − K:K in the scalar constraint; R_ij + KK_ij − K_ikK^k_j, γ_ij(R + K² − K:K) and the symmetrized εDK in the balance; D^jK_ij − D_iK in the momentum constraint: every term with ν, every lapse term and εaK is removed",
+   "pass": true,
+   "detail": "scalar terms 8 rank 7 null 1; balance terms 16 rank 13 null 3; momentum terms 6 rank 5 null 1",
+   "seconds": 25.9
+  },
+  {
+   "step": "step.completeness.flat",
+   "name": "embedding",
+   "route": "second",
+   "label": "the same null spaces from the embedding’s fields, and the same values term by term",
+   "pass": true,
+   "detail": "",
+   "seconds": 25.9
+  },
+  {
+   "step": "step.completeness.static",
+   "name": "area coordinates",
+   "route": "first",
+   "label": "on the member at ξ = 1 in area coordinates R = 0 and R_ij = D_iD_jN/N ≠ 0, so the static equations hold only at q_B = 1, for every q_H and s",
+   "pass": true,
+   "detail": "",
+   "seconds": 26.1
+  },
+  {
+   "step": "step.completeness.static",
+   "name": "isotropic",
+   "route": "second",
+   "label": "the same in isotropic Cartesian coordinates, at two points",
+   "pass": true,
+   "detail": "",
+   "seconds": 28.8
+  },
+  {
+   "step": "step.completeness.content",
+   "name": "shifted source",
+   "route": "first",
+   "label": "with q_H, q_M and s the member is Einstein’s with the source E/q_H, J/q_M and S_ij + (E′ − E + 4sE′)γ_ij, E′ = E/q_H",
+   "pass": true,
+   "detail": "",
+   "seconds": 28.8
+  },
+  {
+   "step": "step.completeness.content",
+   "name": "substituted",
+   "route": "second",
+   "label": "the claimed source substituted back gives the member’s balance term for term, and its trace",
+   "pass": true,
+   "detail": "",
+   "seconds": 28.8
+  },
+  {
+   "step": "step.completeness.content",
+   "name": "flow",
+   "route": "first",
+   "label": "the shifted source’s divergence, at first order in the content and leading order in 1/c, vanishes with the flow’s equation for every flow only at q_H = q_M = 1 and s = 0",
+   "pass": true,
+   "detail": "42 coefficient equations",
+   "seconds": 29.0
+  },
+  {
+   "step": "step.completeness.content",
+   "name": "covariant",
+   "route": "second",
+   "label": "the same from the source built covariantly, exactly, and expanded in 1/c",
+   "pass": true,
+   "detail": "54 coefficient equations",
+   "seconds": 31.0
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.completeness.flat_null",
+   "step": "step.completeness.flat",
+   "file": "paper/displays/display.completeness.flat_null.tex",
+   "sha256": "fae8ef12c3c6d99a197d0c3ddc0d9641f59d623ae29a6a8e3964c62f28367da9"
+  },
+  {
+   "key": "display.completeness.static_fixed",
+   "step": "step.completeness.static",
+   "file": "paper/displays/display.completeness.static_fixed.tex",
+   "sha256": "8bfdc1b20147b08c882e6df0168e014c91f71d9e030ece4111af28e0b23c3b7b"
+  },
+  {
+   "key": "display.completeness.source",
+   "step": "step.completeness.content",
+   "file": "paper/displays/display.completeness.source.tex",
+   "sha256": "ca6333d07900e06da46daa4ac5d4981da9a71af411080c5e2796515efde348de"
+  },
+  {
+   "key": "display.completeness.content_values",
+   "step": "step.completeness.content",
+   "file": "paper/displays/display.completeness.content_values.tex",
+   "sha256": "af84b72b7f22a4ee8c2bb15675ad0ff9528748c4b37ed505575fbff1865f0763"
+  }
+ ]
+}

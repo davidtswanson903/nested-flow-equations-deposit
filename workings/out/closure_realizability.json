@@ -1,0 +1,213 @@
+{
+ "working": "workings/closure_realizability.py",
+ "passed": 22,
+ "failed": 0,
+ "seconds": 4.2,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/closure_realizability.py": "f8b8aaddb511c9a6e4a5760c15517c8f9d26f85c3714c12096c829d77abd1ed9"
+ },
+ "checks": [
+  {
+   "step": "step.flow_beneath.realizability",
+   "name": "minimum",
+   "route": "first",
+   "label": "where n > 0 has a minimum (∇n = 0, Hessian H), τ_c = −(λ²/4)(tr H) I: its first term vanishes, so τ_c is negative definite wherever ∇²n = tr H > 0",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.flow_beneath.realizability",
+   "name": "cosine",
+   "route": "first",
+   "label": "on n₀(1 + εΣcos kxᵢ) at its minimum xᵢ = π/k: n = n₀(1 − 3ε), ∇n = 0, and τ_c = −(3/4)λ²εk²n₀ I",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.flow_beneath.realizability",
+   "name": "cosine_numeric",
+   "route": "second",
+   "label": "the same density at n₀ = 2, ε = 0.2, k = 1.3, λ = 0.7, differentiated numerically at its minimum: τ_c’s three eigenvalues each −(3/4)λ²εk²n₀ within 10⁻¹⁵, negative",
+   "pass": true,
+   "detail": "eigenvalues -0.248430000000 (three), −(3/4)λ²εk²n₀ = -0.248430000000",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.flow_beneath.osmotic_split",
+   "name": "first_term",
+   "route": "first",
+   "label": "τ_c = n u u − (λ²/4)I∇²n with u = (λ/2)∇ln n, for every positive n(x, y, z)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.flow_beneath.osmotic_split",
+   "name": "drifts",
+   "route": "first",
+   "label": "the two ends’ drifts v + u and v − u at equal weights have mean v and covariance u u, so n u u is τ_c’s first term",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.flow_beneath.osmotic_split",
+   "name": "isotropic",
+   "route": "first",
+   "label": "the isotropic part’s force, −∇·(−(λ²/4)I∇²n), is (λ/2)∇²(n u), the diffusion at λ/2 of the osmotic current n u = (λ/2)∇n",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.flow_beneath.osmotic_split",
+   "name": "divergence",
+   "route": "first",
+   "label": "∇·τ_c = n∇Q with Q = −(λ²/2)∇²√n/√n, for every positive n",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.flow_beneath.osmotic_split",
+   "name": "explicit",
+   "route": "second",
+   "label": "on n = e^(−(x² + 2y² + 3z²)/4)(2 + sin(x + yz)) at λ = 3/5, at two rational points: the split of τ_c and the isotropic part’s force agree within 10⁻³⁵",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.5
+  },
+  {
+   "step": "step.filter_closure.one_dimension",
+   "name": "constant",
+   "route": "first",
+   "label": "in one dimension a divergence-free stress, dσ/dx = 0, is a constant",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.5
+  },
+  {
+   "step": "step.filter_closure.one_dimension",
+   "name": "below_c",
+   "route": "first",
+   "label": "a flow beneath whose speeds wᵢ lie within ±c, at weights pᵢ ≥ 0 summing to 1, has stress per unit density Σpᵢ(wᵢ − v)², at least 0, and c² minus it is Σpᵢ(c − wᵢ)(c + wᵢ) + v², at least 0: its stress lies between 0 and c²n, so it vanishes where n does",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.5
+  },
+  {
+   "step": "step.filter_closure.one_dimension",
+   "name": "closure",
+   "route": "first",
+   "label": "in one dimension dτ_c/dx = n dQ/dx, Q = −(λ²/2)ψ’’/ψ with √n = ψ",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.7
+  },
+  {
+   "step": "step.filter_closure.one_dimension",
+   "name": "midpoint",
+   "route": "first",
+   "label": "two packets in phase, ψ = e^(−(x−a)²) + e^(−(x+a)²): at x = 0, n’ = 0, n’’ = 16(2a² − 1)e^(−2a²) and τ_c = −4λ²(2a² − 1)e^(−2a²), negative wherever 2a² > 1, where n(0) is a positive minimum",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.8
+  },
+  {
+   "step": "step.filter_closure.one_dimension",
+   "name": "tails",
+   "route": "first",
+   "label": "τ_c/n → λ² as |x| → ∞, so τ_c vanishes with n far out and the constant is zero",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.0
+  },
+  {
+   "step": "step.filter_closure.one_dimension",
+   "name": "node",
+   "route": "first",
+   "label": "at a node τ_c need not vanish: n = x²e^(−x²) gives τ_c → λ²/2 at x = 0, where n = 0",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.1
+  },
+  {
+   "step": "step.filter_closure.one_dimension",
+   "name": "numeric",
+   "route": "second",
+   "label": "at a = 1 and λ = 1, numerically: τ_c(0) = −4e⁻² = −0.5413411329…, n’’(0) > 0, τ_c/n at x = 4, 6 and 8 within 10⁻⁵ of 1, and the node’s τ_c near x = 0 within 10⁻⁶ of 1/2",
+   "pass": true,
+   "detail": "τ_c(0) = -0.5413411329; τ_c/n at 4, 6, 8: 0.9999991, 1.0, 1.0",
+   "seconds": 2.1
+  },
+  {
+   "step": "step.filter_closure.convex_test",
+   "name": "one_dimension",
+   "route": "first",
+   "label": "in one dimension d²|x − x₀|/dx² = 2δ(x − x₀), so the test of τ is 2τ(x₀), negative at the two packets’ midpoint",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.1
+  },
+  {
+   "step": "step.filter_closure.convex_test",
+   "name": "hessian",
+   "route": "first",
+   "label": "in three dimensions ∇∇|x| = (I − r̂r̂)/r, whose eigenvalues are 0, 1/r and 1/r, and I:(I − r̂r̂) = 2",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.1
+  },
+  {
+   "step": "step.filter_closure.convex_test",
+   "name": "positive",
+   "route": "first",
+   "label": "for unit e and r̂, (I − r̂r̂):(ee) = 1 − (e·r̂)², between 0 and 1: so a positive semidefinite τ = Σ wᵢeᵢeᵢ, wᵢ ≥ 0, has τ:(I − r̂r̂)/r ≥ 0 at every point, and its test is at least zero",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.2
+  },
+  {
+   "step": "step.filter_closure.convex_test",
+   "name": "green",
+   "route": "first",
+   "label": "∫∇²n/|x − x₀| d³x = −4πn(x₀): on n = e^(−|x − x₀|²) the integral is −4π, so τ_c’s isotropic part tests to −(λ²/2)(−4πn(x₀)) = 2πλ²n(x₀)",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.3
+  },
+  {
+   "step": "step.filter_closure.convex_test",
+   "name": "value",
+   "route": "first",
+   "label": "τ_c:(I − r̂r̂)/r = (λ²/4)[(|∇n|² − (r̂·∇n)²)/n − 2∇²n]/r, the first term at least 0, so τ_c’s test is at least 2πλ²n(x₀) > 0",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.4
+  },
+  {
+   "step": "step.filter_closure.convex_test",
+   "name": "through_divergence",
+   "route": "first",
+   "label": "σ:∇∇φ = ∇·(σ∇φ) − (∇·σ)·∇φ for every symmetric σ and every φ, so a divergence-free σ that decays fast tests to zero, the small sphere round x₀ adding nothing as its area r² → 0 while σ∇φ stays bounded: the test sees τ only through ∇·τ. σ = I∇²f − ∇∇f is one such stress for every f",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.4
+  },
+  {
+   "step": "step.filter_closure.convex_test",
+   "name": "quadrature",
+   "route": "second",
+   "label": "on n = A², A two anisotropic packets, λ = 1, at x₀ = 0 and (0.4, −0.3, 0.2), by Gauss–Legendre quadrature in r and cos θ: the isotropic part’s test equals 2πn(x₀) within 10⁻⁸, the first term’s is positive, and a divergence-free σ = I∇²f − ∇∇f tests to zero against its scale",
+   "pass": true,
+   "detail": "x₀ = (0.0, 0.0, 0.0): test 5.092247, first term 2.647835, isotropic 2.444411, 2πn(x₀) 2.444411, σ’s test 1.3e-14; x₀ = (0.4, -0.3, 0.2): test 5.825200, first term 2.612297, isotropic 3.212903, 2πn(x₀) 3.212903, σ’s test 1.1e-14",
+   "seconds": 4.1
+  }
+ ],
+ "displays": []
+}

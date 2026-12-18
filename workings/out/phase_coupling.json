@@ -1,0 +1,67 @@
+{
+ "working": "workings/phase_coupling.py",
+ "passed": 5,
+ "failed": 0,
+ "seconds": 0.6,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/phase_coupling.py": "3da81ba33a4418262d035825f5ada846912cdc55b8ebe959bdd3af7d6b151171"
+ },
+ "checks": [
+  {
+   "step": "step.maxwell.coupling",
+   "name": "depth",
+   "route": "first",
+   "label": "Schrödinger’s equation on the depth keeps its form under ψ → e^{iχ}ψ with a → a + ∇χ, for every χ(x), its residual multiplied by e^{iχ}",
+   "pass": true,
+   "detail": "terms left 0",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.maxwell.coupling",
+   "name": "whole change",
+   "route": "first",
+   "label": "with the connection’s time part and ζ(t, x), the residual under ψ → e^{iζ}ψ and A_μ → A_μ + (mλ/q)∂_μζ is e^{iζ} times the residual",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.maxwell.coupling",
+   "name": "no connection",
+   "route": "first",
+   "label": "without a connection the residual changes by e^{iζ}(−λ∂_tζ ψ + iλ²∇ζ·∇ψ + (iλ²/2)∇²ζ ψ − (λ²/2)|∇ζ|²ψ): the coefficient of ∇ψ is iλ²∇ζ, so the change vanishes for every ψ only where ∇ζ = 0, and then it is −λζ′(t)e^{iζ}ψ, zero only for constant ζ",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.maxwell.coupling",
+   "name": "madelung",
+   "route": "second",
+   "label": "continuity and Hamilton and Jacobi’s equation keep their form under S → S + λζ with A_μ → A_μ + (mλ/q)∂_μζ, for every ζ(t, x)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.5
+  },
+  {
+   "step": "step.maxwell.coupling",
+   "name": "madelung without",
+   "route": "second",
+   "label": "without a connection continuity changes by λ∇·(n∇ζ), whose coefficient of ∇n is λ∇ζ, and Hamilton and Jacobi’s by λ(∂_tζ + ∇S·∇ζ + (λ/2)|∇ζ|²): zero for every n and S only for constant ζ",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.maxwell.no_connection",
+   "step": "step.maxwell.coupling",
+   "file": "paper/displays/display.maxwell.no_connection.tex",
+   "sha256": "86fc2ee535d40db399e4bfbb885b931ca0ea86637bf5adbc3fecfdc51b278858"
+  }
+ ]
+}

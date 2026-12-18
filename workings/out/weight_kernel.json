@@ -1,0 +1,105 @@
+{
+ "working": "workings/weight_kernel.py",
+ "passed": 10,
+ "failed": 0,
+ "seconds": 3.4,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/weight_kernel.py": "e9bf55c51c0aed7b5ca4c4b55985f78b5097779d47758ff3cd7623aac4094acb"
+ },
+ "checks": [
+  {
+   "step": "step.weight_limit.expansion",
+   "name": "converges",
+   "route": "second",
+   "label": "evaluated exactly at c = 10·2^k, c² times μd’s difference from its first three terms converges at rate c⁻² (successive differences shrinking fourfold) to εV²/2 − 3V|Δ|²/(2ε) − |Δ|⁴/(8ε³) at ε = 2, |Δ| = 1, V = 1/3, λ = 1",
+   "pass": true,
+   "detail": "limit -0.154513888887; stated -0.154513888889; last ratio 3.99992",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.weight_limit.expansion",
+   "name": "upper_end",
+   "route": "second",
+   "label": "at fixed c and V = c²/100 the step’s normalization agrees with e^{−c²ε/λ}(2πλε)^{3/2}e^{−εV/λ} within a tenth in its logarithm at ε = 100λ/c², and departs from it by e^{−εV²/(2λc²)} at ε = 10⁶λ/c², beyond λc²/V²",
+   "pass": true,
+   "detail": "log departure 0.0584552 at 100; -50.122082 at 10^6",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.weight_limit.wiener",
+   "name": "closed_form",
+   "route": "second",
+   "label": "a third route: the quadrature’s normalization and variance agree with the Bessel closed forms (DLMF 10.32.8, 10.29.4) within 10⁻²⁵ at every step",
+   "pass": true,
+   "detail": "largest relative difference 4.63e-38",
+   "seconds": 1.0
+  },
+  {
+   "step": "step.weight_limit.wiener",
+   "name": "falls",
+   "route": "second",
+   "label": "the relative difference of the variance from λε falls as λ/(c²ε): tenfold per decade, ε times it tending to the Bessel coefficient a₁(3) − a₁(2) and the next order to its own",
+   "pass": true,
+   "detail": "ε·difference 3.3704412 at 1; ε·difference 2.6698894 at 10; ε·difference 2.5185636 at 100; ε·difference 2.5018731 at 1000; ε·difference 2.5001875 at 10000; coefficients 5/2, 15/8",
+   "seconds": 1.1
+  },
+  {
+   "step": "step.weight_limit.wiener",
+   "name": "compton",
+   "route": "second",
+   "label": "at the Compton time ε = λ/c² the variance is several times λε: the limit holds only above it",
+   "pass": true,
+   "detail": "variance over λε 4.37044 at 1",
+   "seconds": 1.1
+  },
+  {
+   "step": "step.weight_limit.feynman_kac",
+   "name": "closed_form",
+   "route": "second",
+   "label": "a third route: the normalization by quadrature agrees with 4πε²e^{−5U}K₂(εe^{−U}) within 10⁻²⁵ at every step and depth",
+   "pass": true,
+   "detail": "largest relative difference 4.64e-38",
+   "seconds": 2.3
+  },
+  {
+   "step": "step.weight_limit.feynman_kac",
+   "name": "falls",
+   "route": "second",
+   "label": "at fixed φ = εV/λ of either sign and zero the normalization’s relative departure from e^{−c²ε/λ}(2πλε)^{3/2}e^{−εV/λ} falls as λ/(c²ε), tenfold per decade, ε times it tending to the coefficient of the Bessel functions’ large-argument expansion",
+   "pass": true,
+   "detail": "φ = 0: ε·departure 1.875082 at 10000, coefficient 15/8; φ = 1/2: ε·departure 4.0006105 at 10000, coefficient 4; φ = -1/2: ε·departure -0.49998542 at 10000, coefficient -1/2",
+   "seconds": 2.3
+  },
+  {
+   "step": "step.weight_limit.diffusivity",
+   "name": "coordinates",
+   "route": "second",
+   "label": "at constant U = −3/10 and 1/5 the variance over e^{−3U}λε tends to one as λ/(c²ε), hundredfold over two decades",
+   "pass": true,
+   "detail": "U = -0.3: 0.0186226 at 100, 0.000185215 at 10000; U = 0.2: 0.0308114 at 100, 0.000305379 at 10000",
+   "seconds": 3.3
+  },
+  {
+   "step": "step.weight_limit.diffusivity",
+   "name": "proper",
+   "route": "second",
+   "label": "in proper length and proper time the variance per unit proper time is the one at U = 0 at the proper step e^{−U}ε, by two separate quadratures, within 10⁻²⁵",
+   "pass": true,
+   "detail": "largest difference 2.3e-41",
+   "seconds": 3.3
+  },
+  {
+   "step": "step.weight_limit.diffusivity",
+   "name": "not_e_U",
+   "route": "second",
+   "label": "the variance over e^{U}λε stays away from one at both depths",
+   "pass": true,
+   "detail": "U = -0.3: 2.32073; U = 0.2: -0.550534",
+   "seconds": 3.3
+  }
+ ],
+ "displays": []
+}

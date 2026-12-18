@@ -1,0 +1,244 @@
+{
+ "working": "workings/theorem1_lapse.py",
+ "passed": 19,
+ "failed": 0,
+ "seconds": 56.6,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/theorem1_lapse.py": "eb17dc002760eae7a27b121cd14bd18f038ace4575f714df76b2e94ce5cd21f4"
+ },
+ "checks": [
+  {
+   "step": "step.static_sector.held_form",
+   "name": "acceleration_symbolic",
+   "route": "first",
+   "label": "a_i = −∂_iU and D_ia_j = −∇̃_i∇̃_jU + 2∂_iU∂_jU − g̃_ij|∇̃U|² (symbolic jets, g̃(p) = δ)",
+   "pass": true,
+   "detail": "",
+   "seconds": 3.9
+  },
+  {
+   "step": "step.static_sector.held_form",
+   "name": "traces_symbolic",
+   "route": "first",
+   "label": "a·a = e^(−2U)|∇̃U|², D·a = −e^(−2U)(Δ̃U + |∇̃U|²), R = e^(−2U)(R̃ − 2|∇̃U|² − 4Δ̃U) (symbolic jets, g̃(p) = δ)",
+   "pass": true,
+   "detail": "",
+   "seconds": 3.9
+  },
+  {
+   "step": "step.static_sector.held_form",
+   "name": "balance_symbolic",
+   "route": "first",
+   "label": "the static balance takes its held form for every ℓ (symbolic jets, g̃(p) = δ)",
+   "pass": true,
+   "detail": "",
+   "seconds": 4.1
+  },
+  {
+   "step": "step.static_sector.held_form",
+   "name": "scalar_symbolic",
+   "route": "first",
+   "label": "the static scalar constraint takes its held form for every ℓ (symbolic jets, g̃(p) = δ)",
+   "pass": true,
+   "detail": "",
+   "seconds": 4.1
+  },
+  {
+   "step": "step.static_sector.held_form",
+   "name": "acceleration_random",
+   "route": "first",
+   "label": "a_i = −∂_iU and D_ia_j = −∇̃_i∇̃_jU + 2∂_iU∂_jU − g̃_ij|∇̃U|² (random rational jets)",
+   "pass": true,
+   "detail": "",
+   "seconds": 4.6
+  },
+  {
+   "step": "step.static_sector.held_form",
+   "name": "traces_random",
+   "route": "first",
+   "label": "a·a = e^(−2U)|∇̃U|², D·a = −e^(−2U)(Δ̃U + |∇̃U|²), R = e^(−2U)(R̃ − 2|∇̃U|² − 4Δ̃U) (random rational jets)",
+   "pass": true,
+   "detail": "",
+   "seconds": 4.6
+  },
+  {
+   "step": "step.static_sector.held_form",
+   "name": "balance_random",
+   "route": "first",
+   "label": "the static balance takes its held form for every ℓ (random rational jets)",
+   "pass": true,
+   "detail": "",
+   "seconds": 4.7
+  },
+  {
+   "step": "step.static_sector.held_form",
+   "name": "scalar_random",
+   "route": "first",
+   "label": "the static scalar constraint takes its held form for every ℓ (random rational jets)",
+   "pass": true,
+   "detail": "",
+   "seconds": 4.7
+  },
+  {
+   "step": "step.static_sector.held_form",
+   "name": "member",
+   "route": "second",
+   "label": "the held forms hold on the member’s fields, computed whole, for every U(r)",
+   "pass": true,
+   "detail": "",
+   "seconds": 5.0
+  },
+  {
+   "step": "step.static_sector.lapse_terms",
+   "name": "member",
+   "route": "first",
+   "label": "the member solves the static equations for every r and θ only if ℓ2 = 0, ℓ3 = ℓ4, ℓ1 = 2(1 − ξ) and ℓ5 − ℓ6 = 1 − ξ, two lapse terms left free",
+   "pass": true,
+   "detail": "18 equations, rank 4",
+   "seconds": 5.4
+  },
+  {
+   "step": "step.static_sector.bend_family",
+   "name": "forms",
+   "route": "first",
+   "label": "with ξ’s term, c5 γ_ij D²N and c6 D²N/N the static equations are N(R̃_ij − 2ξ ∂_iU∂_jU − (1 + c5) g̃_ij Δ̃U) and e^(−2U)(½R̃ − ξ|∇̃U|² − (2 + c6)Δ̃U)",
+   "pass": true,
+   "detail": "",
+   "seconds": 5.4
+  },
+  {
+   "step": "step.static_sector.bend_family",
+   "name": "reduced",
+   "route": "first",
+   "label": "where the static balance vanishes, the scalar constraint is ((3c5 − 1)/2 − c6) e^(−2U) Δ̃U, so it forces Δ̃U = 0, and then R̃_ij = 2ξ ∂_iU∂_jU, whenever c6 ≠ (3c5 − 1)/2",
+   "pass": true,
+   "detail": "",
+   "seconds": 5.4
+  },
+  {
+   "step": "step.static_sector.bend_family",
+   "name": "member",
+   "route": "second",
+   "label": "the member solves both static equations for every ξ, c5 and c6, computed whole",
+   "pass": true,
+   "detail": "",
+   "seconds": 5.7
+  },
+  {
+   "step": "step.selection.flat.lapse",
+   "name": "acceleration",
+   "route": "first",
+   "label": "at p, a = 0, D_ia_j = h² and D·a = h:h",
+   "pass": true,
+   "detail": "",
+   "seconds": 10.3
+  },
+  {
+   "step": "step.selection.flat.lapse",
+   "name": "residuals",
+   "route": "first",
+   "label": "at p the residuals are the stated ones with c2 + ℓ2, c4 + ℓ4 and β + 2ℓ6, free of ℓ1, ℓ3 and ℓ5",
+   "pass": true,
+   "detail": "",
+   "seconds": 10.3
+  },
+  {
+   "step": "step.selection.flat.generic",
+   "name": "twelve",
+   "route": "first",
+   "label": "where ∇χ ≠ 0 the residuals vanish only at Einstein’s coefficients with every ℓ = 0",
+   "pass": true,
+   "detail": "5 slicings, v0 = [(-4/13, 4/13, -4/13), (1/2, -1/2, 1/2), (-4/5, 2/5, 1/5), (-5/14, 1/14, -1/14), (-1/5, -2/5, -4/5)]",
+   "seconds": 26.2
+  },
+  {
+   "step": "step.selection.flat.generic",
+   "name": "class",
+   "route": "first",
+   "label": "with the static sector’s lapse terms, they vanish only at ξ = 1 and (α, β, c1, …, c6) = (1, −1, 1, −2, 0, 0, 0, 0)",
+   "pass": true,
+   "detail": "",
+   "seconds": 26.2
+  },
+  {
+   "step": "step.selection.flat.lapse",
+   "name": "rank",
+   "route": "second",
+   "label": "at points where ∇χ = 0 the residuals fix 6 of the 12 coefficients’ directions",
+   "pass": true,
+   "detail": "rank 6",
+   "seconds": 40.4,
+   "values": {
+    "rank.flat_point": 6
+   }
+  },
+  {
+   "step": "step.selection.flat.generic",
+   "name": "irrational",
+   "route": "second",
+   "label": "at a point where N = 12/√83 the coefficient system has rank 12 over Q(√83)",
+   "pass": true,
+   "detail": "rank 12",
+   "seconds": 56.6
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.static_sector.lapse_balance",
+   "step": "step.static_sector.held_form",
+   "file": "paper/displays/display.static_sector.lapse_balance.tex",
+   "sha256": "df1a01e4325282db63e99e9b67380453458b4d01e0a61f6ec8bed5f5368a3310"
+  },
+  {
+   "key": "display.static_sector.lapse_scalar",
+   "step": "step.static_sector.held_form",
+   "file": "paper/displays/display.static_sector.lapse_scalar.tex",
+   "sha256": "baddd6ab47b9c8612c0fe85f52ceef74faea41d44c80fd21481721de899e9331"
+  },
+  {
+   "key": "display.static_sector.lapse_fixed",
+   "step": "step.static_sector.lapse_terms",
+   "file": "paper/displays/display.static_sector.lapse_fixed.tex",
+   "sha256": "a4dbf743f54065ff0ad2f98b4a3381afd29dfda08e9a7dd8e09118365449632b"
+  },
+  {
+   "key": "display.static_sector.balance",
+   "step": "step.static_sector.bend_family",
+   "file": "paper/displays/display.static_sector.balance.tex",
+   "sha256": "b78439d58edcc654ef735aab12261b477d5577dd3ec38095f5633611a79434c7"
+  },
+  {
+   "key": "display.static_sector.scalar",
+   "step": "step.static_sector.bend_family",
+   "file": "paper/displays/display.static_sector.scalar.tex",
+   "sha256": "609cdf6725398c9a5344d9cf542080d7b099d00f816a54090afaf32de9bb9b2e"
+  },
+  {
+   "key": "display.static_sector.scalar_reduced",
+   "step": "step.static_sector.bend_family",
+   "file": "paper/displays/display.static_sector.scalar_reduced.tex",
+   "sha256": "1a2df26b7922be5a1575ecea4301b72d1721699c6304744abc9e81325b44d8b0"
+  },
+  {
+   "key": "display.selection.flat_lapse",
+   "step": "step.selection.flat.lapse",
+   "file": "paper/displays/display.selection.flat_lapse.tex",
+   "sha256": "b3bac116994752d1cc4ef77fe535420f8c36eecee0b24ede0986932d4e30f542"
+  },
+  {
+   "key": "display.selection.coefficients",
+   "step": "step.selection.flat.generic",
+   "file": "paper/displays/display.selection.coefficients.tex",
+   "sha256": "68f0fe29f8e41b90c2145a117623707418c9c53ed88e24fbe44e4a5f62207d5f"
+  },
+  {
+   "key": "display.selection.flat_static_parameter",
+   "step": "step.selection.flat.generic",
+   "file": "paper/displays/display.selection.flat_static_parameter.tex",
+   "sha256": "52f75e24a100b9edca89b5a046354cee53bc9d0cd2eb6d53daf46a22d92ba62c"
+  }
+ ]
+}

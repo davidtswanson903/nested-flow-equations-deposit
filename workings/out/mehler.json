@@ -1,0 +1,42 @@
+{
+ "working": "workings/mehler.py",
+ "passed": 3,
+ "failed": 0,
+ "seconds": 4.6,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/mehler.py": "52404fd42080e4d50812557f54b1cbf266e47e57f0a6a6e893ac2630022f925d"
+ },
+ "checks": [
+  {
+   "step": "step.mehler_kernel.hermite_series",
+   "name": "orders",
+   "route": "first",
+   "label": "Mehler’s sum equals its closed form order by order in w through w^8, each order a polynomial identity in ξ and η",
+   "pass": true,
+   "detail": "",
+   "seconds": 4.5
+  },
+  {
+   "step": "step.mehler_kernel.hermite_series",
+   "name": "map",
+   "route": "first",
+   "label": "under w = 1/p, ξ = x√(ω/λ), η = x₀√(ω/λ), √(ω/(πλ)) w^{1/2} e^{−(ξ² + η²)/2} M(ξ, η; w) has the kernel’s prefactor ωp/(πλ(p² − 1)), squared, and its exponent",
+   "pass": true,
+   "detail": "",
+   "seconds": 4.5
+  },
+  {
+   "step": "step.mehler_kernel.hermite_series",
+   "name": "spectral",
+   "route": "second",
+   "label": "the spectral sum Σ_n e^{−ω(n+½)τ}φ_n(x)φ_n(x₀) of the oscillator’s eigenfunctions, 200 terms, is the kernel to a relative 10⁻¹⁰ at 36 points, times and frequencies",
+   "pass": true,
+   "detail": "largest relative difference 1.2e-13",
+   "seconds": 4.5
+  }
+ ],
+ "displays": []
+}

@@ -1,0 +1,31 @@
+/* This file contains CSS tweaks for this blueprint.
+ * As an example, we included CSS rules that put
+ * a vertical line on the left of theorem statements
+ * and proofs.
+ * */
+
+div.theorem_thmcontent {
+	border-left: .15rem solid black;
+}
+
+div.proposition_thmcontent {
+	border-left: .15rem solid black;
+}
+
+div.lemma_thmcontent {
+	border-left: .1rem solid black;
+}
+
+div.corollary_thmcontent {
+	border-left: .1rem solid black;
+}
+
+div.proof_content {
+	border-left: .08rem solid grey;
+}
+
+/* a Lean name or a file's path breaks anywhere rather than running past the page's side */
+.ttfamily { overflow-wrap: anywhere; }
+/* a kind printed with no number (a definition, a cited result, a map line, an open item) keeps the space before its
+   title's parenthesis that a number's margin gives the numbered kinds */
+span[class$='_thmcaption'] + span[class$='_thmtitle'] { margin-left: .5rem; }

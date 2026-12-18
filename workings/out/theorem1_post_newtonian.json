@@ -1,0 +1,100 @@
+{
+ "working": "workings/theorem1_post_newtonian.py",
+ "passed": 8,
+ "failed": 0,
+ "seconds": 0.5,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/theorem1_post_newtonian.py": "30a8905af398a8fa32620ac649651683dbe87143e273af6e00032afd85db6141"
+ },
+ "checks": [
+  {
+   "step": "step.post_newtonian.coefficients",
+   "name": "isotropic",
+   "route": "first",
+   "label": "with r = s + ξm²/(4s), (dr/ds)² = ρ²/s², so the rulers e^(2U)(dr² + ρ² dΩ²) are ψ(ds² + s² dΩ²) with ψ = e^(2U) ρ²/s²",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.post_newtonian.coefficients",
+   "name": "general",
+   "route": "first",
+   "label": "at every ξ, a1 = −2, β = 1, γ = 1, δ = (4 − ξ)/3 and a3 = −(8 + ξ)/6, from the series of the member’s exact field",
+   "pass": true,
+   "detail": "terms left 0",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.post_newtonian.coefficients",
+   "name": "members",
+   "route": "first",
+   "label": "δ and a3 at ξ = 0, 1/2 and 1, from the series at each",
+   "pass": true,
+   "detail": "delta 0 4/3; cubic 0 -4/3; delta 1/2 7/6; cubic 1/2 -17/12; delta 1 1; cubic 1 -3/2",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.post_newtonian.coefficients",
+   "name": "einstein",
+   "route": "first",
+   "label": "at ξ = 1 β = γ = δ = 1 and a3 = −3/2, general relativity’s values in isotropic coordinates",
+   "pass": true,
+   "detail": "delta 1; cubic -3/2",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.post_newtonian.coefficients",
+   "name": "radial_rate",
+   "route": "second",
+   "label": "along the isotropic radius r = q + ξm²/(4q), U′ = −m/(r² − ξm²) and dr/dq give dU/dq = −m/(q² − ξm²/4), so dU/dw = 1/(1 − ξw²/4) in w = m/q; and r² − ξm² = (q − ξm²/(4q))², so ρ/q = 1 − ξw²/4",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.post_newtonian.coefficients",
+   "name": "depth_series",
+   "route": "second",
+   "label": "the depth’s series is U = w + ξw³/12 + O(w⁵), its w² and w⁴ terms zero",
+   "pass": true,
+   "detail": "U = w**3*xi/12 + w",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.post_newtonian.coefficients",
+   "name": "depth_coefficients",
+   "route": "second",
+   "label": "from the depth’s series, −g_tt = e^(−2U) and ψ = e^(2U)(1 − ξw²/4)² give a1 = −2, β = γ = 1, δ = (4 − ξ)/3 and a3 = −(8 + ξ)/6 at every ξ, and at ξ = 0, 1/2 and 1 the first route’s values",
+   "pass": true,
+   "detail": "terms left 0",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.post_newtonian.coefficients",
+   "name": "depth_plant",
+   "route": "second",
+   "label": "the route tells a wrong form apart: rulers taken as e^(2U), without the radius’s (ρ/s)², miss δ",
+   "pass": true,
+   "detail": "planted terms left 1",
+   "seconds": 0.4
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.post_newtonian.coefficients",
+   "step": "step.post_newtonian.coefficients",
+   "file": "paper/displays/display.post_newtonian.coefficients.tex",
+   "sha256": "3007d4aea2fb778a92b1f4e6cfe9051098a0a8ed4a0380b7a905e9930916b8ab"
+  },
+  {
+   "key": "display.post_newtonian.einstein",
+   "step": "step.post_newtonian.coefficients",
+   "file": "paper/displays/display.post_newtonian.einstein.tex",
+   "sha256": "ec5376b7d79bf04db01076409e38bb072f21970ee2a0ba7264913b584e452f5f"
+  }
+ ]
+}

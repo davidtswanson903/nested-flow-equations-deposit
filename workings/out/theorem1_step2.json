@@ -1,0 +1,328 @@
+{
+ "working": "workings/theorem1_step2.py",
+ "passed": 28,
+ "failed": 0,
+ "seconds": 15.3,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/theorem1_step2.py": "baa9b1fe71dd50467c22da035bc75a617857c172d75ec83bffbb7a72ecce2d0b"
+ },
+ "checks": [
+  {
+   "step": "step.selection.bend.strain",
+   "name": "series_symbolic",
+   "route": "first",
+   "label": "γ^−1 is exact through degree 1 about p (symbolic jets, γ(p) = δ)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.8
+  },
+  {
+   "step": "step.selection.bend.strain",
+   "name": "first_order_symbolic",
+   "route": "first",
+   "label": "δγ = 0, δN = 0 and K = 0 at ε = 0 (symbolic jets, γ(p) = δ)",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.0
+  },
+  {
+   "step": "step.selection.bend.strain",
+   "name": "strain_symbolic",
+   "route": "first",
+   "label": "the re-sliced ADM data give δK_ij = −N D_iD_jχ − (∂_iN ∂_jχ + ∂_jN ∂_iχ) (symbolic jets, γ(p) = δ)",
+   "pass": true,
+   "detail": "",
+   "seconds": 3.7
+  },
+  {
+   "step": "step.selection.bend.momentum",
+   "name": "identity_symbolic",
+   "route": "first",
+   "label": "δV_i = −N(R_ij − D_iD_jN/N)χ^j − (D²N)χ_i (symbolic jets, γ(p) = δ)",
+   "pass": true,
+   "detail": "",
+   "seconds": 4.5
+  },
+  {
+   "step": "step.selection.bend.strain",
+   "name": "series_random",
+   "route": "first",
+   "label": "γ^−1 is exact through degree 1 about p (random rational jets)",
+   "pass": true,
+   "detail": "",
+   "seconds": 4.7
+  },
+  {
+   "step": "step.selection.bend.strain",
+   "name": "first_order_random",
+   "route": "first",
+   "label": "δγ = 0, δN = 0 and K = 0 at ε = 0 (random rational jets)",
+   "pass": true,
+   "detail": "",
+   "seconds": 5.0
+  },
+  {
+   "step": "step.selection.bend.strain",
+   "name": "strain_random",
+   "route": "first",
+   "label": "the re-sliced ADM data give δK_ij = −N D_iD_jχ − (∂_iN ∂_jχ + ∂_jN ∂_iχ) (random rational jets)",
+   "pass": true,
+   "detail": "",
+   "seconds": 5.3
+  },
+  {
+   "step": "step.selection.bend.momentum",
+   "name": "identity_random",
+   "route": "first",
+   "label": "δV_i = −N(R_ij − D_iD_jN/N)χ^j − (D²N)χ_i (random rational jets)",
+   "pass": true,
+   "detail": "",
+   "seconds": 5.4
+  },
+  {
+   "step": "step.selection.bend.conformal",
+   "name": "ricci_symbolic",
+   "route": "first",
+   "label": "R_ij − D_iD_jN/N = R̃_ij − 2∂_iU∂_jU − g̃_ij Δ̃U (symbolic jets, g̃(p) = δ)",
+   "pass": true,
+   "detail": "",
+   "seconds": 9.2
+  },
+  {
+   "step": "step.selection.bend.conformal",
+   "name": "laplacian_symbolic",
+   "route": "first",
+   "label": "D²N = −N e^(−2U) Δ̃U (symbolic jets, g̃(p) = δ)",
+   "pass": true,
+   "detail": "",
+   "seconds": 9.2
+  },
+  {
+   "step": "step.selection.bend.conformal",
+   "name": "ricci_random",
+   "route": "first",
+   "label": "R_ij − D_iD_jN/N = R̃_ij − 2∂_iU∂_jU − g̃_ij Δ̃U (random rational jets)",
+   "pass": true,
+   "detail": "",
+   "seconds": 9.8
+  },
+  {
+   "step": "step.selection.bend.conformal",
+   "name": "laplacian_random",
+   "route": "first",
+   "label": "D²N = −N e^(−2U) Δ̃U (random rational jets)",
+   "pass": true,
+   "detail": "",
+   "seconds": 9.8
+  },
+  {
+   "step": "step.selection.bend.bianchi",
+   "name": "divergence",
+   "route": "first",
+   "label": "∇̃^i[2ξ(∂_iU ∂_jU − ½ g̃_ij |∇̃U|²)] = 2ξ (Δ̃U) ∂_jU, which the contracted Bianchi identity sets to zero",
+   "pass": true,
+   "detail": "",
+   "seconds": 11.3
+  },
+  {
+   "step": "step.selection.bend.result",
+   "name": "conformal_form",
+   "route": "first",
+   "label": "the δV identity and the held form’s give δV_i = −N(R̃_ij − 2∂_iU∂_jU)χ^j + 2N e^(−2U)(Δ̃U)χ_i",
+   "pass": true,
+   "detail": "",
+   "seconds": 11.5
+  },
+  {
+   "step": "step.selection.bend.result",
+   "name": "bend_family",
+   "route": "first",
+   "label": "on the bend family δV_i = κ N ∂_iU (∇U·∇χ) with κ solved for: κ = 2(1 − ξ)",
+   "pass": true,
+   "detail": "κ = 2 - 2*xi",
+   "seconds": 11.9
+  },
+  {
+   "step": "step.selection.bend.result",
+   "name": "static_parameter",
+   "route": "first",
+   "label": "κ vanishes only at ξ = 1, so δV vanishes for every χ only there",
+   "pass": true,
+   "detail": "roots [1]",
+   "seconds": 11.9
+  },
+  {
+   "step": "step.selection.bend.result",
+   "name": "xi_zero",
+   "route": "first",
+   "label": "at ξ = 0, where R̃ = 0 and Δ̃U is free, δV vanishes for every χ only where ∇U = 0 and Δ̃U = 0",
+   "pass": true,
+   "detail": "solutions [{L: 0, U1: 0, U2: 0, U3: 0}]",
+   "seconds": 12.0
+  },
+  {
+   "step": "step.selection.bend.member",
+   "name": "ricci",
+   "route": "first",
+   "label": "R̃_ij = 2ξ ∂_iU ∂_jU on the member",
+   "pass": true,
+   "detail": "",
+   "seconds": 12.0
+  },
+  {
+   "step": "step.selection.bend.bianchi",
+   "name": "member",
+   "route": "second",
+   "label": "Δ̃U = 0 on the member",
+   "pass": true,
+   "detail": "",
+   "seconds": 12.0
+  },
+  {
+   "step": "step.selection.bend.member",
+   "name": "potential",
+   "route": "first",
+   "label": "at ξ = 1, U = ½ log((r + m)/(r − m)) solves U′ = −m/ρ²",
+   "pass": true,
+   "detail": "",
+   "seconds": 12.1
+  },
+  {
+   "step": "step.selection.bend.member",
+   "name": "schwarzschild",
+   "route": "first",
+   "label": "at ξ = 1, N² = 1 − 2m/R, γ_rr = (1 − 2m/R)^−1, γ_θθ = R² with R = r + m",
+   "pass": true,
+   "detail": "",
+   "seconds": 12.1
+  },
+  {
+   "step": "step.selection.bend.conformal",
+   "name": "member_ricci",
+   "route": "second",
+   "label": "R_ij − D_iD_jN/N = 2(ξ − 1) ∂_iU ∂_jU on the member, computed whole",
+   "pass": true,
+   "detail": "",
+   "seconds": 12.2
+  },
+  {
+   "step": "step.selection.bend.conformal",
+   "name": "member_laplacian",
+   "route": "second",
+   "label": "D²N = 0 on the member, computed whole",
+   "pass": true,
+   "detail": "",
+   "seconds": 12.2
+  },
+  {
+   "step": "step.selection.bend.stated_class",
+   "name": "misses",
+   "route": "first",
+   "label": "at K = 0 the stated balance misses by 2(ξ − 1)N ∂_iU ∂_jU and H = ½R by (ξ − 1)e^(−2U) U′²",
+   "pass": true,
+   "detail": "so the bend family with ξ ≠ 1 is no static sector of the class as stated",
+   "seconds": 12.3
+  },
+  {
+   "step": "step.selection.bend.stated_class",
+   "name": "einstein",
+   "route": "second",
+   "label": "from the member’s four-dimensional Einstein tensor, by coordinate code of its own: on the slice N R⁽⁴⁾_ij = N(G_ij − ½γ_ij G) = 2(ξ − 1)N ∂_iU ∂_jU, and on the normal G_nn = (ξ − 1)e^(−2U) U′², the balance’s and the scalar constraint’s misses by the static field’s curvature",
+   "pass": true,
+   "detail": "",
+   "seconds": 13.2
+  },
+  {
+   "step": "step.selection.bend.stated_class",
+   "name": "einstein_plant",
+   "route": "second",
+   "label": "the route tells a wrong form apart: (ξ + 1)e^(−2U) U′² is not G_nn on the member",
+   "pass": true,
+   "detail": "",
+   "seconds": 14.0
+  },
+  {
+   "step": "step.selection.bend.strain",
+   "name": "member",
+   "route": "second",
+   "label": "the re-sliced member gives δK_ij = −N D_iD_jχ − (∂_iN ∂_jχ + ∂_jN ∂_iχ) for every χ and U",
+   "pass": true,
+   "detail": "",
+   "seconds": 14.8
+  },
+  {
+   "step": "step.selection.bend.result",
+   "name": "member",
+   "route": "second",
+   "label": "the member’s momentum constraint, computed directly, gives δV = (κ e^(−3U) U′² ∂_rχ, 0, 0) for every χ(r, θ, φ)",
+   "pass": true,
+   "detail": "",
+   "seconds": 15.3
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.selection.bend_strain",
+   "step": "step.selection.bend.strain",
+   "file": "paper/displays/display.selection.bend_strain.tex",
+   "sha256": "90367d07cda3b746903fe0cda646cfc5a158ea151254e562f84503b687e0f55e"
+  },
+  {
+   "key": "display.selection.bend_momentum_identity",
+   "step": "step.selection.bend.momentum",
+   "file": "paper/displays/display.selection.bend_momentum_identity.tex",
+   "sha256": "814b1723664d623c95b6953bbffe9ac24d0c7087059a868dae9f6294158f8b19"
+  },
+  {
+   "key": "display.selection.conformal_ricci",
+   "step": "step.selection.bend.conformal",
+   "file": "paper/displays/display.selection.conformal_ricci.tex",
+   "sha256": "ab1831de179bf01943b29990e4da414905d3258a5905e3613d616ce35f4928f5"
+  },
+  {
+   "key": "display.selection.conformal_laplacian",
+   "step": "step.selection.bend.conformal",
+   "file": "paper/displays/display.selection.conformal_laplacian.tex",
+   "sha256": "8267188ba59f13fe1011e178d52546e63e87d7cfd033df31ed2eb0a667bc889a"
+  },
+  {
+   "key": "display.selection.bend_momentum_conformal",
+   "step": "step.selection.bend.result",
+   "file": "paper/displays/display.selection.bend_momentum_conformal.tex",
+   "sha256": "5d6aa60b32639b8b82f80c09f86722d576b4efdc8607e00bc679ffc1203bc12e"
+  },
+  {
+   "key": "display.selection.bend_momentum",
+   "step": "step.selection.bend.result",
+   "file": "paper/displays/display.selection.bend_momentum.tex",
+   "sha256": "460014d63f778a43ec5d844d3f9869d90f7ee74ba14d8739c3719b2d1929432e"
+  },
+  {
+   "key": "display.selection.static_parameter",
+   "step": "step.selection.bend.result",
+   "file": "paper/displays/display.selection.static_parameter.tex",
+   "sha256": "52f75e24a100b9edca89b5a046354cee53bc9d0cd2eb6d53daf46a22d92ba62c"
+  },
+  {
+   "key": "display.selection.member_momentum",
+   "step": "step.selection.bend.result",
+   "file": "paper/displays/display.selection.member_momentum.tex",
+   "sha256": "e200c9685c1ada942390ef284638560c23a5fd6e7c18e9a8621a49a0c324c5d2"
+  },
+  {
+   "key": "display.static_sector.balance_miss",
+   "step": "step.selection.bend.stated_class",
+   "file": "paper/displays/display.static_sector.balance_miss.tex",
+   "sha256": "aeb1f329f702d37db87e4bf420ae14dee3d536a352fa795ffeb966e0f1e8882f"
+  },
+  {
+   "key": "display.static_sector.scalar_miss",
+   "step": "step.selection.bend.stated_class",
+   "file": "paper/displays/display.static_sector.scalar_miss.tex",
+   "sha256": "62d0eaa724ffc4686116704f4221e1f1a625043db1d07eaebc410de32f426130"
+  }
+ ]
+}

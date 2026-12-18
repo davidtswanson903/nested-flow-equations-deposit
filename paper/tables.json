@@ -1,0 +1,2068 @@
+{
+ "names": {
+  "cited.adm_equations": {
+   "kind": "cited",
+   "number": null,
+   "name": "Einstein's member of the class",
+   "cite": [
+    "Gourgoulhon2007"
+   ]
+  },
+  "cited.bernstein_processes": {
+   "kind": "cited",
+   "number": null,
+   "name": "Bernstein processes",
+   "cite": [
+    "Zambrini1986"
+   ]
+  },
+  "cited.constraint_propagation": {
+   "kind": "cited",
+   "number": null,
+   "name": "the selection from the constraints' propagation",
+   "cite": [
+    "BarbourFosterOMurchadha2002"
+   ]
+  },
+  "cited.constraints_from_slicing": {
+   "kind": "cited",
+   "number": null,
+   "name": "Einstein's constraints from slicing independence",
+   "cite": [
+    "HojmanKucharTeitelboim1976"
+   ]
+  },
+  "cited.dirac_condition": {
+   "kind": "cited",
+   "number": null,
+   "name": "Dirac's condition",
+   "cite": [
+    "Dirac1931"
+   ]
+  },
+  "cited.feynman_kac": {
+   "kind": "cited",
+   "number": null,
+   "name": "the Feynman–Kac formula",
+   "cite": [
+    "Kac1949"
+   ]
+  },
+  "cited.filtering_identity": {
+   "kind": "cited",
+   "number": null,
+   "name": "Filtering and the identity across levels",
+   "cite": [
+    "Germano1992"
+   ]
+  },
+  "cited.first_order_pauli": {
+   "kind": "cited",
+   "number": null,
+   "name": "Pauli's equation in first-order form",
+   "cite": [
+    "LevyLeblond1967"
+   ]
+  },
+  "cited.fredholm_alternative": {
+   "kind": "cited",
+   "number": null,
+   "name": "the Fredholm alternative",
+   "cite": [
+    "Aubin1998"
+   ]
+  },
+  "cited.free_particle_action": {
+   "kind": "cited",
+   "number": null,
+   "name": "A free particle's action",
+   "cite": [
+    "LandauLifshitz1975"
+   ]
+  },
+  "cited.hydrodynamic_form": {
+   "kind": "cited",
+   "number": null,
+   "name": "the hydrodynamic form",
+   "cite": [
+    "Madelung1927"
+   ]
+  },
+  "cited.korteweg_fluid": {
+   "kind": "cited",
+   "number": null,
+   "name": "Madelung's fluid as an Euler–Korteweg fluid",
+   "cite": [
+    "CarlesDanchinSaut2012"
+   ]
+  },
+  "cited.lovelock_uniqueness": {
+   "kind": "cited",
+   "number": null,
+   "name": "Uniqueness of Einstein's tensor",
+   "cite": [
+    "Lovelock1971"
+   ]
+  },
+  "cited.osmotic_velocity": {
+   "kind": "cited",
+   "number": null,
+   "name": "the osmotic velocity",
+   "cite": [
+    "Nelson1966"
+   ]
+  },
+  "cited.particle_vortex": {
+   "kind": "cited",
+   "number": null,
+   "name": "the duality between particles and vortices",
+   "cite": [
+    "DasguptaHalperin1981",
+    "FisherLee1989"
+   ]
+  },
+  "cited.phase_connection": {
+   "kind": "cited",
+   "number": null,
+   "name": "the phase's connection",
+   "cite": [
+    "Weyl1929a",
+    "Weyl1929b",
+    "YangMills1954"
+   ]
+  },
+  "cited.polarizations": {
+   "kind": "cited",
+   "number": null,
+   "name": "the two polarizations",
+   "cite": [
+    "FlanaganHughes2005"
+   ]
+  },
+  "cited.positive_filter": {
+   "kind": "cited",
+   "number": null,
+   "name": "Realizability of a filtered stress",
+   "cite": [
+    "VremanGeurtsKuerten1994"
+   ]
+  },
+  "cited.post_newtonian": {
+   "kind": "cited",
+   "number": null,
+   "name": "the post-Newtonian limit",
+   "cite": [
+    "Will2014"
+   ]
+  },
+  "cited.quantization_condition": {
+   "kind": "cited",
+   "number": null,
+   "name": "the hydrodynamic form's quantization condition",
+   "cite": [
+    "Takabayasi1952"
+   ]
+  },
+  "cited.random_walk_field": {
+   "kind": "cited",
+   "number": null,
+   "name": "the random-walk representation of the free field",
+   "cite": [
+    "BrydgesFrohlichSpencer1982"
+   ]
+  },
+  "cited.reflection_positivity": {
+   "kind": "cited",
+   "number": null,
+   "name": "Reflection positivity",
+   "cite": [
+    "OsterwalderSchrader1973"
+   ]
+  },
+  "cited.river_model": {
+   "kind": "cited",
+   "number": null,
+   "name": "the river model",
+   "cite": [
+    "HamiltonLisle2008"
+   ]
+  },
+  "cited.schrodinger_newton": {
+   "kind": "cited",
+   "number": null,
+   "name": "the Schrödinger–Newton equation",
+   "cite": [
+    "Diosi1984",
+    "Penrose1996"
+   ]
+  },
+  "cited.schrodinger_problem": {
+   "kind": "cited",
+   "number": null,
+   "name": "Schrödinger's problem",
+   "cite": [
+    "Schrodinger1931",
+    "Schrodinger1932",
+    "Jamison1975",
+    "Follmer1988",
+    "Leonard2014"
+   ]
+  },
+  "cited.single_valuedness": {
+   "kind": "cited",
+   "number": null,
+   "name": "Single-valuedness",
+   "cite": [
+    "Wallstrom1994"
+   ]
+  },
+  "cited.sphere_maps": {
+   "kind": "cited",
+   "number": null,
+   "name": "Maps of the sphere into the circle and the three-sphere",
+   "cite": [
+    "Hatcher2002"
+   ]
+  },
+  "cited.stream_continuation": {
+   "kind": "cited",
+   "number": null,
+   "name": "the telegraph process continued",
+   "cite": [
+    "GaveauJacobsonKacSchulman1984"
+   ]
+  },
+  "cited.telegraph": {
+   "kind": "cited",
+   "number": null,
+   "name": "the telegraph equation",
+   "cite": [
+    "Goldstein1951",
+    "Kac1974"
+   ]
+  },
+  "cited.velocity_correlation": {
+   "kind": "cited",
+   "number": null,
+   "name": "Diffusion by continuous movements",
+   "cite": [
+    "Taylor1922"
+   ]
+  },
+  "definition.bend_family": {
+   "kind": "definition",
+   "number": null,
+   "name": "the bend family",
+   "head": "Definition (The bend family)"
+  },
+  "definition.content": {
+   "kind": "definition",
+   "number": null,
+   "name": "the content",
+   "head": "Definition (The content)"
+  },
+  "definition.density_phase": {
+   "kind": "definition",
+   "number": null,
+   "name": "Density and phase",
+   "head": "Definition (Density and phase)"
+  },
+  "definition.depth": {
+   "kind": "definition",
+   "number": null,
+   "name": "equation~(3)",
+   "head": "Definition (Depth)",
+   "equations": "(3)"
+  },
+  "definition.filtering": {
+   "kind": "definition",
+   "number": null,
+   "name": "equation~(2)",
+   "head": "Definition (Filtering)",
+   "equations": "(2)"
+  },
+  "definition.flow": {
+   "kind": "definition",
+   "number": null,
+   "name": "equation~(1)",
+   "head": "Definition (The flow)",
+   "equations": "(1)"
+  },
+  "definition.held_form": {
+   "kind": "definition",
+   "number": null,
+   "name": "equation~(4)",
+   "head": "Definition (The held form)",
+   "equations": "(4)"
+  },
+  "definition.light": {
+   "kind": "definition",
+   "number": null,
+   "name": "equation~(9)",
+   "head": "Definition (Light)",
+   "equations": "(9)"
+  },
+  "definition.phase_change": {
+   "kind": "definition",
+   "number": null,
+   "name": "the phase's relabeling",
+   "head": "Definition (The phase's relabeling)"
+  },
+  "definition.riding": {
+   "kind": "definition",
+   "number": null,
+   "name": "equation~(7)",
+   "head": "Definition (Riding)",
+   "equations": "(7)"
+  },
+  "definition.river_velocity": {
+   "kind": "definition",
+   "number": null,
+   "name": "River velocity",
+   "head": "Definition (River velocity)"
+  },
+  "definition.rulers": {
+   "kind": "definition",
+   "number": null,
+   "name": "Rulers",
+   "head": "Definition (Rulers)"
+  },
+  "definition.slicing_change": {
+   "kind": "definition",
+   "number": null,
+   "name": "the change of slicing",
+   "head": "Definition (The change of slicing)"
+  },
+  "definition.strain": {
+   "kind": "definition",
+   "number": null,
+   "name": "the one strain",
+   "head": "Definition (The one strain)"
+  },
+  "definition.strain_class": {
+   "kind": "definition",
+   "number": null,
+   "name": "the class's equations",
+   "head": "Definition (The class's equations)"
+  },
+  "definition.strain_parts": {
+   "kind": "definition",
+   "number": null,
+   "name": "equations~(5) and (6)",
+   "head": "Definition (Dragging and waves)",
+   "equations": "(5) and (6)"
+  },
+  "definition.twist": {
+   "kind": "definition",
+   "number": null,
+   "name": "equation~(8)",
+   "head": "Definition (Twist)",
+   "equations": "(8)"
+  },
+  "display.closed_mean.trace": {
+   "kind": "display",
+   "number": null,
+   "name": "Proposition~3"
+  },
+  "display.completeness.class_span": {
+   "kind": "display",
+   "number": null,
+   "name": "Lemma~3"
+  },
+  "display.completeness.dimensions": {
+   "kind": "display",
+   "number": null,
+   "name": "Lemma~3"
+  },
+  "display.completeness.outside": {
+   "kind": "display",
+   "number": null,
+   "name": "Lemma~3"
+  },
+  "display.conservation.riding": {
+   "kind": "display",
+   "number": null,
+   "name": "(20)",
+   "display": "(20)"
+  },
+  "display.equations.depth": {
+   "kind": "display",
+   "number": null,
+   "name": "(3)",
+   "display": "(3)"
+  },
+  "display.equations.dragging": {
+   "kind": "display",
+   "number": null,
+   "name": "(5)",
+   "display": "(5)"
+  },
+  "display.equations.waves": {
+   "kind": "display",
+   "number": null,
+   "name": "(6)",
+   "display": "(6)"
+  },
+  "display.flow_beneath.bare_coefficient": {
+   "kind": "display",
+   "number": null,
+   "name": "Lemma~7"
+  },
+  "display.flow_beneath.correlation_time": {
+   "kind": "display",
+   "number": null,
+   "name": "Proposition~5"
+  },
+  "display.flow_beneath.diffusivity": {
+   "kind": "display",
+   "number": null,
+   "name": "Proposition~5"
+  },
+  "display.flow_beneath.rate_line": {
+   "kind": "display",
+   "number": null,
+   "name": "Proposition~5"
+  },
+  "display.flow_beneath.rate_space": {
+   "kind": "display",
+   "number": null,
+   "name": "Proposition~5"
+  },
+  "display.flow_beneath.resolvent": {
+   "kind": "display",
+   "number": null,
+   "name": "Lemma~7"
+  },
+  "display.independence.coefficients": {
+   "kind": "display",
+   "number": null,
+   "name": "Lemma~4"
+  },
+  "display.korteweg.capillarity": {
+   "kind": "display",
+   "number": null,
+   "name": "Proposition~4"
+  },
+  "display.loop.schrodinger_newton": {
+   "kind": "display",
+   "number": null,
+   "name": "(21)",
+   "display": "(21)"
+  },
+  "display.maxwell.coulomb": {
+   "kind": "display",
+   "number": null,
+   "name": "display.maxwell.coulomb"
+  },
+  "display.maxwell.medium": {
+   "kind": "display",
+   "number": null,
+   "name": "display.maxwell.medium"
+  },
+  "display.post_newtonian.coefficients": {
+   "kind": "display",
+   "number": null,
+   "name": "Proposition~1"
+  },
+  "display.post_newtonian.einstein": {
+   "kind": "display",
+   "number": null,
+   "name": "Proposition~1"
+  },
+  "display.schrodinger.closure": {
+   "kind": "display",
+   "number": null,
+   "name": "(18)",
+   "display": "(18)"
+  },
+  "display.schrodinger.equation": {
+   "kind": "display",
+   "number": null,
+   "name": "(19)",
+   "display": "(19)"
+  },
+  "display.selection.bend_momentum": {
+   "kind": "display",
+   "number": null,
+   "name": "(17)",
+   "display": "(17)"
+  },
+  "display.selection.bend_strain": {
+   "kind": "display",
+   "number": null,
+   "name": "(16)",
+   "display": "(16)"
+  },
+  "display.selection.coefficients": {
+   "kind": "display",
+   "number": null,
+   "name": "Theorem~1"
+  },
+  "display.selection.flat_lapse": {
+   "kind": "display",
+   "number": null,
+   "name": "display.selection.flat\\_lapse"
+  },
+  "display.selection.flat_residual_balance": {
+   "kind": "display",
+   "number": null,
+   "name": "(15)",
+   "display": "(15)"
+  },
+  "display.selection.flat_residual_scalar": {
+   "kind": "display",
+   "number": null,
+   "name": "(14)",
+   "display": "(14)"
+  },
+  "display.selection.static_parameter": {
+   "kind": "display",
+   "number": null,
+   "name": "Theorem~1"
+  },
+  "display.static_sector.balance_miss": {
+   "kind": "display",
+   "number": null,
+   "name": "display.static\\_sector.balance\\_miss"
+  },
+  "display.static_sector.scalar_miss": {
+   "kind": "display",
+   "number": null,
+   "name": "display.static\\_sector.scalar\\_miss"
+  },
+  "display.twist_flux.line": {
+   "kind": "display",
+   "number": null,
+   "name": "Proposition~8"
+  },
+  "display.weight.curvature": {
+   "kind": "display",
+   "number": null,
+   "name": "display.weight.curvature"
+  },
+  "hypothesis.class": {
+   "kind": "hypothesis",
+   "number": 2,
+   "name": "Hypothesis~2",
+   "head": "Hypothesis~2 (The class)"
+  },
+  "hypothesis.continuation": {
+   "kind": "hypothesis",
+   "number": 5,
+   "name": "Hypothesis~5",
+   "head": "Hypothesis~5 (Continuation)"
+  },
+  "hypothesis.one_strain": {
+   "kind": "hypothesis",
+   "number": 1,
+   "name": "Hypothesis~1",
+   "head": "Hypothesis~1 (One strain)"
+  },
+  "hypothesis.relabeling": {
+   "kind": "hypothesis",
+   "number": 3,
+   "name": "Hypothesis~3",
+   "head": "Hypothesis~3 (Relabeling)"
+  },
+  "hypothesis.single_valued_phase": {
+   "kind": "hypothesis",
+   "number": 6,
+   "name": "Hypothesis~6",
+   "head": "Hypothesis~6 (Single-valued phase)"
+  },
+  "hypothesis.static_weight": {
+   "kind": "hypothesis",
+   "number": 4,
+   "name": "Hypothesis~4",
+   "head": "Hypothesis~4 (The static weight)"
+  },
+  "lemma.completeness": {
+   "kind": "lemma",
+   "number": 3,
+   "name": "Lemma~3",
+   "head": "Lemma~3 (Completeness)"
+  },
+  "lemma.independence": {
+   "kind": "lemma",
+   "number": 4,
+   "name": "Lemma~4",
+   "head": "Lemma~4 (Independence)"
+  },
+  "lemma.kernel": {
+   "kind": "lemma",
+   "number": 7,
+   "name": "Lemma~7",
+   "head": "Lemma~7 (The weight's kernel)"
+  },
+  "lemma.solvability": {
+   "kind": "lemma",
+   "number": 1,
+   "name": "Lemma~1",
+   "head": "Lemma~1 (Solvability)"
+  },
+  "lemma.static_sector": {
+   "kind": "lemma",
+   "number": 2,
+   "name": "Lemma~2",
+   "head": "Lemma~2 (The static sector)"
+  },
+  "lemma.weight": {
+   "kind": "lemma",
+   "number": 5,
+   "name": "Lemma~5",
+   "head": "Lemma~5 (The weight)"
+  },
+  "lemma.weight_limit": {
+   "kind": "lemma",
+   "number": 6,
+   "name": "Lemma~6",
+   "head": "Lemma~6 (The Newtonian limit)"
+  },
+  "map.bend_family": {
+   "kind": "map",
+   "number": null,
+   "name": "the bend family"
+  },
+  "map.connection_equations": {
+   "kind": "map",
+   "number": null,
+   "name": "the connection's equations"
+  },
+  "map.content": {
+   "kind": "map",
+   "number": null,
+   "name": "the content"
+  },
+  "map.continuation": {
+   "kind": "map",
+   "number": null,
+   "name": "Continuation"
+  },
+  "map.density_phase": {
+   "kind": "map",
+   "number": null,
+   "name": "Density and phase"
+  },
+  "map.depth": {
+   "kind": "map",
+   "number": null,
+   "name": "Depth"
+  },
+  "map.ends": {
+   "kind": "map",
+   "number": null,
+   "name": "the ends"
+  },
+  "map.flow_equations": {
+   "kind": "map",
+   "number": null,
+   "name": "the flow's equations"
+  },
+  "map.phase_change": {
+   "kind": "map",
+   "number": null,
+   "name": "the phase's relabeling"
+  },
+  "map.product_of_ends": {
+   "kind": "map",
+   "number": null,
+   "name": "Product of the ends"
+  },
+  "map.riding": {
+   "kind": "map",
+   "number": null,
+   "name": "Riding"
+  },
+  "map.river_velocity": {
+   "kind": "map",
+   "number": null,
+   "name": "River velocity"
+  },
+  "map.rulers": {
+   "kind": "map",
+   "number": null,
+   "name": "Rulers"
+  },
+  "map.slicing_change": {
+   "kind": "map",
+   "number": null,
+   "name": "the change of slicing"
+  },
+  "map.static_weight": {
+   "kind": "map",
+   "number": null,
+   "name": "the static weight"
+  },
+  "map.strain": {
+   "kind": "map",
+   "number": null,
+   "name": "the one strain"
+  },
+  "map.strain_equations": {
+   "kind": "map",
+   "number": null,
+   "name": "the strain's equations"
+  },
+  "map.strain_parts": {
+   "kind": "map",
+   "number": null,
+   "name": "Dragging, waves"
+  },
+  "map.twist": {
+   "kind": "map",
+   "number": null,
+   "name": "Twist"
+  },
+  "map.unresolved_stress": {
+   "kind": "map",
+   "number": null,
+   "name": "Unresolved stress"
+  },
+  "open.closed_mean": {
+   "kind": "open",
+   "number": null,
+   "name": "the mean on the closed space",
+   "head": "Open item (The mean on the closed space)"
+  },
+  "open.filter_closure": {
+   "kind": "open",
+   "number": null,
+   "name": "the filter's closure in three dimensions",
+   "head": "Open item (The filter's closure in three dimensions)"
+  },
+  "open.flow_beneath": {
+   "kind": "open",
+   "number": null,
+   "name": "the flow beneath with spin",
+   "head": "Open item (The flow beneath with spin)"
+  },
+  "open.many_bodies": {
+   "kind": "open",
+   "number": null,
+   "name": "Many bodies",
+   "head": "Open item (Many bodies)"
+  },
+  "open.nonabelian_twist": {
+   "kind": "open",
+   "number": null,
+   "name": "Several components",
+   "head": "Open item (Several components)"
+  },
+  "open.operator_form": {
+   "kind": "open",
+   "number": null,
+   "name": "the operator form",
+   "head": "Open item (The operator form)"
+  },
+  "open.relativistic_content": {
+   "kind": "open",
+   "number": null,
+   "name": "Relativistic content",
+   "head": "Open item (Relativistic content)"
+  },
+  "open.solvability_lambda": {
+   "kind": "open",
+   "number": null,
+   "name": "the solvability lemma's mean",
+   "head": "Open item (The solvability lemma's mean)"
+  },
+  "open.twist_flux": {
+   "kind": "open",
+   "number": null,
+   "name": "the twist's own flux in three dimensions",
+   "head": "Open item (The twist's own flux in three dimensions)"
+  },
+  "open.two_components": {
+   "kind": "open",
+   "number": null,
+   "name": "Two components",
+   "head": "Open item (Two components)"
+  },
+  "open.weight_existence": {
+   "kind": "open",
+   "number": null,
+   "name": "Why the whole weights its histories",
+   "head": "Open item (Why the whole weights its histories)"
+  },
+  "proposition.charge_winding": {
+   "kind": "proposition",
+   "number": 9,
+   "name": "Proposition~9",
+   "head": "Proposition~9 (Charge as winding)"
+  },
+  "proposition.closed_static": {
+   "kind": "proposition",
+   "number": 3,
+   "name": "Proposition~3",
+   "head": "Proposition~3 (No static solution on the closed space)"
+  },
+  "proposition.conservation": {
+   "kind": "proposition",
+   "number": 12,
+   "name": "Proposition~12",
+   "head": "Proposition~12 (Conservation)"
+  },
+  "proposition.filter_test": {
+   "kind": "proposition",
+   "number": 6,
+   "name": "Proposition~6",
+   "head": "Proposition~6 (A positive filter's test)"
+  },
+  "proposition.flow_beneath": {
+   "kind": "proposition",
+   "number": 5,
+   "name": "Proposition~5",
+   "head": "Proposition~5 (The flow beneath)"
+  },
+  "proposition.hedgehog_flux": {
+   "kind": "proposition",
+   "number": 10,
+   "name": "Proposition~10",
+   "head": "Proposition~10 (The hedgehog's flux)"
+  },
+  "proposition.korteweg": {
+   "kind": "proposition",
+   "number": 4,
+   "name": "Proposition~4",
+   "head": "Proposition~4 (The Euler–Korteweg form)"
+  },
+  "proposition.loop": {
+   "kind": "proposition",
+   "number": 13,
+   "name": "Proposition~13",
+   "head": "Proposition~13 (The loop)"
+  },
+  "proposition.pauli_square": {
+   "kind": "proposition",
+   "number": 11,
+   "name": "Proposition~11",
+   "head": "Proposition~11 (Pauli's coupling without relativity)"
+  },
+  "proposition.polarizations": {
+   "kind": "proposition",
+   "number": 2,
+   "name": "Proposition~2",
+   "head": "Proposition~2 (The two polarizations)"
+  },
+  "proposition.post_newtonian": {
+   "kind": "proposition",
+   "number": 1,
+   "name": "Proposition~1",
+   "head": "Proposition~1 (The post-Newtonian limit, its static part)"
+  },
+  "proposition.theta_term": {
+   "kind": "proposition",
+   "number": 7,
+   "name": "Proposition~7",
+   "head": "Proposition~7 (The $\\theta$-term excluded)"
+  },
+  "proposition.twist_flux": {
+   "kind": "proposition",
+   "number": 8,
+   "name": "Proposition~8",
+   "head": "Proposition~8 (Equation \\nfdeq{definition.twist}'s flux in three dimensions)"
+  },
+  "text.1.matters": {
+   "kind": "text",
+   "number": null,
+   "name": "text.1.matters"
+  },
+  "text.1.scope": {
+   "kind": "text",
+   "number": null,
+   "name": "text.1.scope"
+  },
+  "text.1.sources": {
+   "kind": "text",
+   "number": null,
+   "name": "text.1.sources"
+  },
+  "text.1.standard": {
+   "kind": "text",
+   "number": null,
+   "name": "text.1.standard"
+  },
+  "text.2.changes": {
+   "kind": "text",
+   "number": null,
+   "name": "text.2.changes"
+  },
+  "text.2.closed": {
+   "kind": "text",
+   "number": null,
+   "name": "text.2.closed"
+  },
+  "text.2.coupling": {
+   "kind": "text",
+   "number": null,
+   "name": "text.2.coupling"
+  },
+  "text.2.flow": {
+   "kind": "text",
+   "number": null,
+   "name": "text.2.flow"
+  },
+  "text.2.strain": {
+   "kind": "text",
+   "number": null,
+   "name": "text.2.strain"
+  },
+  "text.3.bend": {
+   "kind": "text",
+   "number": null,
+   "name": "Step 2, the bend"
+  },
+  "text.3.class": {
+   "kind": "text",
+   "number": null,
+   "name": "text.3.class"
+  },
+  "text.3.corollaries": {
+   "kind": "text",
+   "number": null,
+   "name": "Corollaries, by citation"
+  },
+  "text.3.flat": {
+   "kind": "text",
+   "number": null,
+   "name": "Step 1, flat spacetime"
+  },
+  "text.3.gradient": {
+   "kind": "text",
+   "number": null,
+   "name": "Step 1 where $\\nabla\\chi \\neq 0$"
+  },
+  "text.3.known": {
+   "kind": "text",
+   "number": null,
+   "name": "text.3.known"
+  },
+  "text.3.remark": {
+   "kind": "text",
+   "number": null,
+   "name": "Remark"
+  },
+  "text.3.static_miss": {
+   "kind": "text",
+   "number": null,
+   "name": "text.3.static\\_miss"
+  },
+  "text.4.closure": {
+   "kind": "text",
+   "number": null,
+   "name": "text.4.closure"
+  },
+  "text.4.lambda": {
+   "kind": "text",
+   "number": null,
+   "name": "text.4.lambda"
+  },
+  "text.4.limit": {
+   "kind": "text",
+   "number": null,
+   "name": "text.4.limit"
+  },
+  "text.4.one_mu": {
+   "kind": "text",
+   "number": null,
+   "name": "text.4.one\\_mu"
+  },
+  "text.4.pair": {
+   "kind": "text",
+   "number": null,
+   "name": "text.4.pair"
+  },
+  "text.4.positivity": {
+   "kind": "text",
+   "number": null,
+   "name": "text.4.positivity"
+  },
+  "text.4.remark": {
+   "kind": "text",
+   "number": null,
+   "name": "text.4.remark"
+  },
+  "text.4.rest": {
+   "kind": "text",
+   "number": null,
+   "name": "text.4.rest"
+  },
+  "text.4.ring": {
+   "kind": "text",
+   "number": null,
+   "name": "text.4.ring"
+  },
+  "text.4.uniqueness": {
+   "kind": "text",
+   "number": null,
+   "name": "text.4.uniqueness"
+  },
+  "text.4.values": {
+   "kind": "text",
+   "number": null,
+   "name": "text.4.values"
+  },
+  "text.4.weight": {
+   "kind": "text",
+   "number": null,
+   "name": "text.4.weight"
+  },
+  "text.5.pauli_level": {
+   "kind": "text",
+   "number": null,
+   "name": "text.5.pauli\\_level"
+  },
+  "text.5.phase": {
+   "kind": "text",
+   "number": null,
+   "name": "text.5.phase"
+  },
+  "text.5.steps": {
+   "kind": "text",
+   "number": null,
+   "name": "text.5.steps"
+  },
+  "text.5.twist": {
+   "kind": "text",
+   "number": null,
+   "name": "text.5.twist"
+  },
+  "text.6.assembled": {
+   "kind": "text",
+   "number": null,
+   "name": "text.6.assembled"
+  },
+  "text.6.content": {
+   "kind": "text",
+   "number": null,
+   "name": "text.6.content"
+  },
+  "text.6.current": {
+   "kind": "text",
+   "number": null,
+   "name": "text.6.current"
+  },
+  "text.6.limit": {
+   "kind": "text",
+   "number": null,
+   "name": "text.6.limit"
+  },
+  "text.6.time": {
+   "kind": "text",
+   "number": null,
+   "name": "text.6.time"
+  },
+  "text.6.whole": {
+   "kind": "text",
+   "number": null,
+   "name": "text.6.whole"
+  },
+  "text.7.account": {
+   "kind": "text",
+   "number": null,
+   "name": "One requirement, three places"
+  },
+  "text.7.static": {
+   "kind": "text",
+   "number": null,
+   "name": "Static objects, continued"
+  },
+  "text.7.stops": {
+   "kind": "text",
+   "number": null,
+   "name": "Where the description stops"
+  },
+  "text.7.types": {
+   "kind": "text",
+   "number": null,
+   "name": "Types derived, values filled"
+  },
+  "text.a.blueprint": {
+   "kind": "text",
+   "number": null,
+   "name": "text.a.blueprint"
+  },
+  "text.a.rerun": {
+   "kind": "text",
+   "number": null,
+   "name": "text.a.rerun"
+  },
+  "text.b.ports": {
+   "kind": "text",
+   "number": null,
+   "name": "text.b.ports"
+  },
+  "theorem.maxwell": {
+   "kind": "theorem",
+   "number": 4,
+   "name": "Theorem~4",
+   "head": "Theorem~4 (Maxwell's equations)"
+  },
+  "theorem.schrodinger": {
+   "kind": "theorem",
+   "number": 3,
+   "name": "Theorem~3",
+   "head": "Theorem~3 (Schrödinger's equation)"
+  },
+  "theorem.selection": {
+   "kind": "theorem",
+   "number": 1,
+   "name": "Theorem~1",
+   "head": "Theorem~1 (Selection)"
+  },
+  "theorem.static_pair": {
+   "kind": "theorem",
+   "number": 2,
+   "name": "Theorem~2",
+   "head": "Theorem~2 (The static pair)"
+  }
+ },
+ "totals": {
+  "steps": 101,
+  "second": 92,
+  "proofs": 17,
+  "declarations": 51,
+  "axioms": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "hypotheses": 6
+ },
+ "counts": {
+  "lemma.solvability": {
+   "steps": 2,
+   "second": 2
+  },
+  "theorem.selection": {
+   "steps": 14,
+   "second": 10
+  },
+  "lemma.static_sector": {
+   "steps": 4,
+   "second": 3
+  },
+  "lemma.completeness": {
+   "steps": 7,
+   "second": 7
+  },
+  "lemma.independence": {
+   "steps": 1,
+   "second": 1
+  },
+  "proposition.closed_static": {
+   "steps": 1,
+   "second": 1
+  },
+  "proposition.polarizations": {
+   "steps": 0,
+   "second": 0
+  },
+  "proposition.post_newtonian": {
+   "steps": 1,
+   "second": 1
+  },
+  "theorem.static_pair": {
+   "steps": 10,
+   "second": 10
+  },
+  "theorem.schrodinger": {
+   "steps": 6,
+   "second": 3
+  },
+  "lemma.weight": {
+   "steps": 3,
+   "second": 3
+  },
+  "lemma.weight_limit": {
+   "steps": 4,
+   "second": 4
+  },
+  "lemma.kernel": {
+   "steps": 2,
+   "second": 2
+  },
+  "proposition.korteweg": {
+   "steps": 1,
+   "second": 1
+  },
+  "proposition.flow_beneath": {
+   "steps": 8,
+   "second": 7
+  },
+  "proposition.filter_test": {
+   "steps": 1,
+   "second": 1
+  },
+  "theorem.maxwell": {
+   "steps": 6,
+   "second": 6
+  },
+  "proposition.twist_flux": {
+   "steps": 5,
+   "second": 5
+  },
+  "proposition.charge_winding": {
+   "steps": 2,
+   "second": 2
+  },
+  "proposition.hedgehog_flux": {
+   "steps": 3,
+   "second": 3
+  },
+  "proposition.theta_term": {
+   "steps": 1,
+   "second": 1
+  },
+  "proposition.pauli_square": {
+   "steps": 1,
+   "second": 1
+  },
+  "proposition.conservation": {
+   "steps": 3,
+   "second": 3
+  },
+  "proposition.loop": {
+   "steps": 3,
+   "second": 3
+  }
+ },
+ "hypotheses": [
+  {
+   "key": "hypothesis.one_strain",
+   "numbered": true,
+   "title": "One strain",
+   "statement": "The rulers' rate of strain responds to the content's energy, current and stress, as the class's equations carry them, with one coefficient, $\\kappa = 8\\pi G/c^4$, fixed by the Newtonian limit.",
+   "sections": [
+    "3",
+    "6"
+   ]
+  },
+  {
+   "key": "hypothesis.class",
+   "numbered": true,
+   "title": "The class",
+   "statement": "Local, second order in the motion, no length, even under time reversal, for the strain's equations and the connection's; the strain's coefficients $\\alpha$, $\\beta$, $c_1$ to $c_6$; its static sector the bend family in $\\xi$.",
+   "sections": [
+    "3",
+    "5"
+   ]
+  },
+  {
+   "key": "hypothesis.relabeling",
+   "numbered": true,
+   "title": "Relabeling",
+   "statement": "No relabeling may enter: neither a change of coordinates, a change of time slicing $t \\to t + \\chi(x)$ among them, nor a change of the content's phase $S \\to S + \\lambda\\zeta(t, x)$.",
+   "sections": [
+    "3",
+    "5"
+   ]
+  },
+  {
+   "key": "hypothesis.static_weight",
+   "numbered": true,
+   "title": "The static weight",
+   "statement": "The whole is closed and weights each history between its two ends, locally and to first order in the motion, through the value of equation \\nfdeq{definition.held_form}'s metric along it alone, in a way no change of coordinates alters, and without regard to how a history's time is labeled.",
+   "sections": [
+    "4"
+   ]
+  },
+  {
+   "key": "hypothesis.continuation",
+   "numbered": true,
+   "title": "Continuation",
+   "statement": "$t = -i\\tau$.",
+   "sections": [
+    "4"
+   ]
+  },
+  {
+   "key": "hypothesis.single_valued_phase",
+   "numbered": true,
+   "title": "Single-valued phase",
+   "statement": "$S/\\lambda$ is single-valued modulo $2\\pi$.",
+   "sections": [
+    "4",
+    "5"
+   ]
+  }
+ ],
+ "map": [
+  {
+   "key": "map.depth",
+   "title": "Depth",
+   "symbol": "$U$",
+   "image": "$U = -\\ln N$, with $N$ the lapse",
+   "kind": {
+    "premise": "definition"
+   },
+   "interpretation": false
+  },
+  {
+   "key": "map.rulers",
+   "title": "Rulers",
+   "symbol": "$\\gamma_{ij} = e^{2U}\\tilde g_{ij}$",
+   "image": "spatial metric",
+   "kind": {
+    "premise": "definition"
+   },
+   "interpretation": true
+  },
+  {
+   "key": "map.river_velocity",
+   "title": "River velocity",
+   "symbol": "$b_i$",
+   "image": "shift \\claim{cited.river_model}\\nfdcite{cited.river_model}",
+   "kind": {
+    "premise": "cited, definition"
+   },
+   "interpretation": false
+  },
+  {
+   "key": "map.strain",
+   "title": "The one strain",
+   "symbol": "$K_{ij} = (D_{(i}b_{j)} - \\tfrac12\\partial_t\\gamma_{ij})/N$",
+   "image": "extrinsic curvature",
+   "kind": {
+    "premise": "definition"
+   },
+   "interpretation": true
+  },
+  {
+   "key": "map.strain_parts",
+   "title": "Dragging, waves",
+   "symbol": "vector and transverse-traceless parts of $K$",
+   "image": "gravitomagnetic part, gravitational waves",
+   "kind": {
+    "premise": "definition"
+   },
+   "interpretation": false
+  },
+  {
+   "key": "map.slicing_change",
+   "title": "The change of slicing",
+   "symbol": "$t \\to t + \\chi(x)$ leaves the equations unchanged",
+   "image": "refoliation invariance",
+   "kind": {
+    "premise": "definition"
+   },
+   "interpretation": true
+  },
+  {
+   "key": "map.phase_change",
+   "title": "The phase's relabeling",
+   "symbol": "$S \\to S + \\lambda\\zeta(t, x)$ leaves the equations unchanged",
+   "image": "gauge invariance",
+   "kind": {
+    "premise": "definition"
+   },
+   "interpretation": true
+  },
+  {
+   "key": "map.bend_family",
+   "title": "The bend family",
+   "symbol": "$\\tilde R_{ij} = 2\\xi\\,\\partial_iU\\,\\partial_jU$",
+   "image": "Einstein's static equations, at $\\xi = 1$",
+   "kind": {
+    "proved": [
+     {
+      "key": "theorem.selection"
+     }
+    ]
+   },
+   "interpretation": false
+  },
+  {
+   "key": "map.strain_equations",
+   "title": "The strain's equations",
+   "symbol": "the class",
+   "image": "Einstein's equations in $3+1$ form",
+   "kind": {
+    "proved": [
+     {
+      "key": "theorem.selection"
+     }
+    ]
+   },
+   "interpretation": false
+  },
+  {
+   "key": "map.content",
+   "title": "The content",
+   "symbol": "$T^{\\mu\\nu} = \\rho u^\\mu u^\\nu + \\tau^{\\mu\\nu}$, $\\rho = mn$",
+   "image": "the stress-energy tensor",
+   "kind": {
+    "premise": "definition"
+   },
+   "interpretation": true
+  },
+  {
+   "key": "map.riding",
+   "title": "Riding",
+   "symbol": "$-mc^2U$ for every species",
+   "image": "universal coupling, $V = -c^2U$",
+   "kind": {
+    "proved": [
+     {
+      "key": "proposition.conservation"
+     }
+    ]
+   },
+   "interpretation": false
+  },
+  {
+   "key": "map.twist",
+   "title": "Twist",
+   "symbol": "equation \\nfdeq{definition.twist}, $A_\\mu$",
+   "image": "the electromagnetic potential; its flux $\\Pi$, the electric flux",
+   "kind": {
+    "premise": "definition"
+   },
+   "interpretation": true
+  },
+  {
+   "key": "map.connection_equations",
+   "title": "The connection's equations",
+   "symbol": "the class, for $A_\\mu$",
+   "image": "Maxwell's equations",
+   "kind": {
+    "proved": [
+     {
+      "key": "theorem.maxwell"
+     }
+    ]
+   },
+   "interpretation": false
+  },
+  {
+   "key": "map.static_weight",
+   "title": "The static weight",
+   "symbol": "$e^{-(c/\\lambda)L}$, $L$ the proper length, $c/\\lambda$ the renormalized mass",
+   "image": "the Euclidean path weight, Feynman–Kac's in the Newtonian limit",
+   "kind": {
+    "proved": [
+     {
+      "key": "lemma.weight"
+     },
+     {
+      "key": "lemma.weight_limit"
+     }
+    ]
+   },
+   "interpretation": false
+  },
+  {
+   "key": "map.ends",
+   "title": "The ends",
+   "symbol": "$\\eta$, $\\eta^*$",
+   "image": "Zambrini's forward and backward heat solutions",
+   "kind": {
+    "proved": [
+     {
+      "key": "theorem.static_pair"
+     }
+    ]
+   },
+   "interpretation": false
+  },
+  {
+   "key": "map.continuation",
+   "title": "Continuation",
+   "symbol": "$t = -i\\tau$",
+   "image": "Wick rotation to real time",
+   "kind": {
+    "premise": "hypothesis"
+   },
+   "interpretation": true
+  },
+  {
+   "key": "map.density_phase",
+   "title": "Density and phase",
+   "symbol": "$n = \\eta\\eta^*$, $S = (\\lambda/2)\\ln(\\eta/\\eta^*)$",
+   "image": "Madelung's density and phase",
+   "kind": {
+    "premise": "definition"
+   },
+   "interpretation": true
+  },
+  {
+   "key": "map.flow_equations",
+   "title": "The flow's equations",
+   "symbol": "equation \\nfdeq{definition.flow} with $\\tau = \\tau_c$",
+   "image": "Madelung's equations, an Euler–Korteweg system; with the strain's equations, the Einstein–Euler–Korteweg system",
+   "kind": {
+    "proved": [
+     {
+      "key": "theorem.schrodinger"
+     },
+     {
+      "key": "proposition.korteweg"
+     }
+    ]
+   },
+   "interpretation": false
+  },
+  {
+   "key": "map.unresolved_stress",
+   "title": "Unresolved stress",
+   "symbol": "$\\tau_c$",
+   "image": "quantum stress, a Korteweg tensor; $\\nabla\\cdot\\tau_c = n\\nabla Q$",
+   "kind": {
+    "proved": [
+     {
+      "key": "theorem.schrodinger"
+     },
+     {
+      "key": "proposition.korteweg"
+     }
+    ]
+   },
+   "interpretation": false
+  },
+  {
+   "key": "map.product_of_ends",
+   "title": "Product of the ends",
+   "symbol": "$\\eta\\eta^*$",
+   "image": "Born density $\\psi^*\\psi$",
+   "kind": {
+    "proved": [
+     {
+      "key": "theorem.schrodinger"
+     }
+    ]
+   },
+   "interpretation": false
+  }
+ ],
+ "checks": [
+  {
+   "key": "lemma.solvability",
+   "modules": [
+    {
+     "name": "NestedFlow.ClosedSpace",
+     "url": "https://github.com/davidtswanson903/nested-flow-equations-deposit/blob/v0.2.0/lean/NestedFlow/ClosedSpace.lean"
+    }
+   ]
+  },
+  {
+   "key": "lemma.static_sector",
+   "modules": []
+  },
+  {
+   "key": "lemma.completeness",
+   "modules": []
+  },
+  {
+   "key": "theorem.selection",
+   "modules": []
+  },
+  {
+   "key": "lemma.independence",
+   "modules": [
+    {
+     "name": "NestedFlow.Selection",
+     "url": "https://github.com/davidtswanson903/nested-flow-equations-deposit/blob/v0.2.0/lean/NestedFlow/Selection.lean"
+    }
+   ]
+  },
+  {
+   "key": "proposition.post_newtonian",
+   "modules": [
+    {
+     "name": "NestedFlow.PostNewtonian",
+     "url": "https://github.com/davidtswanson903/nested-flow-equations-deposit/blob/v0.2.0/lean/NestedFlow/PostNewtonian.lean"
+    }
+   ]
+  },
+  {
+   "key": "proposition.polarizations",
+   "modules": [
+    {
+     "name": "NestedFlow.StrainParts",
+     "url": "https://github.com/davidtswanson903/nested-flow-equations-deposit/blob/v0.2.0/lean/NestedFlow/StrainParts.lean"
+    }
+   ]
+  },
+  {
+   "key": "proposition.closed_static",
+   "modules": []
+  },
+  {
+   "key": "lemma.weight",
+   "modules": []
+  },
+  {
+   "key": "lemma.weight_limit",
+   "modules": [
+    {
+     "name": "NestedFlow.ProperLength",
+     "url": "https://github.com/davidtswanson903/nested-flow-equations-deposit/blob/v0.2.0/lean/NestedFlow/ProperLength.lean"
+    }
+   ]
+  },
+  {
+   "key": "theorem.static_pair",
+   "modules": [
+    {
+     "name": "NestedFlow.TwoDrifts",
+     "url": "https://github.com/davidtswanson903/nested-flow-equations-deposit/blob/v0.2.0/lean/NestedFlow/TwoDrifts.lean"
+    }
+   ]
+  },
+  {
+   "key": "theorem.schrodinger",
+   "modules": [
+    {
+     "name": "NestedFlow.HeatPair",
+     "url": "https://github.com/davidtswanson903/nested-flow-equations-deposit/blob/v0.2.0/lean/NestedFlow/HeatPair.lean"
+    },
+    {
+     "name": "NestedFlow.Continuation",
+     "url": "https://github.com/davidtswanson903/nested-flow-equations-deposit/blob/v0.2.0/lean/NestedFlow/Continuation.lean"
+    },
+    {
+     "name": "NestedFlow.QuantumStress",
+     "url": "https://github.com/davidtswanson903/nested-flow-equations-deposit/blob/v0.2.0/lean/NestedFlow/QuantumStress.lean"
+    },
+    {
+     "name": "NestedFlow.Madelung",
+     "url": "https://github.com/davidtswanson903/nested-flow-equations-deposit/blob/v0.2.0/lean/NestedFlow/Madelung.lean"
+    },
+    {
+     "name": "NestedFlow.Schrodinger",
+     "url": "https://github.com/davidtswanson903/nested-flow-equations-deposit/blob/v0.2.0/lean/NestedFlow/Schrodinger.lean"
+    },
+    {
+     "name": "NestedFlow.Circulation",
+     "url": "https://github.com/davidtswanson903/nested-flow-equations-deposit/blob/v0.2.0/lean/NestedFlow/Circulation.lean"
+    }
+   ]
+  },
+  {
+   "key": "proposition.korteweg",
+   "modules": []
+  },
+  {
+   "key": "lemma.kernel",
+   "modules": [
+    {
+     "name": "NestedFlow.WalkResolvent",
+     "url": "https://github.com/davidtswanson903/nested-flow-equations-deposit/blob/v0.2.0/lean/NestedFlow/WalkResolvent.lean"
+    }
+   ]
+  },
+  {
+   "key": "proposition.flow_beneath",
+   "modules": []
+  },
+  {
+   "key": "proposition.filter_test",
+   "modules": []
+  },
+  {
+   "key": "theorem.maxwell",
+   "modules": [
+    {
+     "name": "NestedFlow.LightCone",
+     "url": "https://github.com/davidtswanson903/nested-flow-equations-deposit/blob/v0.2.0/lean/NestedFlow/LightCone.lean"
+    }
+   ]
+  },
+  {
+   "key": "proposition.theta_term",
+   "modules": []
+  },
+  {
+   "key": "proposition.twist_flux",
+   "modules": []
+  },
+  {
+   "key": "proposition.charge_winding",
+   "modules": []
+  },
+  {
+   "key": "proposition.hedgehog_flux",
+   "modules": []
+  },
+  {
+   "key": "proposition.pauli_square",
+   "modules": []
+  },
+  {
+   "key": "proposition.conservation",
+   "modules": []
+  },
+  {
+   "key": "proposition.loop",
+   "modules": []
+  }
+ ],
+ "ports": [
+  {
+   "key": "cited.constraints_from_slicing",
+   "title": "Einstein's constraints from slicing independence",
+   "cited": true,
+   "port": "restricted",
+   "detail": "inside the class, \\nfdref{hypothesis.class}",
+   "by": [
+    "\\nfdplain{theorem.selection}, steps~6 and 12"
+   ]
+  },
+  {
+   "key": "cited.constraint_propagation",
+   "title": "The selection from the constraints' propagation",
+   "cited": true,
+   "port": "restricted",
+   "detail": "inside the class, \\nfdref{hypothesis.class}",
+   "by": [
+    "\\nfdplain{theorem.selection}, steps~6, 9 and 12"
+   ]
+  },
+  {
+   "key": "cited.lovelock_uniqueness",
+   "title": "Uniqueness of Einstein's tensor",
+   "cited": true,
+   "port": "restricted",
+   "detail": "inside the class, \\nfdref{hypothesis.class}",
+   "by": [
+    "\\nfdplain{theorem.selection}, steps~6 and 12"
+   ]
+  },
+  {
+   "key": "cited.filtering_identity",
+   "title": "Filtering and the identity across levels",
+   "cited": true,
+   "port": "exact",
+   "detail": "",
+   "by": [
+    "Proof (Germano's identity, in Lean)"
+   ]
+  },
+  {
+   "key": "cited.river_model",
+   "title": "The river model",
+   "cited": true,
+   "port": "restricted",
+   "detail": "the shift as the velocity of the slices' points, \\nfdref{definition.river_velocity}",
+   "by": [
+    "its step~1"
+   ]
+  },
+  {
+   "key": "cited.fredholm_alternative",
+   "title": "The Fredholm alternative",
+   "cited": true,
+   "port": "restricted",
+   "detail": "the torus, closed space's model, as \\nfdplain{lemma.solvability}, step~1 sets it",
+   "by": [
+    "\\nfdplain{lemma.solvability}, steps~1 and 2",
+    "Proof (Solvability on closed space, in Lean)"
+   ]
+  },
+  {
+   "key": "cited.adm_equations",
+   "title": "Einstein's member of the class",
+   "cited": true,
+   "port": "exact",
+   "detail": "",
+   "by": [
+    "its step~1",
+    "\\nfdplain{theorem.selection}, step~3"
+   ]
+  },
+  {
+   "key": "cited.post_newtonian",
+   "title": "The post-Newtonian limit",
+   "cited": true,
+   "port": "restricted",
+   "detail": "the static, spherically symmetric field of the bend family's member, \\nfdref{definition.bend_family}",
+   "by": [
+    "\\nfdplain{proposition.post_newtonian}, step~1",
+    "Proof (The coefficients at the family's two ends, in Lean)"
+   ]
+  },
+  {
+   "key": "cited.polarizations",
+   "title": "The two polarizations",
+   "cited": true,
+   "port": "restricted",
+   "detail": "the strain's tensor part along each direction, \\nfdref{definition.strain_parts}",
+   "by": [
+    "Proof (The two polarizations, in Lean)",
+    "Proof (The projector transverse and traceless, in Lean)"
+   ]
+  },
+  {
+   "key": "cited.free_particle_action",
+   "title": "A free particle's action",
+   "cited": true,
+   "port": "restricted",
+   "detail": "the held form's metrics continued to imaginary time, \\nfdref{definition.held_form} and \\nfdref{hypothesis.continuation}",
+   "by": [
+    "\\nfdplain{lemma.weight}, steps~1, 2 and 3",
+    "\\nfdplain{lemma.weight_limit}, step~1",
+    "Proof (The proper length's expansion, in Lean)"
+   ]
+  },
+  {
+   "key": "cited.feynman_kac",
+   "title": "The Feynman–Kac formula",
+   "cited": true,
+   "port": "exact",
+   "detail": "",
+   "by": [
+    "\\nfdplain{lemma.weight_limit}, step~3",
+    "\\nfdplain{theorem.static_pair}, steps~2 and 3"
+   ]
+  },
+  {
+   "key": "cited.schrodinger_problem",
+   "title": "Schrödinger's problem",
+   "cited": true,
+   "port": "exact",
+   "detail": "",
+   "by": [
+    "\\nfdplain{theorem.static_pair}, steps~2 and 4"
+   ]
+  },
+  {
+   "key": "cited.bernstein_processes",
+   "title": "Bernstein processes",
+   "cited": true,
+   "port": "exact",
+   "detail": "",
+   "by": [
+    "\\nfdplain{theorem.static_pair}, steps~2, 5 and 6"
+   ]
+  },
+  {
+   "key": "cited.telegraph",
+   "title": "The telegraph equation",
+   "cited": true,
+   "port": "exact",
+   "detail": "",
+   "by": [
+    "\\nfdplain{proposition.flow_beneath}, step~6"
+   ]
+  },
+  {
+   "key": "cited.random_walk_field",
+   "title": "The random-walk representation of the free field",
+   "cited": true,
+   "port": "restricted",
+   "detail": "the free walk, weighted by one factor per step, \\nfdref{hypothesis.static_weight}",
+   "by": [
+    "\\nfdplain{lemma.kernel}, step~1",
+    "Proof (The walk resolvent on the periodic lattice, in Lean)"
+   ]
+  },
+  {
+   "key": "cited.reflection_positivity",
+   "title": "Reflection positivity",
+   "cited": true,
+   "port": "restricted",
+   "detail": "the free scalar of the static weight, \\nfdref{hypothesis.static_weight}",
+   "by": [
+    "its step~1"
+   ]
+  },
+  {
+   "key": "cited.velocity_correlation",
+   "title": "Diffusion by continuous movements",
+   "cited": true,
+   "port": "exact",
+   "detail": "",
+   "by": [
+    "\\nfdplain{proposition.flow_beneath}, step~5"
+   ]
+  },
+  {
+   "key": "cited.stream_continuation",
+   "title": "The telegraph process continued",
+   "cited": true,
+   "port": "exact",
+   "detail": "",
+   "by": [
+    "\\nfdplain{proposition.flow_beneath}, step~8"
+   ]
+  },
+  {
+   "key": "cited.positive_filter",
+   "title": "Realizability of a filtered stress",
+   "cited": true,
+   "port": "exact",
+   "detail": "",
+   "by": [
+    "its step~1"
+   ]
+  },
+  {
+   "key": "cited.hydrodynamic_form",
+   "title": "The hydrodynamic form",
+   "cited": true,
+   "port": "relabeled",
+   "detail": "under $\\psi = \\sqrt n\\,e^{iS/\\lambda}$, from the density and the phase to $\\psi$ and back wherever $n > 0$, stated at \\texttt{workings/\\allowbreak{}pair\\_\\allowbreak{}equivalence.\\allowbreak{}py}, line 135",
+   "by": [
+    "\\nfdplain{theorem.schrodinger}, step~5",
+    "Proof (Madelung's polar form, in Lean)"
+   ]
+  },
+  {
+   "key": "cited.quantization_condition",
+   "title": "The hydrodynamic form's quantization condition",
+   "cited": true,
+   "port": "exact",
+   "detail": "",
+   "by": [
+    "\\nfdplain{theorem.schrodinger}, step~6",
+    "Proof (Circulation in quanta, in Lean)"
+   ]
+  },
+  {
+   "key": "cited.single_valuedness",
+   "title": "Single-valuedness",
+   "cited": true,
+   "port": "exact",
+   "detail": "",
+   "by": [
+    "its step~1",
+    "\\nfdplain{theorem.schrodinger}, step~6",
+    "Proof (Circulation in quanta, in Lean)"
+   ]
+  },
+  {
+   "key": "cited.osmotic_velocity",
+   "title": "The osmotic velocity",
+   "cited": true,
+   "port": "exact",
+   "detail": "",
+   "by": [
+    "\\nfdplain{theorem.static_pair}, step~5",
+    "\\nfdplain{theorem.schrodinger}, step~3"
+   ]
+  },
+  {
+   "key": "cited.korteweg_fluid",
+   "title": "Madelung's fluid as an Euler–Korteweg fluid",
+   "cited": true,
+   "port": "exact",
+   "detail": "",
+   "by": [
+    "\\nfdplain{proposition.korteweg}, step~1"
+   ]
+  },
+  {
+   "key": "cited.mehler_kernel",
+   "title": "Mehler's kernel",
+   "cited": false,
+   "port": "relabeled",
+   "detail": "under $w = e^{-\\omega\\tau}$, $\\xi = x\\sqrt{\\omega/\\lambda}$, $\\eta = x_0\\sqrt{\\omega/\\lambda}$, from Mehler's sum in $w$, $\\xi$ and $\\eta$ to the oscillator's kernel in $\\tau$, $x$ and $x_0$, stated at \\texttt{workings/\\allowbreak{}mehler.\\allowbreak{}py}, line 49",
+   "by": [
+    "its step~1",
+    "\\nfdplain{theorem.static_pair}, step~2"
+   ]
+  },
+  {
+   "key": "cited.iterative_fitting",
+   "title": "Iterative proportional fitting",
+   "cited": false,
+   "port": "restricted",
+   "detail": "the chain's positive kernel, the instance \\nfdplain{theorem.static_pair}, step~4 sets",
+   "by": [
+    "\\nfdplain{theorem.static_pair}, step~4"
+   ]
+  },
+  {
+   "key": "cited.h_transform",
+   "title": "Doob's h-transform",
+   "cited": false,
+   "port": "restricted",
+   "detail": "the generator of the weighted diffusion, \\nfdref{lemma.weight_limit}",
+   "by": [
+    "\\nfdplain{theorem.static_pair}, step~5"
+   ]
+  },
+  {
+   "key": "cited.phase_connection",
+   "title": "The phase's connection",
+   "cited": true,
+   "port": "restricted",
+   "detail": "the phase of the content's Schrödinger equation, \\nfdref{theorem.schrodinger} and \\nfdref{definition.phase_change}",
+   "by": [
+    "\\nfdplain{theorem.maxwell}, step~1"
+   ]
+  },
+  {
+   "key": "cited.sphere_maps",
+   "title": "Maps of the sphere into the circle and the three-sphere",
+   "cited": true,
+   "port": "restricted",
+   "detail": "the flux's and the degree's vanishing on a sphere where the phase is single-valued, \\nfdref{hypothesis.single_valued_phase}",
+   "by": [
+    "its steps~1 and 2",
+    "\\nfdplain{proposition.twist_flux}, steps~3 and 4"
+   ]
+  },
+  {
+   "key": "cited.particle_vortex",
+   "title": "The duality between particles and vortices",
+   "cited": true,
+   "port": "restricted",
+   "detail": "the twist's planar form, \\nfdref{definition.twist}",
+   "by": [
+    "\\nfdplain{proposition.charge_winding}, step~2"
+   ]
+  },
+  {
+   "key": "cited.texture_curvature",
+   "title": "A texture's phase curvature",
+   "cited": false,
+   "port": "exact",
+   "detail": "",
+   "by": [
+    "its step~1",
+    "\\nfdplain{proposition.hedgehog_flux}, step~1"
+   ]
+  },
+  {
+   "key": "cited.patches",
+   "title": "A phase on patches",
+   "cited": false,
+   "port": "restricted",
+   "detail": "the hedgehog, the instance \\nfdplain{proposition.hedgehog_flux}, step~1 sets",
+   "by": [
+    "\\nfdplain{proposition.hedgehog_flux}, step~1"
+   ]
+  },
+  {
+   "key": "cited.dirac_condition",
+   "title": "Dirac's condition",
+   "cited": true,
+   "port": "restricted",
+   "detail": "a two-component content with no node on a sphere, as \\nfdplain{proposition.hedgehog_flux}, step~2 takes it",
+   "by": [
+    "\\nfdplain{proposition.hedgehog_flux}, step~2"
+   ]
+  },
+  {
+   "key": "cited.first_order_pauli",
+   "title": "Pauli's equation in first-order form",
+   "cited": true,
+   "port": "restricted",
+   "detail": "the first-order operator's square, \\nfdplain{proposition.pauli_square}, step~1",
+   "by": [
+    "\\nfdplain{proposition.pauli_square}, step~1"
+   ]
+  },
+  {
+   "key": "cited.schrodinger_newton",
+   "title": "The Schrödinger–Newton equation",
+   "cited": true,
+   "port": "exact",
+   "detail": "",
+   "by": [
+    "\\nfdplain{proposition.loop}, steps~1 and 3"
+   ]
+  }
+ ]
+}

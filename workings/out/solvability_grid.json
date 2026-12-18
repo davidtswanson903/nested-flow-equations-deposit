@@ -1,0 +1,69 @@
+{
+ "working": "workings/solvability_grid.py",
+ "passed": 6,
+ "failed": 0,
+ "seconds": 0.1,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/solvability_grid.py": "0f2335bd0bf48aa62767a318bcefacf8ec6991edf70844a1c85c2a3650598ff4"
+ },
+ "checks": [
+  {
+   "step": "step.solvability.mean",
+   "name": "spectral",
+   "route": "second",
+   "label": "on a 16³ periodic grid the spectral Laplacian of three fields, with means 0, 1 and −2.5, has mean zero to rounding, relative to its largest value",
+   "pass": true,
+   "detail": "relative mean 1.6e-18; relative mean 7.7e-19; relative mean 0.0e+00",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.solvability.mean",
+   "name": "lattice",
+   "route": "second",
+   "label": "the lattice Laplacian of an integer field sums to exactly zero over the grid",
+   "pass": true,
+   "detail": "sum 0",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.solvability.solution",
+   "name": "solve",
+   "route": "second",
+   "label": "with f’s mean removed, solving mode by mode meets ∇²U = f to rounding",
+   "pass": true,
+   "detail": "relative residual 4.8e-15",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.solvability.solution",
+   "name": "mean_left",
+   "route": "second",
+   "label": "with a mean of 0.75 left in f, the residual ∇²U − f stays at −0.75 at every point",
+   "pass": true,
+   "detail": "residual mean -0.750000000000; spread 1.0e-16",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.solvability.solution",
+   "name": "constant",
+   "route": "second",
+   "label": "a solution with another constant mode differs from the first by that constant alone, and one mode of the grid’s, the constant, has |k|² = 0",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.solvability.solution",
+   "name": "lattice_kernel",
+   "route": "second",
+   "label": "the lattice Laplacian on a 4³ grid, as a matrix, has rank one less than its size, its null space the constant",
+   "pass": true,
+   "detail": "rank 63 of 64",
+   "seconds": 0.0
+  }
+ ],
+ "displays": []
+}

@@ -1,0 +1,87 @@
+{
+ "working": "workings/charge_winding.py",
+ "passed": 8,
+ "failed": 0,
+ "seconds": 1.1,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/charge_winding.py": "2280036f6c4a33f1e9eec93e04a2f8307ba7575abe262f170c201359efa8bbb9"
+ },
+ "checks": [
+  {
+   "step": "step.charge_winding.integer",
+   "name": "period",
+   "route": "first",
+   "label": "e^(2πik) = 1 for every integer k, and ≠ 1 at k = 1/2, 1/3, 2/5 and √2: ζ and ζ + 2π are one relabeling of a content only when its winding k is an integer",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.charge_winding.integer",
+   "name": "covariant",
+   "route": "first",
+   "label": "with A_μ → A_μ + (mλ/q)∂_μζ and ψ_k → e^{ikζ}ψ_k, the derivative ∂_μψ_k − i(kq/mλ)A_μψ_k turns by e^{ikζ} too: the content enters the connection with charge kq",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.charge_winding.integer",
+   "name": "additive",
+   "route": "first",
+   "label": "a composite ψ₁ψ₂ of windings k₁ and k₂ turns as e^{i(k₁ + k₂)ζ}: its charge is (k₁ + k₂)q, so charges add because phases do",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.charge_winding.integer",
+   "name": "numeric",
+   "route": "second",
+   "label": "the phase of e^{ikζ} followed round ζ ∈ [0, 2π] gains 2πk and closes for k = −2, −1, 1 and 3, and fails to close for k = 1/2, 3/2 and 1/4; the covariant derivative’s turning by e^{ikζ} at three random points by central differences, within 10⁻⁶",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.8
+  },
+  {
+   "step": "step.charge_winding.planar_dual",
+   "name": "divergence",
+   "route": "first",
+   "label": "Π = κ_φ(∂_yφ, −∂_xφ) with φ = N arg(x + iy) has no divergence away from the winding",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.8
+  },
+  {
+   "step": "step.charge_winding.planar_dual",
+   "name": "stokes",
+   "route": "first",
+   "label": "on every curve, with outward normal n dl = (dY, −dX), Π·n dl = κ_φ dφ for every φ: the flux out of a closed loop is κ_φ times φ’s change round it",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.9
+  },
+  {
+   "step": "step.charge_winding.planar_dual",
+   "name": "flux",
+   "route": "first",
+   "label": "out of every circle round a winding N the flux is 2πκ_φN: the winding is a charge of the dual connection",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.9
+  },
+  {
+   "step": "step.charge_winding.planar_dual",
+   "name": "ellipses",
+   "route": "second",
+   "label": "κ_φ = 1, N = 1 and −2: the flux out of an ellipse round the winding is 2πN and out of one beside it 0, by Gauss–Legendre quadrature, within 10⁻¹⁰",
+   "pass": true,
+   "detail": "N = 1, round: 6.2831853072; N = 1, beside: -0.0000000000; N = -2, round: -12.5663706144; N = -2, beside: 0.0000000000",
+   "seconds": 1.0
+  }
+ ],
+ "displays": []
+}

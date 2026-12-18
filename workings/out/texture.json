@@ -1,0 +1,78 @@
+{
+ "working": "workings/texture.py",
+ "passed": 7,
+ "failed": 0,
+ "seconds": 1.0,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/texture.py": "300a2ec8fdec8943d3981d09801aa6510634c6270a6da56af284a4f142e773c1"
+ },
+ "checks": [
+  {
+   "step": "step.texture_curvature.general",
+   "name": "identity",
+   "route": "first",
+   "label": "for ψ₁ = a + ib, ψ₂ = c + id with general second-order jets, d(Im ψ†dψ/|ψ|²) = ½ n·(∂_un × ∂_vn) du∧dv at the point, n = ψ†σψ/|ψ|², a rational identity in 24 coefficients",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.texture_curvature.general",
+   "name": "differences",
+   "route": "second",
+   "label": "at random points of ten random cubic fields, the curl of the connection and half n’s area form by central differences agree to 10⁻⁵",
+   "pass": true,
+   "detail": "largest 1.5e-07",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.sphere_maps.one_phase_flux",
+   "name": "stokes_form",
+   "route": "first",
+   "label": "for a general one-form α and direction e, the flux two-form of α × e, ½ε_ijk(α × e)_i dx^j∧dx^k, equals −d(hα) + h dα with h = e·x",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.sphere_maps.one_phase_flux",
+   "name": "closed",
+   "route": "first",
+   "label": "for a general nodeless ψ = a + ib, α = Im dψ/ψ is closed, dα = 0, whether or not a phase θ with dθ = α is single-valued; so the flux is −∫d(hα) = 0 on the closed sphere",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.5
+  },
+  {
+   "step": "step.sphere_maps.one_phase_flux",
+   "name": "quadrature",
+   "route": "second",
+   "label": "by quadrature on the unit sphere the flux of ∇θ × e is zero to 10⁻⁶ for two nodeless fields, and 4π for ψ = x + iy, whose nodes at the poles make θ singular there",
+   "pass": true,
+   "detail": "nodeless -4.9e-16, 1.2e-14; with nodes 12.566428",
+   "seconds": 0.7
+  },
+  {
+   "step": "step.sphere_maps.degree_zero",
+   "name": "poles",
+   "route": "first",
+   "label": "for components with general quadratic real and imaginary parts, single-valued, A(∂_φ) is zero at both poles, so by Stokes ∫F = ∫dA = 0 and, F being half n’s area form, n’s degree is zero; the hedgehog’s A(∂_φ) = sin²(ϑ/2) tends to 1 at the south pole, where its components are not single-valued, and gives ∫F = 2π, degree 1",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.7
+  },
+  {
+   "step": "step.sphere_maps.degree_zero",
+   "name": "quadrature",
+   "route": "second",
+   "label": "by quadrature, to 10⁻⁵, the degree is zero for ψ = (z, x + iy) and ψ = (2 + x, y + iz), single-valued and nodeless on the unit sphere, and one for the hedgehog",
+   "pass": true,
+   "detail": "-1.79e-12, 1.46e-06, 1.00e+00",
+   "seconds": 1.0
+  }
+ ],
+ "displays": []
+}

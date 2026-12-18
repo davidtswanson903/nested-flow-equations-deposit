@@ -1,0 +1,106 @@
+{
+ "working": "workings/conservation.py",
+ "passed": 8,
+ "failed": 0,
+ "seconds": 109.8,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/conservation.py": "866aca03b5910c372908958cfb9ffb28bfc60ab922ddb93a7d76391055a0b929"
+ },
+ "checks": [
+  {
+   "step": "step.conservation.bianchi",
+   "name": "jets",
+   "route": "first",
+   "label": "∇_μG^μν vanishes exactly at the origin of every sampled metric, whose 3-jet there is random and rational and whose Einstein tensor there is nonzero",
+   "pass": true,
+   "detail": "seeds [1, 2, 3]; inverse exact through degree 3: [True, True, True]; G^μν(0) ≠ 0: [True, True, True]",
+   "seconds": 19.7
+  },
+  {
+   "step": "step.conservation.bianchi",
+   "name": "held_form",
+   "route": "second",
+   "label": "on the held form with U(t, x) and g̃ flat, ∇_μG^μν vanishes identically, and G^μν does not",
+   "pass": true,
+   "detail": "",
+   "seconds": 20.0
+  },
+  {
+   "step": "step.conservation.newtonian",
+   "name": "projections",
+   "route": "first",
+   "label": "on the slices E, J_i and S_ij lead with ρc², ρc v_i and ρv_iv_j + τ_ij",
+   "pass": true,
+   "detail": "",
+   "seconds": 20.5
+  },
+  {
+   "step": "step.conservation.newtonian",
+   "name": "continuity",
+   "route": "first",
+   "label": "the time component of ∇_μT^μν, written (1/√−g)∂_μ(√−g T^μν) + Γ^ν_μλT^μλ, leads with continuity",
+   "pass": true,
+   "detail": "",
+   "seconds": 25.1
+  },
+  {
+   "step": "step.conservation.newtonian",
+   "name": "euler",
+   "route": "first",
+   "label": "its space components lead with Euler: the unresolved stress τ enters through ∂_jτ_ij and the depth through −ρ∂_iV",
+   "pass": true,
+   "detail": "",
+   "seconds": 25.1
+  },
+  {
+   "step": "step.conservation.newtonian",
+   "name": "christoffel_form",
+   "route": "second",
+   "label": "written ∂_μT^μν + Γ^μ_μλT^λν + Γ^ν_μλT^μλ, with g̃ = δ + h/c² for any symmetric h, the divergence leads with the same continuity and Euler, h dropping out",
+   "pass": true,
+   "detail": "",
+   "seconds": 109.7
+  },
+  {
+   "step": "step.conservation.riding",
+   "name": "geodesic",
+   "route": "first",
+   "label": "a free history, u^μ∇_μu^ν = 0, accelerates as d²x^i/dt² = −∂_iV at leading order, and no mass enters",
+   "pass": true,
+   "detail": "",
+   "seconds": 109.7
+  },
+  {
+   "step": "step.conservation.riding",
+   "name": "flow",
+   "route": "second",
+   "label": "Euler with τ = 0, less v_i times continuity, is ρ(Dv_i/Dt + ∂_iV): each element of the flow moves as Dv_i/Dt = −∂_iV",
+   "pass": true,
+   "detail": "",
+   "seconds": 109.8
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.conservation.continuity",
+   "step": "step.conservation.newtonian",
+   "file": "paper/displays/display.conservation.continuity.tex",
+   "sha256": "b17f8eae00947212980ab322c457dc2bd2f248c12aab21c17ae3135671a082de"
+  },
+  {
+   "key": "display.conservation.euler",
+   "step": "step.conservation.newtonian",
+   "file": "paper/displays/display.conservation.euler.tex",
+   "sha256": "285d01cfbea2fe92289231f8bd103052dd507625aa09d1868c3f13b17008532e"
+  },
+  {
+   "key": "display.conservation.riding",
+   "step": "step.conservation.riding",
+   "file": "paper/displays/display.conservation.riding.tex",
+   "sha256": "3faa566356d70492f68ceee0725101ed0af1175792a65b4c7227b59c104f1b34"
+  }
+ ]
+}

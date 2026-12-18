@@ -1,0 +1,187 @@
+{
+ "working": "workings/theorem1_spherical.py",
+ "passed": 15,
+ "failed": 0,
+ "seconds": 6.7,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/theorem1_spherical.py": "2ee593fbeb0fd281d1d85caa301b33c0069281ee8c01e6df7ed37f7b4b0a1cb1"
+ },
+ "checks": [
+  {
+   "step": "step.selection.bend.static_curvature",
+   "name": "series",
+   "route": "first",
+   "label": "γ⁻¹ and −1/N² are exact through degree 1 about p",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.1
+  },
+  {
+   "step": "step.selection.bend.static_curvature",
+   "name": "space",
+   "route": "first",
+   "label": "R⁽⁴⁾_ij = R_ij − D_iD_jN/N at a point, for general γ and N",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.1
+  },
+  {
+   "step": "step.selection.bend.static_curvature",
+   "name": "mixed",
+   "route": "first",
+   "label": "R⁽⁴⁾_ti = 0 at a point, for general γ and N",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.1
+  },
+  {
+   "step": "step.selection.bend.static_curvature",
+   "name": "time",
+   "route": "first",
+   "label": "R⁽⁴⁾_tt = N D²N at a point, for general γ and N",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.1
+  },
+  {
+   "step": "step.selection.bend.static_curvature",
+   "name": "einstein_nn",
+   "route": "first",
+   "label": "G_nn = G_tt/N² = ½R at a point, for general γ and N",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.1
+  },
+  {
+   "step": "step.selection.bend.static_curvature",
+   "name": "momentum",
+   "route": "first",
+   "label": "the momentum identity’s right side, −N(R_ij − D_iD_jN/N)χ^j − (D²N)χ_i, is −N(G_nn χ_i + G_ij χ^j) at a point, for general γ, N and χ",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.3
+  },
+  {
+   "step": "step.selection.bend.spherical",
+   "name": "conditions",
+   "route": "first",
+   "label": "on g̃ = dr² + f² dΩ², R̃_ij − 2ξ ∂_iU ∂_jU = diag(−2(f″/f + ξU′²), 1 − (ff′)′, (1 − (ff′)′) sin²θ) and f² Δ̃U = (f²U′)′: the family’s conditions are f″/f = −ξU′², (ff′)′ = 1 and (f²U′)′ = 0",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.3
+  },
+  {
+   "step": "step.selection.bend.spherical",
+   "name": "family",
+   "route": "first",
+   "label": "on the family, δV_i less 2(1 − ξ)N ∂_iU (∇U·∇χ) leaves no terms, in the r, θ and φ components, for every χ(r, θ, φ)",
+   "pass": true,
+   "detail": "terms left 0",
+   "seconds": 2.9
+  },
+  {
+   "step": "step.selection.bend.spherical",
+   "name": "coefficient",
+   "route": "first",
+   "label": "δV_i = κ N ∂_iU (∇U·∇χ) on the family with κ solved for: κ = 2(1 − ξ), display.selection.bend_momentum’s coefficient",
+   "pass": true,
+   "detail": "κ = -2*(xi - 1)",
+   "seconds": 2.9
+  },
+  {
+   "step": "step.selection.bend.static_curvature",
+   "name": "coframe",
+   "route": "second",
+   "label": "the coframe’s connection is torsion-free and metric, in four dimensions and in three, and its curvature has the coordinate route’s sign: the unit sphere’s Ricci tensor is δ_ab",
+   "pass": true,
+   "detail": "",
+   "seconds": 3.2
+  },
+  {
+   "step": "step.selection.bend.static_curvature",
+   "name": "coframe_curvature",
+   "route": "second",
+   "label": "on the spherical held form, for every U(r) and f(r), by Cartan’s structure equations in the frame: R⁽⁴⁾_ab = R_ab − D_aD_bN/N, R⁽⁴⁾_0a = 0, N²R⁽⁴⁾_00 = R⁽⁴⁾_tt = N D²N and G_00 = G_nn = ½R",
+   "pass": true,
+   "detail": "",
+   "seconds": 3.2
+  },
+  {
+   "step": "step.selection.bend.static_curvature",
+   "name": "coframe_momentum",
+   "route": "second",
+   "label": "on the same, the momentum identity’s right side, −N(R_ab − D_aD_bN/N)χ^b − (D²N)χ_a, is −N(G_nn χ_a + G_ab χ^b) for every χ(r, θ, φ)",
+   "pass": true,
+   "detail": "",
+   "seconds": 3.6
+  },
+  {
+   "step": "step.selection.bend.static_curvature",
+   "name": "coframe_plant",
+   "route": "second",
+   "label": "the coframe route tells a wrong form apart: R_ab + D_aD_bN/N is not R⁽⁴⁾_ab there",
+   "pass": true,
+   "detail": "",
+   "seconds": 3.6
+  },
+  {
+   "step": "step.selection.bend.spherical",
+   "name": "einstein",
+   "route": "second",
+   "label": "on the member’s field, by the coframe, N(G_nn χ_a + G_ab χ^b) less −2(1 − ξ)N ∂_aU (∇U·∇χ) leaves no terms, in the r, θ and φ components, for every χ(r, θ, φ)",
+   "pass": true,
+   "detail": "terms left 0",
+   "seconds": 4.9
+  },
+  {
+   "step": "step.selection.bend.spherical",
+   "name": "einstein_plant",
+   "route": "second",
+   "label": "the route tells a wrong coefficient apart: 2(1 + ξ) in place of 2(1 − ξ) leaves terms",
+   "pass": true,
+   "detail": "planted terms left 1",
+   "seconds": 6.7
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.selection.static_ricci_space",
+   "step": "step.selection.bend.static_curvature",
+   "file": "paper/displays/display.selection.static_ricci_space.tex",
+   "sha256": "599c4530427561fe17b9981bc4b8003828a253d5ced77f7abc5e8414b7d61035"
+  },
+  {
+   "key": "display.selection.static_ricci_time",
+   "step": "step.selection.bend.static_curvature",
+   "file": "paper/displays/display.selection.static_ricci_time.tex",
+   "sha256": "e855728db5d32a948c310dc801f6b798841e851e5919f9d2d064a9b178006df3"
+  },
+  {
+   "key": "display.selection.static_einstein_nn",
+   "step": "step.selection.bend.static_curvature",
+   "file": "paper/displays/display.selection.static_einstein_nn.tex",
+   "sha256": "b0983672ed97b3cce979d5a25c83aa638b26e50b5ae7753c47ecc9dda6cd09d6"
+  },
+  {
+   "key": "display.selection.static_momentum",
+   "step": "step.selection.bend.static_curvature",
+   "file": "paper/displays/display.selection.static_momentum.tex",
+   "sha256": "8049609f2fe06124f6b47bb618ecad0ca3dae447564d494560861c596b7bfb93"
+  },
+  {
+   "key": "display.selection.bend_spherical",
+   "step": "step.selection.bend.spherical",
+   "file": "paper/displays/display.selection.bend_spherical.tex",
+   "sha256": "460014d63f778a43ec5d844d3f9869d90f7ee74ba14d8739c3719b2d1929432e"
+  },
+  {
+   "key": "display.selection.bend_einstein",
+   "step": "step.selection.bend.spherical",
+   "file": "paper/displays/display.selection.bend_einstein.tex",
+   "sha256": "dc613ee42141b5b8ccb09c64c27f517734c5273ff33e891a1208dc432d5c4ba2"
+  }
+ ]
+}

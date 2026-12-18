@@ -1,0 +1,151 @@
+{
+ "working": "workings/class_count.py",
+ "passed": 11,
+ "failed": 0,
+ "seconds": 8.3,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/class_count.py": "55c928488be747f93660066ff711010cbaf44c60ff111885f7a7a300fc0879be"
+ },
+ "checks": [
+  {
+   "step": "step.completeness.count",
+   "name": "scalar",
+   "route": "first",
+   "label": "the scalar equation: the named terms span every contraction the conditions allow and are independent, under each choice",
+   "pass": true,
+   "detail": "L0 P0 5; L0 P1 5; L1 P0 7; L1 P1 7; L2 P0 8; L2 P1 8",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.completeness.count",
+   "name": "scalar values",
+   "route": "second",
+   "label": "the scalar equation: the same, on random rational tensors, with the same dimension in each parity under each choice",
+   "pass": true,
+   "detail": "L0 P0 5; L0 P1 5; L1 P0 7; L1 P1 7; L2 P0 8; L2 P1 8",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.completeness.count",
+   "name": "balance",
+   "route": "first",
+   "label": "the balance equation: the named terms span every contraction the conditions allow and are independent, under each choice",
+   "pass": true,
+   "detail": "L0 P0 10; L0 P1 12; L1 P0 13; L1 P1 15; L2 P0 14; L2 P1 16",
+   "seconds": 6.2
+  },
+  {
+   "step": "step.completeness.count",
+   "name": "balance values",
+   "route": "second",
+   "label": "the balance equation: the same, on random rational tensors, with the same dimension in each parity under each choice",
+   "pass": true,
+   "detail": "L0 P0 10; L0 P1 12; L1 P0 13; L1 P1 15; L2 P0 14; L2 P1 16",
+   "seconds": 6.2
+  },
+  {
+   "step": "step.completeness.count",
+   "name": "momentum",
+   "route": "first",
+   "label": "the momentum equation: the named terms span every contraction the conditions allow and are independent, under each choice",
+   "pass": true,
+   "detail": "L0 P0 4; L0 P1 4; L1 P0 6; L1 P1 6; L2 P0 6; L2 P1 6",
+   "seconds": 8.0
+  },
+  {
+   "step": "step.completeness.count",
+   "name": "momentum values",
+   "route": "second",
+   "label": "the momentum equation: the same, on random rational tensors, with the same dimension in each parity under each choice",
+   "pass": true,
+   "detail": "L0 P0 4; L0 P1 4; L1 P0 6; L1 P1 6; L2 P0 6; L2 P1 6",
+   "seconds": 8.0
+  },
+  {
+   "step": "step.completeness.evenness",
+   "name": "none without the volume form",
+   "route": "first",
+   "label": "with no volume form evenness removes nothing in any equation, under each choice of the lapse rate",
+   "pass": true,
+   "detail": "scalar L0 0; scalar L1 0; scalar L2 0; balance L0 0; balance L1 0; balance L2 0; momentum L0 0; momentum L1 0; momentum L2 0",
+   "seconds": 8.0
+  },
+  {
+   "step": "step.completeness.evenness",
+   "name": "the volume form",
+   "route": "first",
+   "label": "with the volume form evenness removes from the balance the two terms with ε, odd under time reversal and under reflection, and nothing else in any equation; no term with ε survives it",
+   "pass": true,
+   "detail": "scalar L0 0; scalar L1 0; scalar L2 0; balance L0 2; balance L1 2; balance L2 2; momentum L0 0; momentum L1 0; momentum L2 0",
+   "seconds": 8.0
+  },
+  {
+   "step": "step.completeness.evenness",
+   "name": "values",
+   "route": "second",
+   "label": "on random rational tensors the terms of the wrong parity span the same dimensions, and are the named odd terms",
+   "pass": true,
+   "detail": "",
+   "seconds": 8.0
+  },
+  {
+   "step": "step.completeness.list",
+   "name": "span",
+   "route": "first",
+   "label": "the class’s terms span fewer directions than the list in the balance and the momentum constraint; the stated outside terms, and each term a choice admits, complete them",
+   "pass": true,
+   "detail": "scalar 5 of 5; balance 8 of 10; momentum 1 of 4",
+   "seconds": 8.3
+  },
+  {
+   "step": "step.completeness.list",
+   "name": "span values",
+   "route": "second",
+   "label": "the same spans on random rational tensors",
+   "pass": true,
+   "detail": "scalar 5 of 5; balance 8 of 10; momentum 1 of 4",
+   "seconds": 8.3
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.completeness.dimensions",
+   "step": "step.completeness.count",
+   "file": "paper/displays/display.completeness.dimensions.tex",
+   "sha256": "7002af2ba601fc70b221f12b3b26b800b841770e5212e7116ce3e158b03748fb"
+  },
+  {
+   "key": "display.completeness.rate",
+   "step": "step.completeness.count",
+   "file": "paper/displays/display.completeness.rate.tex",
+   "sha256": "f7cafeea18181b5384b97a8a7535b6f1d33f66e2aa9f834770d4b8cd12bb5cc4"
+  },
+  {
+   "key": "display.completeness.rate_terms",
+   "step": "step.completeness.count",
+   "file": "paper/displays/display.completeness.rate_terms.tex",
+   "sha256": "ef181a6ff1cfd89ae6610171da649fe58a427a7c5dc0edf3e1efcc7602470231"
+  },
+  {
+   "key": "display.completeness.class_span",
+   "step": "step.completeness.list",
+   "file": "paper/displays/display.completeness.class_span.tex",
+   "sha256": "bdc242dfb91f667aeb3ac4b15101c303b96e8b7e594e70c4aabbc7581781e577"
+  },
+  {
+   "key": "display.completeness.outside",
+   "step": "step.completeness.list",
+   "file": "paper/displays/display.completeness.outside.tex",
+   "sha256": "604397eda4cad18a24af89359ec5e411742a3db820b43263efde402ebdf746a9"
+  },
+  {
+   "key": "display.completeness.odd",
+   "step": "step.completeness.evenness",
+   "file": "paper/displays/display.completeness.odd.tex",
+   "sha256": "237e24f74d4c2bb296e390a9eb5c1a6a4177fd9ba49f416f06d43e81e6853d06"
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+  "name": "nested-flow-equations-deposit",
+  "title": "The Einstein, Maxwell, Schrödinger and Schrödinger–Newton equations derived from the nested-flow equations",
+  "authors": [
+    {
+      "name": "David T. Swanson",
+      "given": "David T.",
+      "family": "Swanson",
+      "orcid": "https://orcid.org/0009-0003-0580-6476"
+    }
+  ],
+  "language": "en",
+  "locale": "en_US",
+  "license": {
+    "id": "MIT",
+    "url": "https://spdx.org/licenses/MIT.html"
+  },
+  "keywords": [
+    "general relativity",
+    "ADM formalism",
+    "Maxwell's equations",
+    "Schrödinger equation",
+    "Madelung equations",
+    "Schrödinger–Newton equation",
+    "Lean 4"
+  ],
+  "repository": "https://github.com/davidtswanson903/nested-flow-equations-deposit",
+  "repository_title": "The Einstein, Maxwell, Schrödinger and Schrödinger–Newton equations derived from the nested-flow equations: symbolic workings and Lean 4 proofs",
+  "website": "https://davidtswanson903.github.io/nested-flow-equations-deposit/",
+  "version": "0.2.0",
+  "tag": "v0.2.0",
+  "dois": {
+    "paper": "10.5281/zenodo.25389435",
+    "repository": "10.5281/zenodo.25389415",
+    "blueprint": "10.5281/zenodo.25389460"
+  },
+  "pdf": "nested-flow-equations-deposit.pdf",
+  "abstract": {
+    "text": "This paper states the nested-flow equations and derives from them, under six stated hypotheses, Einstein's equations, Maxwell's equations, Schrödinger's equation and the Schrödinger–Newton equation that couples them. The equations couple a filtered fluid, whose unresolved stress is left open, to one symmetric strain that responds, with one coefficient, to the fluid's own stress-energy: its density, momentum and momentum flux. Among all local strain equations that are second order in the motion and carry no length, with a one-parameter family of static sectors, the requirement that no change of time slicing enter selects one member: static parameter ξ = 1 and coefficients (α, β, c₁, c₂, c₃, c₄, c₅, c₆) = (1, −1, 1, −2, 0, 0, 0, 0), Einstein's equations in 3 + 1 form. For the fluid, a weight on histories that is local and first order, sees only the metric's value, and is blind to how a history's time is labeled is the exponential of proper length; in the Newtonian limit it is Wiener measure at diffusivity λ/2 with the Feynman–Kac factor of the Newtonian potential. Reweighted at two ends, it gives a pair of real heat equations which, continued to real time, give Madelung's fluid, an Euler–Korteweg fluid whose unresolved stress the weight closes as the stress τ_c of a potential Q, ∇·τ_c = n ∇Q, τ_c = (λ²/4)((∇n ∇n)/n − I ∇²n), Q = −(λ²/2) (∇²√n/√n). Where its phase is single-valued, ψ = √n e^{iS/λ} obeys Schrödinger's equation, iλ ∂ₜψ = −(λ²/2) ∇²ψ + Vψ, λ = ħ/m, and |ψ|² is the product of the pair. Requiring that no change of that phase enter couples the fluid to a connection, and the conditions that select Einstein's equations select Maxwell's for it, whose identity conserves the fluid's charge. Einstein's tensor is divergence-free, so that stress-energy is conserved, and in the Newtonian limit its conservation is the fluid's equation with its coupling to the depth, which is therefore derived rather than assumed. With the fluid as the strain's content, the whole is an Einstein–Euler–Korteweg system, and its Newtonian limit closes on the Schrödinger–Newton equation, the Euler–Korteweg–Poisson system in Madelung's variables. Each argument is known; one system carries them all. Every step is worked symbolically and checked in SymPy, and the quantum half's identities and the selection's algebraic core are proved in Lean 4.",
+    "html": "This paper states the nested-flow equations and derives from them, under six stated hypotheses, Einstein's equations, Maxwell's equations, Schrödinger's equation and the Schrödinger–Newton equation that couples them. The equations couple a filtered fluid, whose unresolved stress is left open, to one symmetric strain that responds, with one coefficient, to the fluid's own stress-energy: its density, momentum and momentum flux. Among all local strain equations that are second order in the motion and carry no length, with a one-parameter family of static sectors, the requirement that no change of time slicing enter selects one member: static parameter ξ = 1 and coefficients (α, β, c₁, c₂, c₃, c₄, c₅, c₆) = (1, −1, 1, −2, 0, 0, 0, 0), Einstein's equations in 3 + 1 form. For the fluid, a weight on histories that is local and first order, sees only the metric's value, and is blind to how a history's time is labeled is the exponential of proper length; in the Newtonian limit it is Wiener measure at diffusivity λ/2 with the Feynman–Kac factor of the Newtonian potential. Reweighted at two ends, it gives a pair of real heat equations which, continued to real time, give Madelung's fluid, an Euler–Korteweg fluid whose unresolved stress the weight closes as the stress τ<sub>c</sub> of a potential Q, ∇·τ<sub>c</sub> = n ∇Q, τ<sub>c</sub> = (λ²/4)((∇n ∇n)/n − I ∇²n), Q = −(λ²/2) (∇²√n/√n). Where its phase is single-valued, ψ = √n e<sup>iS/λ</sup> obeys Schrödinger's equation, iλ ∂ₜψ = −(λ²/2) ∇²ψ + Vψ, λ = ħ/m, and |ψ|² is the product of the pair. Requiring that no change of that phase enter couples the fluid to a connection, and the conditions that select Einstein's equations select Maxwell's for it, whose identity conserves the fluid's charge. Einstein's tensor is divergence-free, so that stress-energy is conserved, and in the Newtonian limit its conservation is the fluid's equation with its coupling to the depth, which is therefore derived rather than assumed. With the fluid as the strain's content, the whole is an Einstein–Euler–Korteweg system, and its Newtonian limit closes on the Schrödinger–Newton equation, the Euler–Korteweg–Poisson system in Madelung's variables. Each argument is known; one system carries them all. Every step is worked symbolically and checked in SymPy, and the quantum half's identities and the selection's algebraic core are proved in Lean 4."
+  },
+  "entry": [
+    {
+      "label": "Question",
+      "html": "Which equations follow from the nested-flow equations, a filtered fluid coupled to one symmetric strain, and what selects them? From hypotheses stated in advance, the paper derives general relativity's 3+1 (ADM) equations, Maxwell's equations, Schrödinger's equation, and the Schrödinger–Newton equation that couples them, with every step worked in full. Schrödinger's equation arises by coarse-graining over histories beneath the filter scale, Einstein's equations by selection among strain equations, and Maxwell's by the same selection on the fluid's phase."
+    },
+    {
+      "label": "Object",
+      "html": "The nested-flow equations: a filtered fluid, continuity and Euler with an unresolved stress defined by Germano's identity, and one symmetric strain, the extrinsic curvature of a 3+1 split, responding to the fluid's energy, current and stress with one coefficient. Once its stress is closed, the fluid is an Euler–Korteweg fluid and the whole an Einstein–Euler–Korteweg system. Its static sector is the bend family, the static metrics ds² = −e<sup>−2U</sup>c²dt² + e<sup>2U</sup>g̃ᵢⱼdxⁱdxʲ with R̃ᵢⱼ = 2ξ∂ᵢU∂ⱼU and Δ̃U = 0, with the depth U minus the logarithm of the lapse, on a closed space. Six hypotheses carry everything: one strain, responding to the fluid's own stress-energy; a class of equations for the strain and the connection, local, second order in the motion, free of any length and even under time reversal; invariance under relabeling, of time's slicing and of the fluid's phase; a local weight on histories between two ends, independent of how a history's time is labeled; continuation to real time; a single-valued phase. Universal coupling to the depth is derived, as the Newtonian limit of the fluid's conservation."
+    },
+    {
+      "label": "Results",
+      "html": "(1) Within the class, refoliation invariance selects one member, Einstein's equations in 3+1 form: on flat spacetime the residuals are monomials linearly independent on symmetric matrices, proved in Lean 4, which fix the coefficients (α, β, c₁, c₂, c₃, c₄, c₅, c₆) = (1, −1, 1, −2, 0, 0, 0, 0), and on the static bend family the momentum constraint fixes ξ = 1. (2) A weight on histories that is local and first order, sees only the metric's value, and is reparametrization invariant is the exponential of proper length, by Landau and Lifshitz's argument for the free particle's action; in the Newtonian limit it is Wiener measure at diffusivity ħ/2m with the Feynman–Kac factor of the Newtonian potential. (3) Reweighted at two ends, as in Schrödinger's problem, the Schrödinger bridge, the weight gives a pair of real heat equations, Zambrini's Euclidean quantum mechanics: the forward and backward drifts obey a Euclidean Newton law, and their mean obeys Euler's equation with the quantum potential, the quantum stress tensor's isotropic part arising from the diffusion's second-order term. (4) Continued to real time, the pair gives Madelung's quantum hydrodynamics, and where the phase is single-valued, Schrödinger's equation with ħ/m = λ, |ψ|² the product of the two heat solutions and circulation quantized as Takabayasi and Wallstrom require. (5) Requiring that no change of the fluid's phase enter couples it to a connection, and the class's conditions select Maxwell's equations for it, whose identity conserves the fluid's charge. (6) The fluid's stress-energy is the strain's source; Einstein's tensor is divergence-free, so it is conserved, and in the Newtonian limit its conservation is the fluid's equation with universal coupling to the depth, which is therefore derived. With it, the system closes in the Newtonian limit on the Schrödinger–Newton equation of Diósi and Penrose, the Euler–Korteweg–Poisson system in Madelung's variables. (7) On a closed space, Poisson's equation is solvable only for a source of zero mean, unique up to a constant, the Fredholm alternative, proved in Lean 4 on the torus and the periodic lattice. (8) The weight summed over lattice histories is the lattice Laplacian's resolvent, proved in Lean 4 on the finite periodic lattice, Klein–Gordon's kernel in imaginary time as the lattice shrinks, falling off at the Compton length; and charge is a content's winding around the relabeling circle, an integer that adds. (9) Every step is worked symbolically in SymPy and checked a second way where one exists, and the quantum half's identities are proved in Lean 4 against Mathlib."
+    },
+    {
+      "label": "What it is not",
+      "html": "It makes no forecast and compares nothing with observation: it is a result about equations. It does not derive commutators, operator ordering, many-body or spin-statistics structure, or why the whole weights its histories at all, and it does not claim the quantum stress closure is unique. Each argument has an antecedent, Hojman, Kuchař and Teitelboim, Barbour, Foster and Ó Murchadha, and Lovelock for the selection, and Madelung, Takabayasi, Nelson, Zambrini and Wallstrom for the fluid; what is new is one system carrying them all."
+    }
+  ],
+  "contents": [
+    "I What is derived, and from what: the six hypotheses; the sources.",
+    "II The nested-flow equations: the filtered fluid and Germano's identity; the one strain and its scalar, vector and tensor parts; the held form of a static metric; universal coupling; solvability on a closed space; the map to general relativity and quantum mechanics.",
+    "III Slicing independence selects Einstein's equations: the class; completeness under time reversal; flat spacetime and the residual monomials; the static bend family; the post-Newtonian limit and the two polarizations; no static solution on the closed space.",
+    "IV The weight, the static pair and Schrödinger's equation: proper length from reparametrization invariance; the Newtonian limit, Wiener measure and Feynman–Kac; Schrödinger's problem and the two heat equations; drifts, the Euclidean Newton law and the quantum potential; continuation to real time; Madelung's equations, the quantum stress tensor and single-valuedness; the weight's kernel, Klein–Gordon's in imaginary time; the flow beneath and its closure; ring quanta and the single-valued phase; the free scalar's reflection positivity; the values not derived; a positive filter's test; the description's limit at the Compton length.",
+    "V Phase independence selects Maxwell's equations: the coupling; the connection's class; the charge's conservation; the θ-term excluded; charge as winding; the hedgehog's flux and its Dirac unit; Pauli's first-order square.",
+    "VI One system, and the loop: the content's conservation and riding; the Schrödinger–Newton equation.",
+    "VII What the pairing amounts to, and what stays open: one requirement at three places; static objects continued; types derived and values given; where the description stops; the eleven open items.",
+    "Appendix A The blueprint: what it holds, how each check reruns, and how each result is checked.",
+    "Appendix B The cited results: each result the derivation cites, its port's label, its scope or map, and what performs it."
+  ],
+  "pages": {
+    "index": {
+      "title": "The Einstein, Maxwell, Schrödinger and Schrödinger–Newton equations derived from the nested-flow equations: the paper, its blueprint and its repository",
+      "description": "The nested-flow equations, a filtered fluid coupled to one symmetric strain, and the Einstein, Maxwell, Schrödinger and Schrödinger–Newton equations derived from them."
+    },
+    "paper": {
+      "title": "The Einstein, Maxwell, Schrödinger and Schrödinger–Newton equations derived from the nested-flow equations",
+      "description": "From six hypotheses stated in advance, the paper derives Einstein's, Maxwell's and Schrödinger's equations and the Schrödinger–Newton equation, every step worked in full."
+    },
+    "blueprint": {
+      "title": "Blueprint: The Einstein, Maxwell, Schrödinger and Schrödinger–Newton equations derived from the nested-flow equations",
+      "description": "Every result of the paper with its whole proof: each step's SymPy working, checked a second way where one exists, and each Lean 4 declaration, linked to its line."
+    },
+    "introduction": {
+      "title": "The blueprint: its introduction",
+      "description": "What the blueprint holds and how it is ordered, how each working and Lean proof reruns from the repository, and the license it is released under.",
+      "heading": "Introduction"
+    },
+    "graph": {
+      "title": "The blueprint: its dependency graph",
+      "description": "The blueprint's dependency graph: each definition, hypothesis and cited result, each result and step, each line of the map and each open item, joined to what it rests on."
+    },
+    "chapter": {
+      "title": "The blueprint: {chapter}",
+      "description": "{chapter}, in the blueprint: each statement, with its proof, its SymPy working and its Lean 4 proofs where it has them."
+    }
+  },
+  "words": {
+    "contents": "Table of contents",
+    "links": "The paper, its blueprint and its repository",
+    "paper_page": "The paper, with its abstract and its PDF",
+    "blueprint_web": "The blueprint, on the web",
+    "blueprint_pdf": "The blueprint as a PDF",
+    "repository": "The repository on GitHub",
+    "check": "How to rerun each check",
+    "check_anchor": "how-to-rerun-each-check",
+    "records": "The records on Zenodo",
+    "doi_paper": "The paper",
+    "doi_repository": "The repository",
+    "doi_blueprint": "The blueprint",
+    "license": "Each of the three works is released under the {license} License.",
+    "published": "Published on Zenodo,",
+    "abstract": "Abstract",
+    "keywords": "Keywords",
+    "paper_pdf": "The paper as a PDF",
+    "home": "The paper, its blueprint and its repository, together"
+  }
+}

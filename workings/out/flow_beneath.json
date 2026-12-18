@@ -1,0 +1,223 @@
+{
+ "working": "workings/flow_beneath.py",
+ "passed": 17,
+ "failed": 0,
+ "seconds": 1.0,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/flow_beneath.py": "83391af7a97f372d537fbd13af1ff9c04a0135b64f05baa4de3119b93cb213c6"
+ },
+ "checks": [
+  {
+   "step": "step.flow_beneath.taylor",
+   "name": "formula",
+   "route": "first",
+   "label": "2∫₀ᵗ (t − s) c² e^(−s/τ_v) ds = 2c²τ_v (t − τ_v(1 − e^(−t/τ_v)))",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.flow_beneath.taylor",
+   "name": "double_integral",
+   "route": "second",
+   "label": "the double integral ∫₀ᵗ∫₀ᵗ C(|s − s′|) ds ds′ gives the same",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.flow_beneath.taylor",
+   "name": "slope",
+   "route": "first",
+   "label": "above τ_v the mean-square displacement grows at 2c²τ_v: 2c²τ_v t − 2c²τ_v² + o(1), so D = c²τ_v/d",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.flow_beneath.taylor",
+   "name": "match",
+   "route": "first",
+   "label": "D = λ/2 exactly when τ_v = dλ/2c²",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.flow_beneath.two_stream",
+   "name": "balance",
+   "route": "first",
+   "label": "the streams keep continuity, ∂_t n + ∂_x(nv) = 0, and balance momentum as ∂_t(nv) + ∂_x(nv² + τ) = −2a nv with τ = n(c² − v²)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.flow_beneath.two_stream",
+   "name": "characteristic",
+   "route": "first",
+   "label": "the transformed streams give n̂″ + 2a n̂′ + c²k² n̂ = 0, and e^(−at)(cosh ωt + (a/ω) sinh ωt), ω = √(a² − c²k²), solves it from n̂ = 1, n̂′ = 0",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.5
+  },
+  {
+   "step": "step.flow_beneath.two_stream",
+   "name": "diffusive_scale",
+   "route": "first",
+   "label": "on the diffusive scale the characteristic function is e^(−Dk²t)(1 + (κ² − κ⁴)/2A + O(A⁻²)), A = at Compton times, with the remainder O(e^(−2A))",
+   "pass": true,
+   "detail": "first correction -kappa**4/2 + kappa**2/2·ε, ε = 1/at",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.flow_beneath.two_stream",
+   "name": "slow_mode",
+   "route": "second",
+   "label": "the generator’s eigenvalues are −a ± ω; at fixed D the slow one tends to −Dk², the fast one to −∞, and the slow projector to the even state, so the finite-dimensional distributions tend to Wiener measure’s at D",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.flow_beneath.two_stream",
+   "name": "feynman_kac",
+   "route": "second",
+   "label": "a potential V weighting histories by e^(−(1/λ)∫V dt) lowers every rate by V/λ, the slow one to −Dk² − V/λ",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.flow_beneath.two_stream",
+   "name": "display",
+   "route": "first",
+   "label": "the displayed characteristic function, with ω written out, is the one checked",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.flow_beneath.two_stream",
+   "name": "rate",
+   "route": "first",
+   "label": "D = c²/2a is λ/2 exactly at a = c²/λ = mc²/ħ",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.flow_beneath.isotropic",
+   "name": "flight",
+   "route": "first",
+   "label": "a flight in a uniform direction has transform ĝ(σ) = arctan(ck/σ)/ck: it has the derivative −∫ e^(−σt) sin(ckt)/ck dt and vanishes as σ → ∞",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.8
+  },
+  {
+   "step": "step.flow_beneath.isotropic",
+   "name": "pole",
+   "route": "first",
+   "label": "the renewal transform ĝ(s + α)/(1 − α ĝ(s + α)) has its slow pole at s = ck cot(ck/α) − α = −c²k²/3α − c⁴k⁴/45α³ + O(k⁶)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.9
+  },
+  {
+   "step": "step.flow_beneath.isotropic",
+   "name": "residue",
+   "route": "first",
+   "label": "the slow pole’s residue, ((s + α)² + c²k²)/α², tends to 1 as k → 0, so the slow mode carries the whole distribution on large scales",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.9
+  },
+  {
+   "step": "step.flow_beneath.isotropic",
+   "name": "taylor",
+   "route": "second",
+   "label": "Taylor’s formula with the re-drawn flow’s correlation c² e^(−αs) gives D = c²/3α as well",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.9
+  },
+  {
+   "step": "step.flow_beneath.isotropic",
+   "name": "rate",
+   "route": "first",
+   "label": "D = c²/3α is λ/2 exactly at α = 2c²/3λ = 2mc²/3ħ",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.9
+  },
+  {
+   "step": "step.flow_beneath.uniform",
+   "name": "solution",
+   "route": "first",
+   "label": "n and v constant with τ = 0 solve continuity and Euler, and every history moves by v t, so the spread of displacements stays zero",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.9
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.flow_beneath.taylor",
+   "step": "step.flow_beneath.taylor",
+   "file": "paper/displays/display.flow_beneath.taylor.tex",
+   "sha256": "e58760045c9a7e04b5cba6d2d7144b935bd6862e354c21dc456fe302803bc2f3"
+  },
+  {
+   "key": "display.flow_beneath.taylor_exponential",
+   "step": "step.flow_beneath.taylor",
+   "file": "paper/displays/display.flow_beneath.taylor_exponential.tex",
+   "sha256": "ec978fd35e7bcf4fe74b612f3c2cf10192a9bb98e033445f337ecf1c6bf27726"
+  },
+  {
+   "key": "display.flow_beneath.diffusivity",
+   "step": "step.flow_beneath.taylor",
+   "file": "paper/displays/display.flow_beneath.diffusivity.tex",
+   "sha256": "ddddc7e0ff81ce0527775a3a618e7e5cf4d119f179c9837058d79939da191807"
+  },
+  {
+   "key": "display.flow_beneath.correlation_time",
+   "step": "step.flow_beneath.taylor",
+   "file": "paper/displays/display.flow_beneath.correlation_time.tex",
+   "sha256": "5905ec20e57d5909b725b16747e934a3e7387fc3a23ddf412d5142e06f89db1f"
+  },
+  {
+   "key": "display.flow_beneath.two_stream_balance",
+   "step": "step.flow_beneath.two_stream",
+   "file": "paper/displays/display.flow_beneath.two_stream_balance.tex",
+   "sha256": "af74320202934cd6448cd0d2228e5d22cf9d8cb6b90415f5d5e5dd2dce3de048"
+  },
+  {
+   "key": "display.flow_beneath.telegraph",
+   "step": "step.flow_beneath.two_stream",
+   "file": "paper/displays/display.flow_beneath.telegraph.tex",
+   "sha256": "b8c614966c6d5a6a158c190ae6bfa671b295a964b27f1f6e3ce1b4a1088ce83a"
+  },
+  {
+   "key": "display.flow_beneath.rate_line",
+   "step": "step.flow_beneath.two_stream",
+   "file": "paper/displays/display.flow_beneath.rate_line.tex",
+   "sha256": "55805bba99d4c316f05dc85dfe33870a7914d7cdc1a8b946c0499acdba1d4433"
+  },
+  {
+   "key": "display.flow_beneath.pole",
+   "step": "step.flow_beneath.isotropic",
+   "file": "paper/displays/display.flow_beneath.pole.tex",
+   "sha256": "67121198ca26626d14d12950059e421495b189a2ed526e0e5fa871646731a0bf"
+  },
+  {
+   "key": "display.flow_beneath.rate_space",
+   "step": "step.flow_beneath.isotropic",
+   "file": "paper/displays/display.flow_beneath.rate_space.tex",
+   "sha256": "35c7533e223f905fb7ce4ea758850896cf745f4d97064dc745b4cce7a2d4fb18"
+  }
+ ]
+}

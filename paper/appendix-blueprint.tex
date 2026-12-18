@@ -1,0 +1,9 @@
+% Rendered from the claims graph by claims/render.py (make paper), from claims/order/body.yaml and the
+% items it shows: edit those, not this file. The rule checks judge it as the manuscript's own text.
+\section{The blueprint}\label{app:blueprint}
+
+The paper states each result and derives it through the steps that carry it. The blueprint, BLUEPRINT.pdf in the deposit, gives each result with its whole proof, in the paper's sections and under its names and numbers. There each theorem, lemma and proposition is followed by its steps and then its Lean declarations, as is each definition or open item or cited result that has steps or declarations. Together the steps make up the full symbolic working, \nfdtotal{steps} in all, each with the SymPy working that checks it and, for \nfdtotal{second} of them, a second route apart from the first; the declarations, \nfdtotal{declarations} in all across the \nfdtotal{proofs} Lean proofs, together rest on \nfdtotal{axioms} and on no other axiom. Each step and each declaration links to its line in the repository.
+
+Each check reruns from the deposit alone. In its root, the command \texttt{make workings} reruns every SymPy working and writes its record and its displays again, and \texttt{make check} confirms, without running a working, that each stored record is current with its sources and displays and that the paper's numbers are what the records give. The command \texttt{make lean} builds the Lean proofs. The table below counts, for each theorem, lemma and proposition of Sections 2 to 7, the steps of its working checked in SymPy and those of them that reach it a second way, and names the Lean modules that prove it or a part of it; the blueprint sets out each of them after the result.
+
+\input{checks}

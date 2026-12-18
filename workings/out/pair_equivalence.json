@@ -1,0 +1,121 @@
+{
+ "working": "workings/pair_equivalence.py",
+ "passed": 11,
+ "failed": 0,
+ "seconds": 1.0,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/pair_equivalence.py": "29dd2d9b46406a264979b9ab1198487672d9c1d9887063bf7fb2d0bb7eaf4406"
+ },
+ "checks": [
+  {
+   "step": "step.schrodinger.pair",
+   "name": "difference",
+   "route": "first",
+   "label": "continuity’s residual is −(n/λ)(E₁/η − E₂/η*), the ends’ residuals’ difference, for any R, S and V",
+   "pass": true,
+   "detail": "difference terms left 0",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.schrodinger.pair",
+   "name": "sum",
+   "route": "first",
+   "label": "Hamilton–Jacobi’s with −(V + Q) is −(E₁/η + E₂/η*)/2, their sum",
+   "pass": true,
+   "detail": "sum terms left 0",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.schrodinger.pair",
+   "name": "if_and_only_if",
+   "route": "first",
+   "label": "the map from (E₁/η, E₂/η*) to (C, H₋) has determinant n/λ, never zero, so the ends’ residuals vanish exactly where continuity’s and Hamilton–Jacobi’s do",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.schrodinger.continuation",
+   "name": "one_sign",
+   "route": "first",
+   "label": "the two Hamilton–Jacobi residuals differ by 2(V + Q): the continuation turns the sign of V + Q and nothing else",
+   "pass": true,
+   "detail": "one sign terms left 0",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.schrodinger.continuation",
+   "name": "schrodinger",
+   "route": "first",
+   "label": "over ψ = e^{(R+iS)/λ}, Schrödinger’s residual is −H₊ + iλ/(2n)·C: Schrödinger’s equation holds exactly where continuity and Madelung’s Hamilton–Jacobi do",
+   "pass": true,
+   "detail": "schrodinger terms left 0",
+   "seconds": 0.5
+  },
+  {
+   "step": "step.schrodinger.continuation",
+   "name": "continuation",
+   "route": "first",
+   "label": "for any f, Schrödinger’s residual of f(x, it) is minus the forward end’s residual of f at τ = it, and the conjugate’s of g(x, it) minus the backward end’s of g",
+   "pass": true,
+   "detail": "continuation terms left 0",
+   "seconds": 0.5
+  },
+  {
+   "step": "step.schrodinger.madelung",
+   "name": "polar",
+   "route": "first",
+   "label": "ψ = √n e^{iS/λ} is e^{(R+iS)/λ}, and |ψ|² = ψψ̄ = n = ηη*",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.5
+  },
+  {
+   "step": "step.schrodinger.madelung",
+   "name": "rephase",
+   "route": "first",
+   "label": "a phase e^{iθ(t)} changes Schrödinger’s residual by −λθ′ψ, times e^{iθ}",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.schrodinger.madelung",
+   "name": "euler",
+   "route": "first",
+   "label": "with v = ∇S, Euler’s equation ∂v + v·∇v + ∇(V + Q) = 0 is the gradient of Madelung’s Hamilton–Jacobi residual, component by component, so where it holds H₊ is a function of time alone",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.7
+  },
+  {
+   "step": "step.schrodinger.madelung",
+   "name": "up_to_time",
+   "route": "first",
+   "label": "with λθ′ = −c(t), the residual of ψe^{iθ} over itself is c − H₊ + iλ/(2n)·C; so where continuity holds and Madelung’s Hamilton–Jacobi residual is a function c(t) of time alone, as Euler’s equation, its gradient, leaves it, ψe^{iθ} solves Schrödinger’s equation",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.9
+  },
+  {
+   "step": "step.schrodinger.circulation",
+   "name": "windings",
+   "route": "first",
+   "label": "for single-valued ψ = z^{m₁}(z − ½)^{m₂}e^{−|z|²}, the circulation of v = ∇S about a circle is 2πλ times the windings it encloses, a whole number, in six cases; for ψ = z^{1/2}, not single-valued, it is half a quantum, outside 2πλℤ",
+   "pass": true,
+   "detail": "quanta 1.0; quanta 1.0; quanta 2.0; quanta 5.0; quanta 5.39726e-32; quanta 1.0; half-power quanta 0.5",
+   "seconds": 1.0
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.schrodinger.equation",
+   "step": "step.schrodinger.madelung",
+   "file": "paper/displays/display.schrodinger.equation.tex",
+   "sha256": "b0a8db48cad12bd7898df40ec1fc75004ee20d7af359abab999eb9c73d73cca2"
+  }
+ ]
+}

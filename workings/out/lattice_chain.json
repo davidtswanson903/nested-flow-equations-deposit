@@ -1,0 +1,69 @@
+{
+ "working": "workings/lattice_chain.py",
+ "passed": 6,
+ "failed": 0,
+ "seconds": 0.9,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/lattice_chain.py": "56a12f6981c9d850387aa22720af8174ac59a792a0fc3d70d27351f6a6ce1073"
+ },
+ "checks": [
+  {
+   "step": "step.static_pair.factorization",
+   "name": "enumeration",
+   "route": "second",
+   "label": "summing all 3125 paths of a 4-step chain on 5 sites, exactly in rationals, the density at every step and site equals η*_k(x)η_k(x)",
+   "pass": true,
+   "detail": "total weight 2233279/409600",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.static_pair.factorization",
+   "name": "mass",
+   "route": "second",
+   "label": "the enumerated density’s total is the same at every step",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.static_pair.heat_pair",
+   "name": "consistency",
+   "route": "second",
+   "label": "with Δτ = rh², the forward vector’s step (η*_k − η*_{k−1})/Δτ and the backward one’s (η_k − η_{k+1})/Δτ tend as h → 0 to (λ/2)∇²η − (V/λ)η, in one dimension and in three: λ times them are the static pair",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.static_pair.heat_pair",
+   "name": "convergence",
+   "route": "second",
+   "label": "the forward vector at τ = 1/2 for V = x²/2 converges as h halves (Δτ = h²/4), at the measured order two",
+   "pass": true,
+   "detail": "order 2.0048; order 2.0012; difference 1.231e-03; difference 3.068e-04; difference 7.664e-05",
+   "seconds": 0.7
+  },
+  {
+   "step": "step.static_pair.ends",
+   "name": "fitting",
+   "route": "first",
+   "label": "on 8 sites over 6 steps, iterative proportional fitting from 4 starts meets both end densities within 10⁻¹³",
+   "pass": true,
+   "detail": "largest miss 3.12e-17",
+   "seconds": 0.8
+  },
+  {
+   "step": "step.static_pair.ends",
+   "name": "one_solution",
+   "route": "first",
+   "label": "every start reaches the same f and g once f(0) = 1 fixes the scale f → cf, g → g/c, and the same joint law of the ends, within 10⁻¹²",
+   "pass": true,
+   "detail": "spread 1.78e-15; joint 2.78e-17",
+   "seconds": 0.8
+  }
+ ],
+ "displays": []
+}

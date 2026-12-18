@@ -1,0 +1,51 @@
+{
+ "working": "workings/pair_inverse.py",
+ "passed": 4,
+ "failed": 0,
+ "seconds": 0.8,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/pair_inverse.py": "a7bfe84ccaf0f8c12c399a0e2c1d8f0e0eba2aa540905e218cbb093543ee1786"
+ },
+ "checks": [
+  {
+   "step": "step.schrodinger.pair",
+   "name": "line",
+   "route": "second",
+   "label": "in one dimension, the ends built from n and S have residuals −H − (λ/2n)C and −H + (λ/2n)C, for any n > 0, S and V: continuity and Hamilton–Jacobi with −(V + Q) give the pair",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.schrodinger.pair",
+   "name": "space",
+   "route": "second",
+   "label": "in three dimensions, the ends built from n and S have residuals −H − (λ/2n)C and −H + (λ/2n)C, for any n > 0, S and V: continuity and Hamilton–Jacobi with −(V + Q) give the pair",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.schrodinger.pair",
+   "name": "ground_state",
+   "route": "second",
+   "label": "the harmonic ground state, n = e^{−ωx²/λ}, S = λωt/2 under V = ω²x²/2, obeys continuity and Hamilton–Jacobi, and its ends obey the pair",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.7
+  },
+  {
+   "step": "step.schrodinger.pair",
+   "name": "spreading",
+   "route": "second",
+   "label": "the spreading Gaussian, n = e^{−x²/(2λt)}/√t, S = −(λ/2)ln n, with no potential, obeys continuity and Hamilton–Jacobi, and its ends obey the pair",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.7
+  }
+ ],
+ "displays": []
+}

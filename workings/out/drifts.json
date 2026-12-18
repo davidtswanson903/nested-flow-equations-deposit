@@ -1,0 +1,132 @@
+{
+ "working": "workings/drifts.py",
+ "passed": 13,
+ "failed": 0,
+ "seconds": 3.5,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/drifts.py": "78cb4f5360518b912a7036ceb242132117a4986132bd6caa1ff6598605295395"
+ },
+ "checks": [
+  {
+   "step": "step.static_pair.drifts",
+   "name": "h_transform",
+   "route": "first",
+   "label": "R conditioned by η: (1/η)(∂_τ + (λ/2)∇² − V/λ)(ηf) = (∂_τ + λ∇ln η·∇ + (λ/2)∇²)f − fE₁/(λη), so where η obeys the backward equation the conditioned diffusion has diffusivity λ/2, no weight, and drift b₊ = λ∇ln η",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.static_pair.drifts",
+   "name": "h_transform_reversed",
+   "route": "first",
+   "label": "along the reversed time, ∂ = −∂_τ, R conditioned by η* has drift λ∇ln η* where η* obeys the forward equation, so along τ the backward drift is b₋ = −λ∇ln η*",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.static_pair.drifts",
+   "name": "time_reversal",
+   "route": "first",
+   "label": "for any density n and drift b, the reversed diffusion’s Fokker–Planck residual at −b + 2D∇ln n is minus the forward one’s",
+   "pass": true,
+   "detail": "time reversal terms left 0",
+   "seconds": 0.5
+  },
+  {
+   "step": "step.static_pair.drifts",
+   "name": "carried",
+   "route": "first",
+   "label": "n = ηη* is carried by b₊ = λ∇ln η at λ/2 with residual (ηE₂ − η*E₁)/λ, zero where the ends obey the pair",
+   "pass": true,
+   "detail": "carried terms left 0",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.static_pair.drifts",
+   "name": "reversed_drift",
+   "route": "first",
+   "label": "the reversed drift of λ∇ln η, −λ∇ln η + λ∇ln n, is λ∇ln η*",
+   "pass": true,
+   "detail": "reversed drift terms left 0",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.static_pair.drifts",
+   "name": "symmetric_part",
+   "route": "first",
+   "label": "half the difference of the drifts, u = ½(b₊ − b₋), is the osmotic velocity (λ/2)∇ln n",
+   "pass": true,
+   "detail": "symmetric part terms left 0",
+   "seconds": 0.8
+  },
+  {
+   "step": "step.static_pair.drifts",
+   "name": "antisymmetric_part",
+   "route": "first",
+   "label": "half their sum, v = ½(b₊ + b₋), is ∇S with S = (λ/2)ln(η/η*)",
+   "pass": true,
+   "detail": "antisymmetric part terms left 0",
+   "seconds": 0.8
+  },
+  {
+   "step": "step.static_pair.euclidean_law",
+   "name": "forward",
+   "route": "first",
+   "label": "D₊b₊ − ∇V = −∇(E₁/η) for every η and V, component by component: D₊b₊ = ∇V exactly where η obeys the backward equation",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.8
+  },
+  {
+   "step": "step.static_pair.euclidean_law",
+   "name": "backward",
+   "route": "first",
+   "label": "D₋b₋ − ∇V = −∇(E₂/η*) for every η* and V: D₋b₋ = ∇V exactly where η* obeys the forward equation",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.8
+  },
+  {
+   "step": "step.static_pair.euclidean_law",
+   "name": "logarithm",
+   "route": "first",
+   "label": "with b₊ = λ∇ψ, ψ = ln η, D₊b₊ is the gradient of λ∂_τψ + (λ²/2)|∇ψ|² + (λ²/2)∇²ψ, which the backward equation makes V",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.4
+  },
+  {
+   "step": "step.static_pair.drag",
+   "name": "potential",
+   "route": "first",
+   "label": "with the drift −μ∇V at λ/2, n = e^{−μV/λ}φ turns the Fokker–Planck equation into λ∂_τφ = (λ²/2)∇²φ − V_μφ, V_μ = (μ²/2)∇V·∇V − (λμ/2)∇²V, in place of V",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.5
+  },
+  {
+   "step": "step.static_pair.drag",
+   "name": "drift",
+   "route": "first",
+   "label": "conditioned at its far end by h = e^{μV/λ}φ̃, the drag diffusion has drift −μ∇V + λ∇ln h = λ∇ln φ̃, where φ̃ obeys −λ∂_τφ̃ = (λ²/2)∇²φ̃ − V_μφ̃",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.6
+  },
+  {
+   "step": "step.static_pair.drag",
+   "name": "law",
+   "route": "first",
+   "label": "so D₊b₊ = ∇V_μ where φ̃ obeys its equation, and ∇V_μ − ∇V does not vanish: for V = x⁴ its x³ coefficient is −4 at every μ, and for V = ω²x²/2 it vanishes only at μ = 1/ω",
+   "pass": true,
+   "detail": "quartic gap -12*lambda*mu*x + 48*mu**2*x**5 - 4*x**3",
+   "seconds": 3.4
+  }
+ ],
+ "displays": []
+}

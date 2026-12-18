@@ -1,0 +1,157 @@
+{
+ "working": "workings/half_sum.py",
+ "passed": 15,
+ "failed": 0,
+ "seconds": 5.7,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/half_sum.py": "a5abfeffa76bea27c011eeaaa1e615d1d4b006fee1d2fe63085cf87f0456ea76"
+ },
+ "checks": [
+  {
+   "step": "step.static_pair.half_sum",
+   "name": "identity",
+   "route": "first",
+   "label": "½(D₊b₊ + D₋b₋) = ∂_τv + v·∇v + u·∇u + (λ/2)∇²u for any v = ½(b₊ + b₋) and u = ½(b₊ − b₋), the cross terms cancelling",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.static_pair.half_sum",
+   "name": "bohm",
+   "route": "first",
+   "label": "with u = (λ/2)∇ln n, u·∇u + (λ/2)∇²u = −∇Q, Q = −(λ²/2)∇²√n/√n",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.static_pair.half_sum",
+   "name": "euler",
+   "route": "first",
+   "label": "for the ends, ∂_τv + v·∇v − ∇(V + Q) = −½∇(E₁/η + E₂/η*): where they obey the pair, ∂_τv + v·∇v = ∇(V + Q)",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.3
+  },
+  {
+   "step": "step.static_pair.half_sum",
+   "name": "continuity",
+   "route": "first",
+   "label": "and ∂_τn + ∇·(nv) = (ηE₂ − η*E₁)/λ, continuity where they obey it",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.4
+  },
+  {
+   "step": "step.static_pair.flux",
+   "name": "momentum",
+   "route": "first",
+   "label": "∂_τ(nv) + ∇·(nvv − τ_c) − n∇V = v·(continuity) + n·(Euler with ∇(V + Q)) for any n, S and V, so the momentum flux is nvv − τ_c",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.9
+  },
+  {
+   "step": "step.static_pair.flux",
+   "name": "tab_form",
+   "route": "first",
+   "label": "nvv − τ_c = n(vv − uu) + (λ²/4)I∇²n",
+   "pass": true,
+   "detail": "",
+   "seconds": 3.0
+  },
+  {
+   "step": "step.static_pair.isotropic",
+   "name": "share",
+   "route": "first",
+   "label": "n(λ/2)∇²u = (λ²/4)∇∇²n − 2∇·(nuu) + (λ/2)u∇²n, and n u·∇u = ∇·(nuu) − (λ/2)u∇²n",
+   "pass": true,
+   "detail": "",
+   "seconds": 3.3
+  },
+  {
+   "step": "step.static_pair.isotropic",
+   "name": "third_derivatives",
+   "route": "first",
+   "label": "the third derivatives of n in the closure’s force −∇·τ_c are exactly the isotropic part’s force (λ²/4)∇∇²n; n(λ/2)∇²u holds all of them and n u·∇u none",
+   "pass": true,
+   "detail": "",
+   "seconds": 3.4
+  },
+  {
+   "step": "step.static_pair.isotropic",
+   "name": "gaussian",
+   "route": "first",
+   "label": "the term carries more than the isotropic part: for n = e^{−|x|²}, u = −λx and (λ/2)∇²u vanishes while the isotropic part’s force (λ²/4)∇∇²n does not",
+   "pass": true,
+   "detail": "isotropic force along x1: lambda**2*x1*(-2*x1**2 - 2*x2**2 - 2*x3**2 + 5)*exp(-x1**2 - x2**2 - x3**2)",
+   "seconds": 3.5
+  },
+  {
+   "step": "step.static_pair.isotropic",
+   "name": "no_local_flux",
+   "route": "first",
+   "label": "without the term, the one-dimensional force n u u′ = (λ²/4)(n′n″/n − n′³/n²) is the derivative of no function F(n, n′): ∂F/∂n′ is fixed by the n″ term, and what is left, −(λ²/8)n′³/n², would need a G(n) with G′(n) depending on n′; it holds no n‴, so no F of higher derivatives either",
+   "pass": true,
+   "detail": "left after F: -P**3*lambda**2/(8*N**2)",
+   "seconds": 3.5
+  },
+  {
+   "step": "step.schrodinger.closure",
+   "name": "divergence",
+   "route": "first",
+   "label": "∇·τ_c = n∇Q component by component, and for τ_c’s Hessian form −(λ²/4)n∇∇ln n",
+   "pass": true,
+   "detail": "divergence terms left 0; hessian terms left 0",
+   "seconds": 4.2
+  },
+  {
+   "step": "step.schrodinger.closure",
+   "name": "torque",
+   "route": "first",
+   "label": "the closed force −(1/n)∇·τ_c = −∇Q exerts no torque, while a general anisotropic stress, n g(x1) along x2x2, does",
+   "pass": true,
+   "detail": "closed torque terms left 0; general torque terms 2",
+   "seconds": 5.1
+  },
+  {
+   "step": "step.schrodinger.closure",
+   "name": "curl",
+   "route": "first",
+   "label": "the osmotic velocity (λ/2)∇ln n is curl-free",
+   "pass": true,
+   "detail": "curl terms left 0",
+   "seconds": 5.1
+  },
+  {
+   "step": "step.schrodinger.closure",
+   "name": "stress",
+   "route": "first",
+   "label": "the stress of a flow at the osmotic velocity, n u u, with isotropic part −(λ²/4)∇²n, is τ_c: n u u is its first term",
+   "pass": true,
+   "detail": "closure stress terms left 0",
+   "seconds": 5.1
+  },
+  {
+   "step": "step.schrodinger.closure",
+   "name": "flow",
+   "route": "first",
+   "label": "in real time, ∂_t(nv) + ∇·(nvv + τ_c) + n∇V = v·(continuity) + n·(∂_tv + v·∇v + ∇(V + Q)) for any n, S and V: Madelung’s equations take the flow’s equation’s form with τ_c in τ’s place",
+   "pass": true,
+   "detail": "",
+   "seconds": 5.7
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.schrodinger.closure",
+   "step": "step.schrodinger.closure",
+   "file": "paper/displays/display.schrodinger.closure.tex",
+   "sha256": "55cb5c2fec6bca0f61cf2aef42a12bd1e70aa837e9199c0fb752e4e9f21612db"
+  }
+ ]
+}

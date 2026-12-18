@@ -1,0 +1,141 @@
+{
+ "working": "workings/two_ends.py",
+ "passed": 14,
+ "failed": 0,
+ "seconds": 1.4,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/two_ends.py": "4074c29d433b8415a51c9c016b4fdc96a21933b397442895858d33c14c565f61"
+ },
+ "checks": [
+  {
+   "step": "step.static_pair.heat_pair",
+   "name": "kernel_equation",
+   "route": "first",
+   "label": "Mehler’s kernel solves λ∂_τK = (λ²/2)∂²K − VK in its end point, V = ω²x²/2",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.static_pair.heat_pair",
+   "name": "kernel_symmetric",
+   "route": "first",
+   "label": "it is symmetric in its two points, so it solves the same equation in its start",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.static_pair.heat_pair",
+   "name": "kernel_start",
+   "route": "first",
+   "label": "as τ → 0 its logarithm differs from the heat kernel’s at λ/2 by a vanishing amount, so it starts at δ(x − x₀); as ω → 0 it is the heat kernel at λ/2; in p = e^{ωτ} it is the hyperbolic form",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.5
+  },
+  {
+   "step": "step.static_pair.factorization",
+   "name": "kernel_composes",
+   "route": "first",
+   "label": "the kernel composes: ∫K_s(x₀, x₁)K_t(x₁, x₂)dx₁ = K_{s+t}(x₀, x₂), the semigroup property of R",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.static_pair.heat_pair",
+   "name": "forward",
+   "route": "first",
+   "label": "η*(x, τ) = ∫K_τ(x₀, x)f(x₀)dx₀ obeys λ∂_τη* = (λ²/2)η*″ − Vη*, the static pair’s first equation, for Gaussian f of any width and centre",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.7
+  },
+  {
+   "step": "step.static_pair.heat_pair",
+   "name": "backward",
+   "route": "first",
+   "label": "η(x, τ) = ∫K_{T−τ}(x, x_T)g(x_T)dx_T obeys −λ∂_τη = (λ²/2)η″ − Vη, its second, for Gaussian g",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.7
+  },
+  {
+   "step": "step.static_pair.factorization",
+   "name": "marginal",
+   "route": "first",
+   "label": "P’s density at τ, ∫∫f(x₀)K_τ(x₀, x)K_{T−τ}(x, x_T)g(x_T)dx₀dx_T, is η*(x, τ)η(x, τ)",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.1
+  },
+  {
+   "step": "step.static_pair.factorization",
+   "name": "carried",
+   "route": "first",
+   "label": "η carried back over a further time t by the kernel is η at the earlier time: ∫K_t(x₁, x)η(x, τ)dx = η(x₁, τ − t), so integrating a later point out of P’s two-time density leaves η*η",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.1
+  },
+  {
+   "step": "step.static_pair.factorization",
+   "name": "mass",
+   "route": "first",
+   "label": "∫η*η dx is the same at every τ: in p = e^{ωτ} with e^{ω(T − τ)} = e^{ωT}/p its derivative vanishes",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.2
+  },
+  {
+   "step": "step.static_pair.heat_pair",
+   "name": "three_dimensions",
+   "route": "first",
+   "label": "in three dimensions with V = Σω_i²x_i²/2, a product of ends each obeying the one-dimensional equation in its own coordinate obeys λ∂_τη* = (λ²/2)∇²η* − Vη*",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.3
+  },
+  {
+   "step": "step.static_pair.potential",
+   "name": "bounded_below",
+   "route": "first",
+   "label": "V = ω²x²/2 is bounded below: its least value over the line is 0, at x = 0",
+   "pass": true,
+   "detail": "least value 0",
+   "seconds": 1.3
+  },
+  {
+   "step": "step.static_pair.potential",
+   "name": "bounded_below_3d",
+   "route": "first",
+   "label": "V = Σω_i²x_i²/2 is bounded below in three dimensions, its least value 0",
+   "pass": true,
+   "detail": "least value 0",
+   "seconds": 1.3
+  },
+  {
+   "step": "step.static_pair.potential",
+   "name": "positive_form",
+   "route": "second",
+   "label": "the quadratic form’s Hessian diag(ω₁², ω₂², ω₃²) is positive definite and V and its gradient vanish at the origin, so V ≥ 0 everywhere",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.3
+  },
+  {
+   "step": "step.static_pair.ends",
+   "name": "two_sites",
+   "route": "second",
+   "label": "on a two-site chain with a positive three-step kernel, the system f_i(Kg)_i = ρ₀(i), g_j(Kᵀf)_j = ρ_T(j) with f₀ = 1 has exactly one positive solution, and it meets the fourth equation",
+   "pass": true,
+   "detail": "2 solutions, 1 positive",
+   "seconds": 1.3
+  }
+ ],
+ "displays": []
+}

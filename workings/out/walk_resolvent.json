@@ -1,0 +1,190 @@
+{
+ "working": "workings/walk_resolvent.py",
+ "passed": 18,
+ "failed": 0,
+ "seconds": 2.6,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/walk_resolvent.py": "bf87e86d182a12ec5af58214f92a5722316baf2a86c88fba4885cb15d993e6c1"
+ },
+ "checks": [
+  {
+   "step": "step.flow_beneath.weight_kernel",
+   "name": "identity",
+   "route": "first",
+   "label": "z a²(−Δ_a + m²) = 1 − 2Dzφ, with −Δ_a’s symbol 2D(1 − φ)/a² and m² = (1 − 2Dz)/(z a²), for every D, z, a and φ",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.flow_beneath.weight_kernel",
+   "name": "geometric",
+   "route": "first",
+   "label": "the walks summed with z per step, Σ_N (2Dzφ)^N, are 1/(1 − 2Dzφ) where |2Dzφ| < 1",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.flow_beneath.weight_kernel",
+   "name": "symbol",
+   "route": "first",
+   "label": "the lattice Laplacian, (1/a²)Σ_i (f(x + a e_i) + f(x − a e_i) − 2f(x)), has the symbol −2D(1 − φ)/a² with φ = (1/D)Σ cos(k_i a), in D = 1 to 4",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.flow_beneath.weight_kernel",
+   "name": "continuum",
+   "route": "first",
+   "label": "as a → 0, −Δ_a’s symbol tends to |k|², in D = 1 to 4",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.flow_beneath.weight_kernel",
+   "name": "coefficient",
+   "route": "first",
+   "label": "z = e^(−μ₀a) gives m² = (1 − 2Dz)/(z a²) exactly at μ₀ = ln(2D + m²a²)/a",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.flow_beneath.weight_kernel",
+   "name": "series",
+   "route": "first",
+   "label": "μ₀ = ln(2D)/a + m²a/2D − m⁴a³/8D² + O(a⁵): the paths’ entropy ln(2D)/a on top of the mass",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.flow_beneath.weight_kernel",
+   "name": "series_four",
+   "route": "first",
+   "label": "at D = 4, μ₀ = ln 8/a + m²a/8 − m⁴a³/128 + O(a⁵)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.flow_beneath.weight_kernel",
+   "name": "fixed_coefficient",
+   "route": "first",
+   "label": "a coefficient C held fixed makes 2Dz = 2D e^(−Ca) tend to 2D as a → 0, which is 8 > 1 at D = 4, where the sum over walks diverges",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.flow_beneath.weight_kernel",
+   "name": "energy",
+   "route": "first",
+   "label": "√(k² + m²) = m + k²/2m − k⁴/8m³ + O(k⁶)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.flow_beneath.weight_kernel",
+   "name": "diffusivity",
+   "route": "first",
+   "label": "e^(−x₀√(k² + m²)) = e^(−m x₀) e^(−(x₀/2m)k²)(1 + O(k⁴)), and with x₀ = cτ the diffusivity is c/2m, which is λ/2 exactly at m = c/λ",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.flow_beneath.weight_kernel",
+   "name": "lattice_matrices",
+   "route": "second",
+   "label": "on the periodic lattice as matrices, the walks summed with z per step, Σ (zA)^N to 400 terms, equal (z a²(−Δ_a + m²))⁻¹ within 1e−10, and z a²(−Δ_a + m²) = I − zA, each row of A summing to 2D",
+   "pass": true,
+   "detail": "D = 2, side 5, 2Dz = 0.80; D = 3, side 4, 2Dz = 0.72; D = 4, side 3, 2Dz = 0.80",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.flow_beneath.weight_kernel",
+   "name": "coefficient_numeric",
+   "route": "second",
+   "label": "μ₀ = ln(2D + m²a²)/a evaluated at a = 10⁻² and 10⁻³ differs from its three terms by less than the next, m⁶a⁵/24D³, and its z gives back m² within 10⁻²⁰",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.flow_beneath.weight_kernel",
+   "name": "energy_numeric",
+   "route": "second",
+   "label": "√(k² + m²) evaluated at k = 10⁻² and 10⁻³ differs from m + k²/2m − k⁴/8m³ by less than k⁶/m⁵",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.flow_beneath.clustering",
+   "name": "four",
+   "route": "first",
+   "label": "K₁(mr)/r solves (−∇² + m²)G = 0 off the origin in four dimensions, radially",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.flow_beneath.clustering",
+   "name": "three",
+   "route": "first",
+   "label": "e^(−mr)/r solves (−∇² + m²)G = 0 off the origin in three dimensions, radially",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.flow_beneath.clustering",
+   "name": "asymptote",
+   "route": "first",
+   "label": "K₁(mr) e^(mr) √r → √(π/2m) as r → ∞, so the four-dimensional kernel falls as e^(−mr)/r^(3/2), correlation length 1/m, which is λ/c at m = c/λ",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.flow_beneath.clustering",
+   "name": "fourier_three",
+   "route": "second",
+   "label": "in three dimensions (1/2π²r)∫₀^∞ k sin(kr)/(k² + m²) dk = e^(−mr)/4πr by quadrature, m = 1 and 2, r = 0.5, 1.5 and 3, within 10⁻⁸",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.6
+  },
+  {
+   "step": "step.flow_beneath.clustering",
+   "name": "fourier_four",
+   "route": "second",
+   "label": "in four dimensions (1/4π²r)∫₀^∞ k² J₁(kr)/(k² + m²) dk = m K₁(mr)/4π²r by quadrature, the same m and r, within 10⁻⁸",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.6
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.flow_beneath.resolvent",
+   "step": "step.flow_beneath.weight_kernel",
+   "file": "paper/displays/display.flow_beneath.resolvent.tex",
+   "sha256": "29695c93b543c65a2b87c9cfc11509644d06ffc5f641c61eafe1268f551e707a"
+  },
+  {
+   "key": "display.flow_beneath.bare_coefficient",
+   "step": "step.flow_beneath.weight_kernel",
+   "file": "paper/displays/display.flow_beneath.bare_coefficient.tex",
+   "sha256": "38f1e5438af71a06a2025d478fb3c601ba87facdfa162d3ac6c2323920ccaed4"
+  }
+ ]
+}

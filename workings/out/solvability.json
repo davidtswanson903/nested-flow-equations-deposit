@@ -1,0 +1,60 @@
+{
+ "working": "workings/solvability.py",
+ "passed": 5,
+ "failed": 0,
+ "seconds": 2.6,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/solvability.py": "5d6529f78142d571ac5cc6f80c664cc731896e7fd84f6246fff60447a6607ebb"
+ },
+ "checks": [
+  {
+   "step": "step.solvability.mean",
+   "name": "boundary",
+   "route": "first",
+   "label": "along each xᵢ, ∫₀ᴸ ∂ᵢ²U dxᵢ is the boundary term [∂ᵢU] from 0 to L, zero for a periodic U, on a sum of three modes with symbolic coefficients",
+   "pass": true,
+   "detail": "boundary terms left 0",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.solvability.mean",
+   "name": "integral",
+   "route": "first",
+   "label": "∇²U integrated over the cube [0, L]³ is zero, with U’s constant mode kept: ∇²U has zero mean, so ∇²U = f needs f’s mean to vanish",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.5
+  },
+  {
+   "step": "step.solvability.solution",
+   "name": "existence",
+   "route": "first",
+   "label": "with f’s mean f₀ zero, U = −Σ f̂_k/|k|² e^{ik·x} over the modes k ≠ 0 solves ∇²U = f; f₀ is f’s mean over the cube",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.4
+  },
+  {
+   "step": "step.solvability.solution",
+   "name": "mean_left",
+   "route": "first",
+   "label": "with a mean f₀ left in f, the same U leaves ∇²U − f = −f₀ at every point, and no added mode changes that, since ∇² sends the constant mode to zero",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.5
+  },
+  {
+   "step": "step.solvability.solution",
+   "name": "unique",
+   "route": "first",
+   "label": "the only Fourier sums with ∇²W = 0 are the constant ones: every other coefficient is zero and the constant is free, so two solutions of ∇²U = f differ by a constant",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.5
+  }
+ ],
+ "displays": []
+}

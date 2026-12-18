@@ -1,0 +1,187 @@
+{
+ "working": "workings/flow_equations.py",
+ "passed": 17,
+ "failed": 0,
+ "seconds": 2.8,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/flow_equations.py": "8b50d83dbba6e072661e4fc16737c55e933d0041f32f028f9bd7b7cd90ccaf31"
+ },
+ "checks": [
+  {
+   "step": "step.equations.depth",
+   "name": "held_scalar",
+   "route": "first",
+   "label": "with K = 0, the scalar constraint on γ = e^{2U}δ, N = e^{−U} is e^{−2U}(−ξ|∇U|² − (2 + c₆)∇²U) for every U(x) and every α, β, ξ, c₆",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.equations.depth",
+   "name": "first_order",
+   "route": "first",
+   "label": "at first order in U the scalar constraint is −(2 + c₆)∇²U; ξ enters only at second",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.equations.depth",
+   "name": "coefficient",
+   "route": "first",
+   "label": "H = κE gives ∇²U = −κE/(2 + c₆), and Einstein's member, at c₆ = 0, ∇²U = −κE/2",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.equations.depth",
+   "name": "four_ricci",
+   "route": "second",
+   "label": "the held form's R_tt is −∇²U at first order in U",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.equations.depth",
+   "name": "four_coefficient",
+   "route": "second",
+   "label": "R_tt = κ(E + S)/2 with S small against E gives ∇²U = −κE/2, the first route's coefficient at Einstein's member",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.equations.dragging",
+   "name": "gradient_rest",
+   "route": "first",
+   "label": "at first order D^j(K_ij − γ_ijK) on γ = (1 + 2ψ)δ, N = 1 + ν, b = ∇×a + ∇φ is ½∇²(∇×a) plus a gradient, every field a function of t and x",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.2
+  },
+  {
+   "step": "step.equations.dragging",
+   "name": "longitudinal_drop",
+   "route": "first",
+   "label": "b's longitudinal part ∇φ and the lapse ν leave no term, and the rulers' scalar part only the gradient 2∂_i∂_tψ",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.2
+  },
+  {
+   "step": "step.equations.dragging",
+   "name": "coefficient",
+   "route": "first",
+   "label": "the transverse part ½∇²b^⊥ = κJ^⊥ gives ∇²b^⊥ = 2κJ^⊥",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.2
+  },
+  {
+   "step": "step.equations.dragging",
+   "name": "mode_identity",
+   "route": "second",
+   "label": "ported: Σ_j k_j(s_ij − δ_ij tr s) = (|k|²b_i − k_i(k·b))/2 for s = (k bᵀ + b kᵀ)/2, the transverse part of b times |k|²/2",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.2
+  },
+  {
+   "step": "step.equations.dragging",
+   "name": "mode_constraint",
+   "route": "second",
+   "label": "on one mode, with ∂ → ik, the momentum constraint's left side is −|k|²b^⊥/2 = ½∇²b^⊥",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.3
+  },
+  {
+   "step": "step.equations.waves",
+   "name": "balance_first",
+   "route": "first",
+   "label": "on γ = δ + h, h a wave along z in its two polarizations, N = 1, b = 0, the balance's ∂_tK_ij − R_ij − (the c₁ to c₄ terms) is ½(−∂_t² + ∇²)h_ij at first order, for every member",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.4
+  },
+  {
+   "step": "step.equations.waves",
+   "name": "source_tt",
+   "route": "first",
+   "label": "the source's transverse-traceless part, Λ(½(S − E)δ − S), is −Λ S: the trace drops",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.4
+  },
+  {
+   "step": "step.equations.waves",
+   "name": "coefficient",
+   "route": "first",
+   "label": "½□h^TT = −κS^TT gives □h^TT = −2κS^TT, with □ = −∂_t² + ∇²",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.4
+  },
+  {
+   "step": "step.equations.waves",
+   "name": "four_ricci",
+   "route": "second",
+   "label": "the four-dimensional R_ij of η + h is −½(−∂_t² + ∇²)h_ij at first order",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.5
+  },
+  {
+   "step": "step.equations.waves",
+   "name": "four_coefficient",
+   "route": "second",
+   "label": "the trace-reversed source κ(S_ij − ½Tδ_ij) has transverse-traceless part κΛS, so □h^TT = −2κS^TT, the first route's",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.5
+  },
+  {
+   "step": "step.equations.density",
+   "name": "degrees",
+   "route": "first",
+   "label": "τ_c[mn] = m τ_c[n] and Q[mn] = Q[n] for every positive n(x)",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.6
+  },
+  {
+   "step": "step.equations.density",
+   "name": "force",
+   "route": "second",
+   "label": "∇·τ_c = ρ∇Q with ρ = mn in place of n, for every positive n(x)",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.7
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.equations.depth",
+   "step": "step.equations.depth",
+   "file": "paper/displays/display.equations.depth.tex",
+   "sha256": "859458ee1d278e0d7feb6c440518e0019dc9f8c357606dad1190b83a7bc5430f"
+  },
+  {
+   "key": "display.equations.dragging",
+   "step": "step.equations.dragging",
+   "file": "paper/displays/display.equations.dragging.tex",
+   "sha256": "e4eef23fa993778d583f731f423e9bfc4fb1462d70abe7574e0e060db859dd5b"
+  },
+  {
+   "key": "display.equations.waves",
+   "step": "step.equations.waves",
+   "file": "paper/displays/display.equations.waves.tex",
+   "sha256": "40a2e8b160d98654970ad345960adcb87714ee7ba4d35312e8997aa766d347de"
+  }
+ ]
+}

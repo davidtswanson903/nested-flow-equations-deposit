@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nested-flow-equations-deposit"
+version = "0.2.0"
+description = "The symbolic workings and Lean proofs behind the paper's derivations; written at release with the README."
+requires-python = ">=3.12"
+# Pinned exactly; each enters with the working that needs it.
+dependencies = ["sympy==1.14.0", "mpmath==1.3.0", "numpy==2.5.5"]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+
+# The workings run as scripts, each beside the shared adm.py, so nothing here is installed as a package.
+[tool.setuptools]
+packages = []

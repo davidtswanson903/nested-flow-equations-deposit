@@ -1,0 +1,21 @@
+% Rendered from the claims graph by claims/render.py (make paper), from claims/order/body.yaml and the
+% items it shows: edit those, not this file. The rule checks judge it as the manuscript's own text.
+\section{One system, and the loop}\label{sec:system}
+
+The content is the flow of \S2, with no connection's field acting on it: the strain's source is the fluid's own stress-energy, $T^{\mu\nu} = \rho u^\mu u^\nu + \tau^{\mu\nu}$ with $\rho = mn$, and nothing else carries energy\claim{definition.content}.
+
+\nfdhead{proposition.conservation}\begin{proposition}\nfdtarget{proposition.conservation}With the content as its source, Einstein's member conserves it, $\nabla_\mu T^{\mu\nu} = 0$, because Einstein's tensor is divergence-free\claim{proposition.conservation}. In the held form at leading order in $1/c$, with $U = -V/c^2$, the conservation is equation \nfdeq{definition.flow}\claim{proposition.conservation}. A free history accelerates as \nfdtarget{display.conservation.riding}\[\input{displays/display.conservation.riding.tex}\,,\tag*{\nfddisplay{display.conservation.riding}}\] and no mass enters, so every species whose stress-energy is conserved couples to the depth as $-mc^2U$: riding, equation \nfdeq{definition.riding}, is derived, not assumed\claim{proposition.conservation}.
+\end{proposition}
+
+The conservation's time component is the agreement \S3's Remark leaves to this section: the constraints, carried in time, agree with the content's continuity, and they do so at every order, since Einstein's tensor is divergence-free on every metric\claim{proposition.conservation}. \nfdref{lemma.weight_limit} reaches the same $V$ from the weight.
+
+With the fluid as the strain's content the whole is an Einstein–Euler–Korteweg system, Einstein's member, which \nfdref{theorem.selection} selects, with the Euler–Korteweg fluid of \nfdref{proposition.korteweg} as its source.
+
+\nfdhead{proposition.loop}\begin{proposition}\nfdtarget{proposition.loop}With the fluid as the strain's content and riding from \nfdref{proposition.conservation}, the Newtonian limit closes on the Schrödinger–Newton equation \claim{cited.schrodinger_newton}\nfdcite{cited.schrodinger_newton}, \nfdtarget{display.loop.schrodinger_newton}\[\input{displays/display.loop.schrodinger_newton.tex}\tag*{\nfddisplay{display.loop.schrodinger_newton}}\] so the coupling runs both ways inside one system\claim{proposition.loop}. On the closed space of \nfdref{lemma.solvability}, its Poisson equation has a solution only with $|\psi|^2$'s mean removed, as equation \nfdeq{definition.depth} removes the depth's source's\claim{proposition.loop}.
+\end{proposition}
+
+Where its phase is single-valued, the Schrödinger–Newton equation is, in Madelung's variables through \nfdref{theorem.schrodinger}'s change of variables, the Euler–Korteweg–Poisson system: the Euler–Korteweg fluid of \nfdref{proposition.korteweg} in the potential that Poisson's equation gives\claim{proposition.loop}.
+
+Sato couples a hydrodynamic Schrödinger equation to Einstein's equations \nfdwork{Sato2025}, and Szücs and Ván treat one self-gravitating Korteweg fluid with the Schrödinger–Newton system among its cases \nfdwork{SzucsVan2026}.
+
+The Schrödinger–Newton equation is already used for self-gravitating quantum matter, assembled there from separate assumptions; here it follows from one.

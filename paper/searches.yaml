@@ -1,0 +1,101 @@
+# The record of each search a sentence of the paper rests on: the sentences, the question the search asks, the index
+# and the day it ran, each query with its hits and how they were weighed, the finding, the works weighed by their
+# abstracts, and the search's limits.
+
+searches:
+  - sentences:
+      - place: the abstract
+        text: "Each argument is known; one system carries them all."
+      - place: section 1
+        text: "What the derivations add to the known arguments is one set of equations that carries them all"
+      - place: section 7
+        text: "The arguments are those §1 cites, carried here by one set of equations."
+      - place: section 6
+        text: "The Schrödinger–Newton equation is already used for self-gravitating quantum matter, assembled there
+          from separate assumptions; here it follows from one."
+      - place: the deposit record's description
+        text: "Each argument has an antecedent, …; what is new is one system carrying them all."
+    scope: >-
+      The paper's three sentences claim no priority. Each compares the paper with the arguments it cites, and that
+      comparison holds by the paper itself. The description's says what is new, and the search's finding bears on it
+      directly. The search asks whether any indexed work already carries Einstein's, Schrodinger's and Maxwell's
+      equations and the Schrodinger-Newton equation in one system.
+    run: 2026-12-11
+    index: OpenAlex (OQL over titles, abstracts and keywords; semantic search over the same records)
+    queries:
+      - name: four facets
+        oql: >-
+          works where title-abstract-keywords has ("Einstein equation*" or "Einstein's equation*" or "general
+          relativity" or "Einstein field equation*") and title-abstract-keywords has ("Schrodinger equation" or
+          "Schrödinger equation" or "Schrödinger's equation" or "Madelung") and title-abstract-keywords has ("Maxwell
+          equation*" or "Maxwell's equation*" or electromagnetism or "gauge field*") and title-abstract-keywords has
+          (derive or derived or derivation or emerge or emergent or "single fluid" or "one fluid" or hydrodynamic or
+          "fluid model" or "unified")
+        hits: 165
+        weighed: all 165 by title, venue and type; the closest by abstract
+      - name: Schrodinger-Newton with a fluid and Einstein's equations
+        oql: >-
+          works where title-abstract-keywords has ("Schrodinger-Newton" or "Schrödinger-Newton" or
+          "Schrödinger–Newton" or "Newton-Schrödinger" or "Schrodinger-Poisson" or "Schrödinger-Poisson") and
+          title-abstract-keywords has (Madelung or hydrodynamic or fluid or "quantum potential" or Korteweg) and
+          title-abstract-keywords has ("Einstein equation*" or "Einstein's equation*" or "general relativity" or
+          "Einstein field equation*" or "3+1" or ADM)
+        hits: 44
+        weighed: all 44 by title, venue and type
+      - name: semantic
+        query: >-
+          A single fluid system, a flow and the strain of space and time it carries, from which Einstein's equations,
+          the Schrödinger equation, Maxwell's equations and the Schrödinger–Newton equation are all derived; general
+          relativity and quantum mechanics both emerging from one hydrodynamic model with the fluid's stress-energy
+          as the source of spacetime curvature.
+        hits: 50
+        weighed: the first 40 by title and abstract
+    finding: >-
+      No work among the hits is close to the paper's system, and none carries all four equations in one system. Many
+      unreviewed deposits, mostly Zenodo records of 2025 and 2026, claim to unify gravity, quantum mechanics and
+      electromagnetism from one substrate. Those weighed by abstract share at most a vocabulary with the paper: a
+      fluid, the Madelung transform, Maxwell's equations. None has its structure: a flow carrying the strain of space
+      and time, Einstein's equations selected by slicing independence, Schrödinger's equation from a weight on
+      histories, Maxwell's by selection on the phase, and the loop joining them. Nothing found makes either sentence
+      false.
+    weighed_by_abstract:
+      peer_reviewed:
+        - work: Sato, Class. Quantum Grav. 42, 025017 (2025), https://doi.org/10.1088/1361-6382/ad9fcd
+          weighed: >-
+            cited by the paper; a hydrodynamic Schrödinger equation whose stress-energy sources Einstein's equations;
+            no Maxwell's equations derived, no selection of Einstein's
+        - work: Szücs and Ván, Phys. Fluids 38, 118116 (2026), https://doi.org/10.1063/5.0341757
+          weighed: >-
+            cited by the paper; non-relativistic, the Schrödinger–Newton system among its cases; no Einstein's or
+            Maxwell's equations
+        - work: Chavanis and Matos, Eur. Phys. J. Plus (2017), https://doi.org/10.1140/epjp/i2017-11292-4
+          weighed: >-
+            hydrodynamic form of Bose–Einstein condensates in curved spacetime with electromagnetism; takes the field
+            equations as given, derives none
+        - work: Suárez and Chavanis, J. Phys. Conf. Ser. 654, 012008 (2015), https://doi.org/10.1088/1742-6596/654/1/012008
+          weighed: hydrodynamic form of the Klein–Gordon–Einstein equations in the weak-field limit; takes them as given
+        - work: Lopes, Phys. Rev. D (2026), https://doi.org/10.1103/m6jf-8cyl
+          weighed: self-gravitating quantum stars with a Bohm potential; no derivation of the field equations
+        - work: Hansen, Hartong and Obers, JHEP 06 (2020) 145, https://doi.org/10.1007/jhep06(2020)145
+          weighed: >-
+            non-relativistic gravity from general relativity and its coupling to matter; one theory's limits, not one
+            system for the four
+        - work: Gerlach, Phys. Rev. 177, 1929 (1969), https://doi.org/10.1103/physrev.177.1929
+          weighed: Einstein's ten equations from the semiclassical Einstein–Hamilton–Jacobi equation; gravity only
+      unreviewed:
+        - work: Saul, Zenodo (2026), https://doi.org/10.5281/zenodo.24848324
+          weighed: >-
+            a fluid of spinning constituents, Lean-checked; source-free and sourced Maxwell equations, the Madelung
+            transform and a criterion for the Bohm potential, and linearized general relativity from a dragged
+            counterflow; Einstein's equations not selected, no Schrödinger–Newton coupling
+        - work: Aksman, Zenodo (2026), https://doi.org/10.5281/zenodo.21421255
+          weighed: >-
+            Schrödinger's equation from a coarse-grained fluid whose subgrid stress is the Bohm pressure, with
+            advective electrodynamics; no Einstein's equations
+    limits: >-
+      The index matches titles, abstracts and keywords, not full texts, so a work that carries the four equations
+      without naming them in its abstract can be missed; the semantic search narrows that gap and does not close it.
+      arXiv full texts and Google Scholar were not searched. No query asked the question of the section 7 sentence on
+      the Schrödinger–Newton equation, whether its uses for self-gravitating matter take it from separate
+      assumptions: what stands behind that sentence is the second query's 44 works, weighed by title, venue and
+      type, and the works the paper cites for the equation (Diósi 1984, Penrose 1996, Sato 2025, Szücs and Ván 2026).

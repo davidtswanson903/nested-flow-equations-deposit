@@ -1,0 +1,154 @@
+{
+ "working": "workings/weight_form.py",
+ "passed": 14,
+ "failed": 0,
+ "seconds": 5.5,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/weight_form.py": "4257f90e5fcab0290c76b0b693036a98d7c9103fe347f9d6eda557cb50f8b761"
+ },
+ "checks": [
+  {
+   "step": "step.weight.frame",
+   "name": "riemannian",
+   "route": "first",
+   "label": "at t = −iτ the held form’s −e^{−2U}c²dt² becomes +e^{−2U}c²dτ², so the metric on histories is positive definite in four dimensions",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.weight.frame",
+   "name": "cholesky",
+   "route": "first",
+   "label": "with g = MMᵀ the coordinates J = M^{−T} give JᵀgJ = I, and carry v to J^{−1}v = Mᵀv, with |Mᵀv|² = vᵀgv: in that frame L depends on the vector alone",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.weight.frame",
+   "name": "reflection",
+   "route": "first",
+   "label": "for any w₁ ≠ w₂ the reflection H = I − 2uuᵀ/uᵀu, u = w₁ − w₂, is orthogonal, HᵀH = I, and uᵀu (Hw₁ − w₂) = (|w₂|² − |w₁|²) u: it carries w₁ to w₂ exactly when their lengths are equal, so the orbits of O(4) on vectors are the spheres and an invariant L is f(|v|)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.9
+  },
+  {
+   "step": "step.weight.frame",
+   "name": "invariant",
+   "route": "first",
+   "label": "conversely f(|v|) is unchanged by every reflection, since |Hv| = |v|",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.1
+  },
+  {
+   "step": "step.weight.frame",
+   "name": "generators",
+   "route": "second",
+   "label": "at a generic v the six generators of so(4) span the three directions orthogonal to v (rank 3, each orthogonal to v), so a function they annihilate has its gradient along v and is constant on spheres; they annihilate every F(|v|) and move an anisotropic w₁² + 2w₂²",
+   "pass": true,
+   "detail": "rank 3",
+   "seconds": 1.1
+  },
+  {
+   "step": "step.weight.relabeling",
+   "name": "homogeneity",
+   "route": "first",
+   "label": "a straight history at speed r relabeled by σ = ks changes A by f(kr)/k − f(r), so A is unchanged by every increasing relabeling only if f(kr) = k f(r) for all k > 0; at r = 1, f(k) = k f(1); Euler’s r f′ = f, its derivative at k = 1, has the solutions C₁r; and f(0) = 2f(0) forces f(0) = 0",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.2
+  },
+  {
+   "step": "step.weight.relabeling",
+   "name": "proper_length",
+   "route": "first",
+   "label": "for every history and every increasing relabeling φ, g(Ẋ, Ẋ) along X∘φ is φ′² times its value along X at φ(s), so μ√(g(Ẋ, Ẋ)) gains the factor φ′ and A = μ ∫ ds_g is unchanged: μ times the history’s proper length",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.2
+  },
+  {
+   "step": "step.weight.relabeling",
+   "name": "not_homogeneous",
+   "route": "first",
+   "label": "f(r) = r + r², not homogeneous, changes A on the straight history by r²(k − 1)",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.2
+  },
+  {
+   "step": "step.weight.relabeling",
+   "name": "reversal",
+   "route": "first",
+   "label": "μ√(g(v, v)) is even under v → −v, so the weight is even under time reversal without being asked to be",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.2
+  },
+  {
+   "step": "step.weight.relabeling",
+   "name": "quadrature",
+   "route": "second",
+   "label": "on an explicit history in the held form at t = −iτ with U = −1/(2 + |x|²), A for L = g(Ẋ, Ẋ)^{p/2} under the relabelings s², sin(πs/2) and (e^{2s} − 1)/(e² − 1): unchanged within 10⁻²⁵ at p = 1, changed by more than 10⁻³ at p = 1/2, 3/2 and 2, and changed for f(r) = r + r²",
+   "pass": true,
+   "detail": "p 1/2 change 0.0552; p 1 change 0.0; p 3/2 change 0.125; p 2 change 0.316",
+   "seconds": 1.9
+  },
+  {
+   "step": "step.weight.position",
+   "name": "free",
+   "route": "first",
+   "label": "relabeling leaves a factor μ(X) free: μ(X)√(g(Ẋ, Ẋ)) along X∘φ is φ′ times its value along X at φ(s) for every increasing φ, so A = ∫μ(X) ds_g is unchanged",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.0
+  },
+  {
+   "step": "step.weight.position",
+   "name": "values",
+   "route": "first",
+   "label": "the metric’s values at two points of depths U₁ and U₂ are carried into each other by the change of coordinates J = diag(e^{U₁−U₂}, e^{U₂−U₁}, e^{U₂−U₁}, e^{U₂−U₁}), JᵀgJ: a function of the value and the vector is one function at every point, and μ is one constant",
+   "pass": true,
+   "detail": "",
+   "seconds": 2.0
+  },
+  {
+   "step": "step.weight.position",
+   "name": "curvature",
+   "route": "first",
+   "label": "the metric’s derivatives do vary: its scalar curvature is R⁽⁴⁾ = −2e^{−2U}(∇²U + |∇U|²), and for U = −1/√(1 + |x|²) it differs at x = 0 and x = (1, 0, 0), so μ(R⁽⁴⁾), coordinate free, local and of first order in the motion, varies with position",
+   "pass": true,
+   "detail": "at the origin -6*exp(2)",
+   "seconds": 5.4
+  },
+  {
+   "step": "step.weight.position",
+   "name": "quadrature",
+   "route": "second",
+   "label": "on the explicit history, A for L = (1 + x²)√(g(Ẋ, Ẋ)) is unchanged within 10⁻²⁵ by the three relabelings",
+   "pass": true,
+   "detail": "change 1.14e-31",
+   "seconds": 5.5
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.weight.homogeneous",
+   "step": "step.weight.relabeling",
+   "file": "paper/displays/display.weight.homogeneous.tex",
+   "sha256": "2929839b2e37bef9a7ced4821f06860c05c242df710ee3135837cfa336600e6d"
+  },
+  {
+   "key": "display.weight.curvature",
+   "step": "step.weight.position",
+   "file": "paper/displays/display.weight.curvature.tex",
+   "sha256": "e9ed9b33bee8c5aa8f8d86042dcaad66eae34f0f69fed02ccf233f246a440020"
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+# Changelog
+
+## 0.2.0
+
+The keys of the claims graph added, changed and retired since 0.1.0. A retired key stays in the graph and is never used again; some retired here were entered after 0.1.0 and retired before this version.
+
+Changes since 0.1.0:
+- Added: `cited.dirac_condition`, Dirac's condition
+- Added: `cited.first_order_pauli`, Pauli's equation in first-order form
+- Added: `cited.particle_vortex`, The duality between particles and vortices
+- Added: `cited.patches`, A phase on patches
+- Added: `cited.positive_filter`, Realizability of a filtered stress
+- Added: `cited.random_walk_field`, The random-walk representation of the free field
+- Added: `cited.reflection_positivity`, Reflection positivity
+- Added: `cited.stream_continuation`, The telegraph process continued
+- Added: `cited.texture_curvature`, A texture's phase curvature
+- Added: `cited.velocity_correlation`, Diffusion by continuous movements
+- Added: `display.flow_beneath.bare_coefficient`
+- Added: `display.flow_beneath.resolvent`
+- Added: `lemma.kernel`, The weight's kernel
+- Added: `open.filter_closure`, The filter's closure in three dimensions
+- Added: `open.many_bodies`, Many bodies
+- Added: `open.nonabelian_twist`, Several components
+- Added: `open.operator_form`, The operator form
+- Added: `open.relativistic_content`, Relativistic content
+- Added: `open.solvability_lambda`, The solvability lemma's mean
+- Added: `open.two_components`, Two components
+- Added: `proof.walk_resolvent`, The walk resolvent on the periodic lattice, in Lean
+- Added: `proposition.charge_winding`, Charge as winding
+- Added: `proposition.closed_static`, No static solution on the closed space
+- Added: `proposition.filter_test`, A positive filter's test
+- Added: `proposition.hedgehog_flux`, The hedgehog's flux
+- Added: `proposition.pauli_square`, Pauli's coupling without relativity
+- Added: `proposition.theta_term`, The $\theta$-term excluded
+- Added: `step.adm_equations.einstein_member`, Einstein's member is Einstein's equations
+- Added: `step.charge_winding.integer`, The winding is an integer
+- Added: `step.charge_winding.planar_dual`, The planar dual
+- Added: `step.filter_closure.convex_test`, The convex test
+- Added: `step.filter_closure.one_dimension`, One dimension
+- Added: `step.flow_beneath.clustering`, Clustering
+- Added: `step.flow_beneath.continued`, The two streams continued
+- Added: `step.flow_beneath.osmotic_split`, The osmotic split
+- Added: `step.flow_beneath.realizability`, No covariance
+- Added: `step.flow_beneath.weight_kernel`, The weight summed over walks
+- Added: `step.mehler_kernel.hermite_series`, Mehler's sum as the oscillator's kernel
+- Added: `step.nonabelian_twist.theta`, The $\theta$-term is odd
+- Added: `step.positive_filter.covariance`, A positive filter's stress is a covariance
+- Added: `step.reflection_positivity.free_field`, The free kernel continues inside the cone
+- Added: `step.river_model.shift`, The shift as a flow's velocity
+- Added: `step.single_valuedness.half_winding`, Half a winding solves Madelung's equations
+- Added: `step.sphere_maps.degree_zero`, Two single-valued components have degree zero
+- Added: `step.sphere_maps.one_phase_flux`, One phase carries no flux
+- Added: `step.static_pair.potential`, The potential bounded below
+- Added: `step.texture_curvature.general`, A texture's phase curvature
+- Added: `step.twist_flux.dirac_unit`, One Dirac unit
+- Added: `step.twist_flux.hedgehog`, The hedgehog
+- Added: `step.twist_flux.string`, Without the flux
+- Added: `step.two_components.square`, The first-order form's square
+- Added: `text.4.limit`
+- Added: `text.4.positivity`
+- Added: `text.4.remark`
+- Added: `text.4.ring`
+- Added: `text.4.values`
+- Added: `text.5.pauli_level`
+- Added: `text.6.assembled`
+- Added: `text.7.static`, Static objects, continued
+- Added: `text.7.stops`, Where the description stops
+- Added: `text.7.types`, Types derived, values filled
+- Added: `text.b.ports`
+- Changed: `cited.adm_equations`, Einstein's member of the class
+- Changed: `cited.bernstein_processes`, Bernstein processes
+- Changed: `cited.constraint_propagation`, The selection from the constraints' propagation
+- Changed: `cited.constraints_from_slicing`, Einstein's constraints from slicing independence
+- Changed: `cited.feynman_kac`, The Feynman–Kac formula
+- Changed: `cited.filtering_identity`, Filtering and the identity across levels
+- Changed: `cited.fredholm_alternative`, The Fredholm alternative
+- Changed: `cited.free_particle_action`, A free particle's action
+- Changed: `cited.h_transform`, Doob's h-transform
+- Changed: `cited.hydrodynamic_form`, The hydrodynamic form
+- Changed: `cited.iterative_fitting`, Iterative proportional fitting
+- Changed: `cited.korteweg_fluid`, Madelung's fluid as an Euler–Korteweg fluid
+- Changed: `cited.lovelock_uniqueness`, Uniqueness of Einstein's tensor
+- Changed: `cited.mehler_kernel`, Mehler's kernel
+- Changed: `cited.osmotic_velocity`, The osmotic velocity
+- Changed: `cited.phase_connection`, The phase's connection
+- Changed: `cited.polarizations`, The two polarizations
+- Changed: `cited.post_newtonian`, The post-Newtonian limit
+- Changed: `cited.quantization_condition`, The hydrodynamic form's quantization condition
+- Changed: `cited.river_model`, The river model
+- Changed: `cited.schrodinger_newton`, The Schrödinger–Newton equation
+- Changed: `cited.schrodinger_problem`, Schrödinger's problem
+- Changed: `cited.single_valuedness`, Single-valuedness
+- Changed: `cited.sphere_maps`, Maps of the sphere into the circle and the three-sphere
+- Changed: `cited.telegraph`, The telegraph equation
+- Changed: `definition.bend_family`, The bend family
+- Changed: `definition.content`, The content
+- Changed: `definition.density_phase`, Density and phase
+- Changed: `definition.depth`, Depth
+- Changed: `definition.filtering`, Filtering
+- Changed: `definition.flow`, The flow
+- Changed: `definition.held_form`, The held form
+- Changed: `definition.light`, Light
+- Changed: `definition.phase_change`, The phase's relabeling
+- Changed: `definition.riding`, Riding
+- Changed: `definition.river_velocity`, River velocity
+- Changed: `definition.rulers`, Rulers
+- Changed: `definition.slicing_change`, The change of slicing
+- Changed: `definition.strain`, The one strain
+- Changed: `definition.strain_class`, The class's equations
+- Changed: `definition.strain_parts`, Dragging and waves
+- Changed: `definition.twist`, Twist
+- Changed: `hypothesis.relabeling`, Relabeling
+- Changed: `lemma.static_sector`, The static sector
+- Changed: `map.river_velocity`, River velocity
+- Changed: `map.static_weight`, The static weight
+- Changed: `open.closed_mean`, The mean on the closed space
+- Changed: `open.flow_beneath`, The flow beneath with spin
+- Changed: `open.twist_flux`, The twist's own flux in three dimensions
+- Changed: `open.weight_existence`, Why the whole weights its histories
+- Changed: `proposition.flow_beneath`, The flow beneath
+- Changed: `proposition.korteweg`, The Euler–Korteweg form
+- Changed: `step.flow_beneath.taylor`, Taylor's formula
+- Changed: `step.korteweg.tensor`, The closure as Korteweg's stress
+- Changed: `step.loop.closure`, The Schrödinger–Newton equation
+- Changed: `step.maxwell.coupling`, The coupling
+- Changed: `step.schrodinger.circulation`, Circulation in quanta
+- Changed: `step.schrodinger.closure`, The closure
+- Changed: `step.schrodinger.madelung`, Madelung's polar form
+- Changed: `step.static_pair.ends`, The two ends
+- Changed: `step.static_pair.euclidean_law`, The Euclidean law
+- Changed: `step.static_pair.factorization`, The density factors
+- Changed: `step.static_pair.heat_pair`, The heat pair
+- Changed: `step.twist_flux.one_phase`, One phase
+- Changed: `step.twist_flux.two_components`, Two components
+- Changed: `step.weight_limit.feynman_kac`, The Feynman–Kac factor
+- Changed: `text.2.flow`
+- Changed: `text.4.lambda`
+- Changed: `text.4.rest`
+- Changed: `text.4.uniqueness`
+- Changed: `text.6.current`
+- Changed: `text.7.account`, One requirement, three places
+- Changed: `text.a.blueprint`
+- Changed: `theorem.schrodinger`, Schrödinger's equation
+- Changed: `theorem.static_pair`, The static pair
+- Retired: `cited.charged_condensate`, A charged condensate's connection
+- Retired: `cited.complex_path_sums`, Path sums with complex amplitudes
+- Retired: `cited.confinement`, Confinement
+- Retired: `cited.einstein_klein_gordon`, The Einstein–Klein–Gordon system
+- Retired: `cited.exact_uncertainty`, The exact uncertainty principle
+- Retired: `cited.free_markov_field`, The free Markov field
+- Retired: `cited.hedgehog_monopole`, A hedgehog as a magnetic monopole
+- Retired: `cited.identical_particles`, Identical particles
+- Retired: `cited.kink_exchange`, Kinks' exchange and turn
+- Retired: `cited.korteweg_gravity`, A self-gravitating Korteweg fluid
+- Retired: `cited.lapse_acceleration`, The lapse's acceleration term
+- Retired: `cited.madelung_gravity`, A hydrodynamic Schrödinger equation coupled to Einstein's equations
+- Retired: `cited.no_path_measure`, No path-space measure with spin
+- Retired: `cited.reconstruction`, The reconstruction
+- Retired: `cited.spin_fluid`, The spin fluid
+- Retired: `cited.tolman_ehrenfest`, Tolman and Ehrenfest's relation
+- Retired: `cited.yang_mills`, Yang–Mills' equations
+- Retired: `text.7.ring`
+
+## 0.1.0
+
+The first version, so every key of the claims graph is added in it.

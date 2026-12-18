@@ -1,0 +1,83 @@
+# The website, deployed to GitHub Pages from each push to main and when run by hand. site/build.py builds it from
+# site/records.json, the blueprint's web version and BLUEPRINT.pdf, every link out naming the pushed commit; it is built
+# twice, the two builds compared byte for byte, and site/check.py checks it before it is deployed. The web version is
+# built on Windows, where requirements-blueprint.txt pins every package with its hash and pygraphviz's wheel carries
+# Graphviz. The paper's page and its copy are added once the paper's record on Zenodo is published, dated by that
+# record's publication date, looked up in Zenodo's public records with no token: the only date the site carries. The
+# copy is checked against the deposited paper, built in the same job by the same TeX, before anything is deployed.
+# The token's scopes are none but in the deploying job, which has Pages' two; the repository is public, and
+# checking it out needs no scope.
+name: pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  blueprint:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - run: python -m pip install --require-hashes -r requirements-blueprint.txt
+      - run: python -X utf8 blueprint/build.py --web --ref ${{ github.sha }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: web
+          path: |
+            build/blueprint/web
+            build/blueprint/web.ref
+  site:
+    needs: blueprint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: web
+          path: build/blueprint
+      - id: record
+        run: python -X utf8 site/build.py published >> "$GITHUB_OUTPUT"
+      # TeX Live for the paper's copy, from paper/main.tex's packages: REVTeX (publishers), amsmath, amssymb and
+      # amsthm (base), xcolor and hyperref (recommended), orcidlink (extra), and its fonts; poppler's tools for the
+      # copy's checks
+      - if: steps.record.outputs.date != ''
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends texlive-latex-base texlive-latex-recommended \
+            texlive-latex-extra texlive-publishers texlive-fonts-recommended poppler-utils
+      - run: make site REF=${{ github.sha }} WEB_BUILT=1 DATE=${{ steps.record.outputs.date }}
+      # the deposited paper, by the same TeX, for the copy's checks
+      - if: steps.record.outputs.date != ''
+        run: make paper
+      - run: |
+          mv build/site build/site-first
+          python -X utf8 site/build.py --ref ${{ github.sha }} --web-built \
+            ${{ steps.record.outputs.date && format('--date {0}', steps.record.outputs.date) || '' }}
+          diff -r build/site-first build/site
+      - run: >-
+          make site-check REF=${{ github.sha }} DATE=${{ steps.record.outputs.date }}
+          ${{ steps.record.outputs.date && 'DEPOSITED=paper/build/main.pdf' || '' }}
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
+        with:
+          path: build/site
+  deploy:
+    needs: site
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5

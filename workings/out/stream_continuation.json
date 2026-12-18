@@ -1,0 +1,78 @@
+{
+ "working": "workings/stream_continuation.py",
+ "passed": 7,
+ "failed": 0,
+ "seconds": 0.2,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/stream_continuation.py": "a3b7125a2a0c1bb59d6695675d3b041ae7951be7b7cd031ba1448ba0bab52305"
+ },
+ "checks": [
+  {
+   "step": "step.flow_beneath.continued",
+   "name": "decay",
+   "route": "first",
+   "label": "f = e^(−at)g turns ∂_t f = (−cσ_z∂_x − aI + aσ_x)f into ∂_t g = (−cσ_z∂_x + aσ_x)g",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.flow_beneath.continued",
+   "name": "continued",
+   "route": "first",
+   "label": "at a = −iμ, i∂_t g = (cσ_z k + μσ_x)g on e^(ikx), which with μ = mc²/ħ and p = ħk is iħ∂_t g = (cσ_z p + mc²σ_x)g; and f = e^(−at)g = e^(iμt)g",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.flow_beneath.continued",
+   "name": "square",
+   "route": "first",
+   "label": "σ_z and σ_x anticommute, so H² = (c²k² + μ²)I: in p, (c²p² + m²c⁴)/ħ²",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.flow_beneath.continued",
+   "name": "klein_gordon",
+   "route": "first",
+   "label": "applied twice, i∂_t g = Hg gives ∂_t²g = c²∂_x²g − μ²g: each component obeys Klein–Gordon’s equation (∂_t² − c²∂_x² + (mc²/ħ)²)g = 0",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.flow_beneath.continued",
+   "name": "telegraph",
+   "route": "first",
+   "label": "the streams’ symbol, det(sI − generator), is s² + 2as + c²k², the telegraph equation’s ∂_t²ρ + 2a∂_tρ = c²∂_x²ρ, which the sum ρ = P + M obeys",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.flow_beneath.continued",
+   "name": "telegraph_continued",
+   "route": "first",
+   "label": "continued to a = −iμ with ρ = e^(iμt)φ, the telegraph equation is φ_tt − c²φ_xx + μ²φ = 0, Klein–Gordon’s",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.flow_beneath.continued",
+   "name": "numeric",
+   "route": "second",
+   "label": "at c = 1.7, μ = 0.9 and six wave numbers: H’s eigenvalues are ±√(c²k² + μ²); e^(−iHt) equals cos(ωt)I − i sin(ωt)H/ω at t = 0.3 and 1.1 within 10⁻¹²; the continued telegraph polynomial’s roots less iμ are ±i√(c²k² + μ²)",
+   "pass": true,
+   "detail": "largest propagator difference 1.8e-15",
+   "seconds": 0.2
+  }
+ ],
+ "displays": []
+}

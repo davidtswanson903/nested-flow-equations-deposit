@@ -1,0 +1,51 @@
+{
+ "working": "workings/positive_filter.py",
+ "passed": 4,
+ "failed": 0,
+ "seconds": 0.5,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/positive_filter.py": "96f68efaa3944a9e36a63c41747291112be3e7c31c82cfbc053d1215daccf2e3"
+ },
+ "checks": [
+  {
+   "step": "step.positive_filter.covariance",
+   "name": "covariance",
+   "route": "first",
+   "label": "with weights summing to one, F(v_iv_j) − F(v_i)F(v_j) = Σ_k g_k(v_k − Fv)_i(v_k − Fv)_j in all nine components, for five general weights and values",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.positive_filter.covariance",
+   "name": "squares",
+   "route": "first",
+   "label": "so ζ_iζ_jτ_ij = Σ_k g_k(ζ·(v_k − Fv))², a sum of squares with weights g_k ≥ 0",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.5
+  },
+  {
+   "step": "step.positive_filter.covariance",
+   "name": "normalization",
+   "route": "first",
+   "label": "the identity needs the weights to sum to one: without it the two sides differ",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.5
+  },
+  {
+   "step": "step.positive_filter.covariance",
+   "name": "grid",
+   "route": "second",
+   "label": "twenty random positive normalized filters of nine weights on a periodic grid of 64 sites leave τ_F no eigenvalue below −10⁻¹², and a normalized filter with one negative weight leaves a negative one",
+   "pass": true,
+   "detail": "least over the positive filters 1.86e-06; with a negative weight -1.115",
+   "seconds": 0.5
+  }
+ ],
+ "displays": []
+}

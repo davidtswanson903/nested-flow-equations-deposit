@@ -1,0 +1,11 @@
+% In this file you should put macros to be used only by
+% the web version. Of course they should have a corresponding
+% version in macros/print.tex.
+% Typically the printed version could have more fancy decorations.
+% This will probably be a very short file.
+
+% a paragraph listing Lean names, set as it is on the web
+\newcommand{\nfdcodelist}{}
+% a cross-reference by label, as \hyperlink, which plasTeX resolves to the label's page and anchor; its own \hyperref
+% writes a link to nowhere
+\def\hyperref[#1]#2{\hyperlink{#1}{#2}}

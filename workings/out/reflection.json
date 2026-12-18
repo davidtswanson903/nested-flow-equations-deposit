@@ -1,0 +1,78 @@
+{
+ "working": "workings/reflection.py",
+ "passed": 7,
+ "failed": 0,
+ "seconds": 0.8,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/reflection.py": "43ba6d273417bfe377f0cdffb94436bf69412448f954726c7a1b9edba5125ef2"
+ },
+ "checks": [
+  {
+   "step": "step.reflection_positivity.free_field",
+   "name": "mode",
+   "route": "first",
+   "label": "e^{−ω|t|}/(2ω) has Fourier transform 2∫₀^∞ e^{−ωt}cos(k₀t)dt/(2ω) = 1/(k₀² + ω²), so at each spatial wave number the kernel’s time dependence is e^{−ω|t|}/(2ω)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.reflection_positivity.free_field",
+   "name": "reflection",
+   "route": "first",
+   "label": "for four general positive times and coefficients the reflected form Σ_ab c_ac_b e^{−ω(t_a + t_b)}/(2ω) is (Σ_a c_a e^{−ωt_a})²/(2ω), a square",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.reflection_positivity.free_field",
+   "name": "continued",
+   "route": "first",
+   "label": "continued to t = is, each mode e^{i(k·x ∓ ωs)} solves ∂_s²φ − ∇²φ + m²φ = 0 in three dimensions",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.reflection_positivity.free_field",
+   "name": "equal_times",
+   "route": "first",
+   "label": "at s = 0 the commutator’s integrand e^{ik·x} − e^{−ik·x} is odd under k → −k, and ω even, so Δ(x, 0) = 0",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.reflection_positivity.free_field",
+   "name": "boost",
+   "route": "first",
+   "label": "a boost along k₁ has Jacobian ω′/ω in one and in three dimensions, so d^dk/ω is unchanged; and for |s| < |x| the boost with v = s/|x|, |v| < 1, carries (x, s) to s′ = γ(s − v|x|) = 0, so Δ, a scalar under the boost, vanishes at every spacelike separation",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.reflection_positivity.free_field",
+   "name": "gram",
+   "route": "second",
+   "label": "over ten random sets of eight points at positive times, the Gram matrix K(t_a + t_b, x_a − x_b) of the free kernel K₀(m√(t² + x²))/2π has no eigenvalue below −10⁻¹², and the Gaussian kernel’s has a negative one in every set",
+   "pass": true,
+   "detail": "free least 4.3e-09; Gaussian largest least -2.6e-03",
+   "seconds": 0.8
+  },
+  {
+   "step": "step.reflection_positivity.free_field",
+   "name": "jacobian",
+   "route": "second",
+   "label": "at ten random momenta and velocities the boost’s Jacobian by central differences is ω′/ω to 10⁻⁸",
+   "pass": true,
+   "detail": "largest difference 3.0e-10",
+   "seconds": 0.8
+  }
+ ],
+ "displays": []
+}

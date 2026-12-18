@@ -1,0 +1,76 @@
+{
+ "working": "workings/korteweg.py",
+ "passed": 6,
+ "failed": 0,
+ "seconds": 0.5,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/korteweg.py": "fbcd1c7304b129e886d53fdf896346c6a8320c10aec971fad0f6cf176694a0cc"
+ },
+ "checks": [
+  {
+   "step": "step.korteweg.tensor",
+   "name": "capillarity",
+   "route": "first",
+   "label": "the capillarity whose −K∇n⊗∇n term matches τ_c’s (λ²/4)∇n∇n/n is one, K = λ²/(4n)",
+   "pass": true,
+   "detail": "K = [lambda**2/(4*n(x1, x2, x3))]",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.korteweg.tensor",
+   "name": "tensor",
+   "route": "first",
+   "label": "with K = λ²/(4n), −[(n∇·(K∇n) + ½(K − nK′)|∇n|²)I − K∇n⊗∇n] = τ_c in all nine components, for a general positive n(x) in three dimensions",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.korteweg.tensor",
+   "name": "one_dimension",
+   "route": "second",
+   "label": "in one dimension the stress of a general capillarity K(n) is −(nKn″ + ½nK′n′² − ½Kn′²)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.korteweg.tensor",
+   "name": "one_dimension_closure",
+   "route": "second",
+   "label": "with K = λ²/(4n) and K′ = −λ²/(4n²) it is (λ²/4)(n′²/n − n″), τ_c in one dimension",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.korteweg.tensor",
+   "name": "divergence_general",
+   "route": "second",
+   "label": "for a general capillarity K(n) the stress −[(n∇·(K∇n) + ½(K − nK′)|∇n|²)I − K∇n⊗∇n] has divergence −n∇(∇·(K∇n) − ½K′|∇n|²)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.korteweg.tensor",
+   "name": "divergence_closure",
+   "route": "second",
+   "label": "at K = λ²/(4n), ∇·(K∇n) − ½K′|∇n|² = −Q, so that divergence is n∇Q, as ∇·τ_c is",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.5
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.korteweg.capillarity",
+   "step": "step.korteweg.tensor",
+   "file": "paper/displays/display.korteweg.capillarity.tex",
+   "sha256": "0ae2d493bc07db10917c4ec141c506fdec3fd57872e751873cc15d9c2e0b2dfe"
+  }
+ ]
+}

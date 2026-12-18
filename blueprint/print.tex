@@ -1,0 +1,46 @@
+% This file makes a printable version of the blueprint
+% It should include all the \usepackage needed for the pdf version.
+% The template version assume you want to use a modern TeX compiler
+% such as xeLaTeX or luaLaTeX including support for unicode
+% and Latin Modern Math font with standard bugfixes applied.
+% It also uses expl3 in order to support macros related to the dependency graph.
+% It also includes standard AMS packages (and their improved version
+% mathtools) as well as support for links with a sober decoration
+% (no ugly rectangles around links).
+% It is otherwise a very minimal preamble (you should probably at least
+% add cleveref and tikz-cd).
+
+\documentclass[letterpaper]{report}
+
+\usepackage{geometry}
+
+\usepackage{expl3}
+
+\usepackage{amssymb, amsthm, mathtools}
+\usepackage[unicode,colorlinks=true,linkcolor=blue,urlcolor=magenta, citecolor=blue]{hyperref}
+
+\usepackage[warnings-off={mathtools-colon,mathtools-overbracket}]{unicode-math}
+
+\input{macros/common}
+\input{macros/print}
+
+\pdfvariable suppressoptionalinfo 1023
+\pdfvariable objcompresslevel 0
+\hypersetup{pdftitle={Blueprint: The Einstein, Maxwell, Schrödinger and Schrödinger–Newton equations derived from the nested-flow equations}, pdfauthor={David T. Swanson}, pdfkeywords={blueprint-source sha256 edad993b382fddde403fe56138050260fc63a9e81708d5857fa1662b23823b2f}}
+% a line of long Lean names, which break only at their joints, may take more stretch than TeX's usual before it
+% runs past the right edge
+\emergencystretch=3em
+\makeatletter
+\AtEndDocument{\typeout{nfd-geometry: textwidth=\the\textwidth}\typeout{nfd-geometry: hoffset=\the\hoffset}%
+  \typeout{nfd-geometry: oddsidemargin=\the\oddsidemargin}%
+  \typeout{nfd-geometry: evensidemargin=\the\evensidemargin}%
+  \typeout{nfd-geometry: twoside=\if@twoside yes\else no\fi}}
+\makeatother
+\title{Blueprint: The Einstein, Maxwell, Schrödinger and Schrödinger–Newton equations derived from the nested-flow equations}
+\date{}
+\author{David T. Swanson}
+
+\begin{document}
+\maketitle
+\input{content}
+\end{document}

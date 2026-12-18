@@ -1,0 +1,274 @@
+{
+ "working": "workings/weight_limit.py",
+ "passed": 26,
+ "failed": 0,
+ "seconds": 1.1,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/weight_limit.py": "32e664ffd51be2f5b8f4d08190e8c0a8e4b58793de203690035352d360fc717b"
+ },
+ "checks": [
+  {
+   "step": "step.weight_limit.expansion",
+   "name": "length",
+   "route": "first",
+   "label": "the step (ε, Δ) at depth U has d² = c²ε²e^{−2U} + e^{2U}|Δ|² in the held form at t = −iτ with g̃ flat",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.weight_limit.expansion",
+   "name": "factored",
+   "route": "first",
+   "label": "μd = (c/λ)d is (c²ε/λ)e^{−U}(1 + e^{4U}|Δ|²/c²ε²)^{1/2}, both positive with equal squares",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.weight_limit.expansion",
+   "name": "leading",
+   "route": "first",
+   "label": "μd = c²ε/λ + |Δ|²/(2λε) + εV/λ + O(c⁻²) at fixed ε, Δ and V = −c²U, the lemma’s three factors",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.weight_limit.expansion",
+   "name": "correction",
+   "route": "first",
+   "label": "the c⁻² term of μd is (1/λ)(εV²/2 − 3V|Δ|²/(2ε) − |Δ|⁴/(8ε³))",
+   "pass": true,
+   "detail": "-(-4*V**2*varepsilon**4 + 12*V*r**2*varepsilon**2 + r**4)/(8*lambda*varepsilon**3)",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.weight_limit.expansion",
+   "name": "tab_line",
+   "route": "first",
+   "label": "d = cε + |Δ|²/(2cε) − cUε + O(c⁻³), the length’s own series, with −cUε = εV/c",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.weight_limit.expansion",
+   "name": "dimensionless",
+   "route": "first",
+   "label": "in a = λ/(c²ε), b = V/c² and κ = |Δ|²/(λε) the c⁻² term is b²/(2a) − 3κb/2 − κ²a/8",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.weight_limit.expansion",
+   "name": "mean",
+   "route": "first",
+   "label": "at diffusive steps the term’s mean is b²/(2a) − 9b/2 − 15a/8, from ⟨κ⟩, ⟨κ²⟩, ⟨κ³⟩ = 3, 15, 105",
+   "pass": true,
+   "detail": "mean -15*a/8 - 9*b/2 + b**2/(2*a)",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.weight_limit.expansion",
+   "name": "range",
+   "route": "first",
+   "label": "the mean is small against one only for λ/c² ≪ ε ≪ λc²/V²: at V = 0 it is −15a/8, vanishing as a → 0 and of order one at the Compton time a = 1; at a = qb² in the weak field it tends to 1/(2q), q = λc²/(εV²), so it is small only for ε ≪ λc²/V², and at fixed b it grows without bound as a → 0",
+   "pass": true,
+   "detail": "weak field 1/(2*q)",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.weight_limit.expansion",
+   "name": "limits",
+   "route": "first",
+   "label": "the term vanishes as c → ∞ at every fixed step, and at fixed φ = εV/λ its mean is a(φ²/2 − 9φ/2 − 15/8), vanishing as λ/(c²ε)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.weight_limit.expansion",
+   "name": "rest_factor",
+   "route": "first",
+   "label": "at Δ = 0 the step’s weight is e^{−c²ε/λ}e^{−(ε/λ)c²(e^{V/c²} − 1)} exactly: the V² term is the Feynman–Kac factor’s own next order, V becoming c²(e^{V/c²} − 1) = V + V²/(2c²) + …",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.weight_limit.wiener",
+   "name": "exponent",
+   "route": "first",
+   "label": "at V = 0, μd − c²ε/λ = ((1 + aκ)^{1/2} − 1)/a, the series in a at fixed κ",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.weight_limit.wiener",
+   "name": "weight",
+   "route": "first",
+   "label": "e^{−μd} = e^{−c²ε/λ}e^{−κ/2}(1 + aκ²/8 + a²(κ⁴/128 − κ³/16) + O(a³))",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.weight_limit.wiener",
+   "name": "normalized",
+   "route": "first",
+   "label": "normalized over Δ the weight is the heat kernel at λ/2 times 1 + a(κ²/8 − 15/8) + O(a²), within relative order λ/(c²ε) at every κ",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.5
+  },
+  {
+   "step": "step.weight_limit.wiener",
+   "name": "heat_kernel",
+   "route": "first",
+   "label": "(2πλε)^{−3/2}e^{−|Δ|²/(2λε)} solves ∂_εG = (λ/2)∇²G and has variance λε = 2(λ/2)ε per dimension: the heat kernel at diffusivity λ/2",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.weight_limit.wiener",
+   "name": "variance",
+   "route": "first",
+   "label": "the normalized weight’s variance per dimension is λε(1 + 5a/2 + 15a²/8 + O(a³)), a = λ/(c²ε): its relative difference from λε falls as λ/(c²ε)",
+   "pass": true,
+   "detail": "coefficients 5/2; 15/8",
+   "seconds": 0.7
+  },
+  {
+   "step": "step.weight_limit.feynman_kac",
+   "name": "exponent",
+   "route": "first",
+   "label": "at constant U = −φa, μd − c²ε/λ = (e^{φa}(1 + e^{−4φa}aκ)^{1/2} − 1)/a",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.7
+  },
+  {
+   "step": "step.weight_limit.feynman_kac",
+   "name": "factor",
+   "route": "first",
+   "label": "its series is φ + κ/2 + a(φ²/2 − 3φκ/2 − κ²/8) + O(a²): beyond the heat kernel’s κ/2 the step carries φ = εV/λ, the Feynman–Kac factor e^{−εV/λ}",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.8
+  },
+  {
+   "step": "step.weight_limit.feynman_kac",
+   "name": "normalization",
+   "route": "first",
+   "label": "the step’s weight integrates over Δ to e^{−c²ε/λ}(2πλε)^{3/2}e^{−εV/λ}(1 + a(15/8 + 9φ/2 − φ²/2) + O(a²)), so at fixed φ its departure falls as λ/(c²ε)",
+   "pass": true,
+   "detail": "coefficient -phi**2/2 + 9*phi/2 + 15/8",
+   "seconds": 0.9
+  },
+  {
+   "step": "step.weight_limit.feynman_kac",
+   "name": "product",
+   "route": "first",
+   "label": "over a history of N steps the factors multiply to e^{−(1/λ)Σ εV}, whose limit is e^{−(1/λ)∫V dτ}: for V = τ² on [0, T] the sum tends to T³/3",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.0
+  },
+  {
+   "step": "step.weight_limit.diffusivity",
+   "name": "scaling",
+   "route": "first",
+   "label": "d(ε, Δ; U)² = d(e^{−U}ε, e^{U}Δ; 0)²: at constant U the step is one at U = 0 of proper time e^{−U}ε and proper displacement e^{U}Δ",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.0
+  },
+  {
+   "step": "step.weight_limit.diffusivity",
+   "name": "change_of_variables",
+   "route": "first",
+   "label": "with |Δ| = e^{−U}s the integrands of Z and of ∫|Δ|² become e^{−3U} and e^{−5U} times those at U = 0 and step e^{−U}ε, so the variance per dimension is e^{−2U} times its value there",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.0
+  },
+  {
+   "step": "step.weight_limit.diffusivity",
+   "name": "coordinates",
+   "route": "first",
+   "label": "above the Compton time the diffusivity is Var/(2ε) = (λ/2)e^{−3U} in the held form’s coordinates",
+   "pass": true,
+   "detail": "D = lambda*exp(-3*U)/2",
+   "seconds": 1.0
+  },
+  {
+   "step": "step.weight_limit.diffusivity",
+   "name": "proper",
+   "route": "first",
+   "label": "and λ/2 in proper length e^{U}|Δ| and proper time e^{−U}ε",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.0
+  },
+  {
+   "step": "step.weight_limit.diffusivity",
+   "name": "not_e_U",
+   "route": "first",
+   "label": "(λ/2)e^{−3U} is not (λ/2)e^{U}: their ratio is e^{−4U}, one only at U = 0",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.0
+  },
+  {
+   "step": "step.weight_limit.diffusivity",
+   "name": "flow_beneath",
+   "route": "first",
+   "label": "a flow beneath at the local light speed ce^{−2U} of the held form, reversing at ae^{−U} per unit t with a = c²/λ, diffuses at (λ/2)e^{−3U}, the telegraph’s c²/2a in these coordinates",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.0
+  },
+  {
+   "step": "step.weight_limit.diffusivity",
+   "name": "series",
+   "route": "first",
+   "label": "at fixed φ the Feynman–Kac series’ variance λε(1 + a(5/2 + 3φ)) is e^{−3U} times the variance at U = 0 and step e^{−U}ε, to order a",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.1
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.weight_limit.correction",
+   "step": "step.weight_limit.expansion",
+   "file": "paper/displays/display.weight_limit.correction.tex",
+   "sha256": "29950586577d878b75bffb48292fbb78f68d788854195538a143686ccb7bc484"
+  },
+  {
+   "key": "display.weight_limit.variance",
+   "step": "step.weight_limit.wiener",
+   "file": "paper/displays/display.weight_limit.variance.tex",
+   "sha256": "152a55d410666f8ecc7564a7eb9e34757e476a2ccc760b7bd272235ea6fc550a"
+  },
+  {
+   "key": "display.weight_limit.normalization",
+   "step": "step.weight_limit.feynman_kac",
+   "file": "paper/displays/display.weight_limit.normalization.tex",
+   "sha256": "f05e406039be8791bba6845ccbdfdcb31d8cb3f12b46cd8997e137e2e1ae1343"
+  },
+  {
+   "key": "display.weight_limit.diffusivity",
+   "step": "step.weight_limit.diffusivity",
+   "file": "paper/displays/display.weight_limit.diffusivity.tex",
+   "sha256": "9ac67225353c94bb7e17447c34b22bc3c6927dc73c0b552b6fef62d3ac3442b7"
+  }
+ ]
+}

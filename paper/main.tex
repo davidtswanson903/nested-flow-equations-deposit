@@ -1,0 +1,153 @@
+% paper/main.tex, the manuscript's root: the preamble, then one file per section and the appendix in the paper's
+% order, so the k-th section's file is the k-th input before \appendix and the appendix follows it. Every number the
+% paper prints is \val{key}, defined in numbers.tex, and every worked display is set whole from displays/, both
+% written by the workings (make workings); every claim sentence carries its key as \claim{key}, which prints nothing.
+% Each section's file and the appendix's are rendered whole from the claims graph, in the order
+% claims/order/body.yaml gives (make paper), and the rule checks judge them as text typed here. The paper is for
+% understanding the results: its cross-references are ordinary ones, and the blueprint, which its appendix
+% discloses, carries every link and backlink, every step's working and every Lean declaration. links.tex holds the
+% names and totals the paper prints. A claim is an environment of amsthm, unnumbered: its head is the name the graph
+% gives it, set by \nfdhead{key} from links.tex. The layout is REVTeX 4.2's PRD reprint, with its type and spacing,
+% set in one column.
+\documentclass[aps,prd,reprint,onecolumn,superscriptaddress]{revtex4-2}
+\ifdefined\pdfinfoomitdate \pdfinfoomitdate=1 \fi
+\ifdefined\pdftrailerid \pdftrailerid{} \fi
+\ifdefined\pdfsuppressptexinfo \pdfsuppressptexinfo=-1 \fi
+\ifdefined\pdfvariable \pdfvariable suppressoptionalinfo 1023 \fi
+\usepackage{amsmath,amssymb,amsthm}
+\theoremstyle{plain}
+\newtheorem*{theorem}{\nfdname}
+\newtheorem*{lemma}{\nfdname}
+\newtheorem*{proposition}{\nfdname}
+\theoremstyle{definition}
+\newtheorem*{definition}{\nfdname}
+\newtheorem*{openitem}{\nfdname}
+% the section sign, the dagger and their kin from the symbol font the mathematics already uses (LaTeX's legacy text
+% symbols), never from a companion font that a machine without it sets as a bitmap; a section sign typed as a
+% character is set as \S
+\UseLegacyTextSymbols
+\DeclareUnicodeCharacter{00A7}{\S}
+\usepackage{xcolor}
+% a bracket only a later act fills, the deposit's DOI before it is reserved, prints in red; release refuses it
+\newcommand{\awaits}[1]{\textcolor{red}{[#1]}}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue,citecolor=blue]{hyperref}
+% front.tex, which the metadata writes, sets the PDF's information dictionary through hyperref, embeds metadata.xmp,
+% also written from the metadata, as the XMP packet, and defines \nfdauthors, the author line with its ORCID mark;
+% neither carries a date, as \pdfinfoomitdate keeps the dictionary free of one, so two builds of the same sources
+% write the same bytes
+\usepackage{orcidlink}
+\input{front}
+% every float prints before the reference list, so no table or figure falls between two of its entries:
+% \FloatBarrier as the placeins package defines it (D. Arseneau, placeins.sty), set here since that package is not
+% part of every TeX installation; while a float waits it ends the page, so the floats waiting go at the next
+% page's top, and if one still waits it clears the page
+\makeatletter
+\newcommand{\FloatBarrier}{\par\begingroup\let\@elt\relax
+  \edef\@tempa{\@botlist\@deferlist\@dbldeferlist}%
+  \ifx\@tempa\@empty\else
+    \ifx\@fltovf\relax
+      \if@firstcolumn\clearpage\else\null\newpage\FloatBarrier\fi
+    \else
+      \newpage\let\@fltovf\relax\FloatBarrier
+    \fi
+  \fi\endgroup}
+\makeatother
+% the text block, written to the log at the end, one line a length, where the PDF check takes the right edge from
+\makeatletter
+\AtEndDocument{\typeout{nfd-geometry: textwidth=\the\textwidth}\typeout{nfd-geometry: hoffset=\the\hoffset}%
+  \typeout{nfd-geometry: oddsidemargin=\the\oddsidemargin}%
+  \typeout{nfd-geometry: evensidemargin=\the\evensidemargin}%
+  \typeout{nfd-geometry: twoside=\if@twoside yes\else no\fi}}
+\makeatother
+\def\UrlBreaks{\do\.\do\_\do\/}
+\emergencystretch=2em
+% a line of inline mathematics may break after a comma, at a binary operation's penalty, so that a tuple never
+% runs past the right edge (DECISIONS row 86); a display, which never breaks, is unchanged
+\makeatletter
+\mathchardef\nfd@comma=\mathcode`\,
+{\catcode`\,=\active \gdef,{\nfd@comma\penalty\binoppenalty}}
+\newcommand{\nfd@breakablecomma}{\mathcode`\,="8000 }
+\AtBeginDocument{\nfd@breakablecomma}
+\makeatother
+% The site's copy: a build that defines \nfdsitecopy as the paper record's publication date, day, month and year, as
+% site/build.py copy does, sets the title at about twice the body's height, \huge where the body is ten points, prints
+% that date under the author line as REVTeX's date line, and opens the reference list with its References heading.
+% The deposited paper leaves it undefined, so these lines change nothing in it.
+\makeatletter
+\ifdefined\nfdsitecopy
+  \def\frontmatter@title@format{\huge\bfseries\centering\parskip\z@skip}
+  \def\nfdreferencesheading{}
+\fi
+\makeatother
+\input{numbers}
+\input{links}
+\newcommand{\claim}[1]{}
+\begin{document}
+\title{The Einstein, Maxwell, Schr\"odinger and Schr\"odinger--Newton equations derived from the nested-flow equations}
+\nfdauthors
+% The abstract, from the Composition's, as the author's update of 10 December 2026 words it, approved
+% (DECISIONS rows 93 and 140; open-list item 46), with revision 241's "the weight closes" of 12 December 2026
+% (DECISIONS row 160; open-list item 80): its count of hypotheses, its formulas and its numbers generated, the
+% statements' own formulas typed as the statements type them; "the fluid's own equation" without "own", for the
+% variety report; "Among all" kept, lemma.completeness selecting over the
+% whole list; "metric-only" said as "sees only the metric's value", the sense in which lemma.weight holds (open-list
+% item 33).
+\begin{abstract}
+This paper states the nested-flow equations and derives from them, under \nfdtotal{hypotheses} stated hypotheses,
+Einstein's equations, Maxwell's equations, Schr\"odinger's equation and the Schr\"odinger--Newton equation that couples
+them. The equations couple a filtered fluid, whose unresolved stress is left open, to one symmetric strain that
+responds, with one coefficient, to the fluid's own stress-energy: its density, momentum and momentum flux. Among all
+local strain equations that are second order in the motion and carry no length, with a one-parameter family of static
+sectors, the requirement that no change of time slicing enter selects one member: static parameter
+$\input{displays/display.selection.static_parameter.tex}$ and coefficients
+$\input{displays/display.selection.coefficients.tex}$, Einstein's equations in $3+1$ form\claim{theorem.selection}.
+For the fluid, a weight on histories that is local and first order, sees only the metric's value, and is blind to how
+a history's time is labeled is the exponential of proper length\claim{lemma.weight}; in the Newtonian limit it is Wiener
+measure at diffusivity $\lambda/2$ with the Feynman--Kac factor of the Newtonian potential\claim{lemma.weight_limit}.
+Reweighted at two ends, it gives a pair of real heat equations which, continued to real time, give Madelung's fluid, an
+Euler--Korteweg fluid whose unresolved stress the weight closes as the stress $\tau_c$ of a potential $Q$,
+$\input{displays/display.schrodinger.closure.tex}$\claim{theorem.static_pair, theorem.schrodinger, proposition.korteweg}.
+Where its phase is single-valued, $\psi = \sqrt n\,e^{iS/\lambda}$ obeys Schr\"odinger's equation,
+$\input{displays/display.schrodinger.equation.tex}$, and $|\psi|^2$ is the product of the pair\claim{theorem.schrodinger}.
+Requiring that no change of that phase enter couples the fluid to a connection, and the conditions that select
+Einstein's equations select Maxwell's for it, whose identity conserves the fluid's charge\claim{theorem.maxwell}.
+Einstein's tensor is divergence-free, so that stress-energy is conserved, and in the Newtonian limit its conservation is
+the fluid's equation with its coupling to the depth, which is therefore derived rather than
+assumed\claim{proposition.conservation}. With the fluid as the strain's content, the whole is an
+Einstein--Euler--Korteweg system, and its Newtonian limit closes on the Schr\"odinger--Newton equation, the
+Euler--Korteweg--Poisson system in Madelung's variables\claim{proposition.loop}. Each argument is known; one system
+carries them all. Every step is worked symbolically and checked in SymPy, and the quantum half's identities and the
+selection's algebraic core are proved in Lean~4.
+\end{abstract}
+\ifdefined\nfdsitecopy \date{\nfdsitecopy}\fi
+\maketitle
+\input{what-is-derived}
+\input{nested-flow-equations}
+\input{slicing-independence}
+\input{weight-and-static-pair}
+\input{phase-independence}
+\input{one-system}
+\input{what-stays-open}
+% the statements on instruments and authorship, on data availability, on contributions, on funding and on competing
+% interests, and the license's, on a page of their own after the last section, each under its own heading: the
+% page is cleared before them, which sets every waiting float, and after them, so the appendix starts on a page of
+% its own
+\clearpage
+\input{statements}
+\clearpage
+\appendix
+\input{appendix-blueprint}
+\input{appendix-ports}
+% The works the paper cites, numbered by first citation in REVTeX's apsrev4-2, each number linked to its entry;
+% references.bib is generated from the paper's list of references (make paper). An italic title that is a link's
+% text takes no italic correction at the link's end, where a comma follows, as LaTeX omits it before a comma. The
+% list opens with APS's rule, as REVTeX sets it; a build that defines \nfdreferencesheading ahead of this file,
+% pdflatex "\def\nfdreferencesheading{}\input main.tex", opens it with REVTeX's own References heading instead.
+% Every float still waiting is set before the list (\FloatBarrier).
+\makeatletter
+\g@addto@macro\nocorrlist{\Hy@xspace@end}
+\ifdefined\nfdreferencesheading \let\bibsection\rtx@bibsection \fi
+\makeatother
+\FloatBarrier
+\bibliography{references}
+\end{document}

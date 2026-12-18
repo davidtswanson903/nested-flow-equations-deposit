@@ -1,0 +1,76 @@
+{
+ "working": "workings/closed_static.py",
+ "passed": 6,
+ "failed": 0,
+ "seconds": 0.2,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/closed_static.py": "700d444a680bb588c95831391a46266ea93b6cbf6dff1f4a4733e2478444430a"
+ },
+ "checks": [
+  {
+   "step": "step.closed_mean.trace",
+   "name": "trace",
+   "route": "first",
+   "label": "at K = 0 and the selected coefficients, the trace of the balance with the scalar constraint gives D²N = (κ/2) N (E + S), S the stress’s trace",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.closed_mean.trace",
+   "name": "selected_only",
+   "route": "first",
+   "label": "away from the selected coefficients the same trace carries ξ, c₅ and c₆ besides: at ξ = 0 it keeps 2N|a|² and −N|a|², at c₅ = 1 a further 3D²N",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.closed_mean.trace",
+   "name": "divergence",
+   "route": "first",
+   "label": "on the slice γ_ij = e^(2W) δ_ij, √γ D²N = ∂_i(√γ γ^ij ∂_j N), so on a closed slice its integral is zero",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.closed_mean.trace",
+   "name": "positive",
+   "route": "first",
+   "label": "N = e^(−U) is positive at every U, so (κ/2) N (E + S) is positive wherever E + S is",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.closed_mean.trace",
+   "name": "normal_ricci",
+   "route": "second",
+   "label": "the static metric −N²dt² + e^(2W) δ_ij dx^i dx^j has R_μν n^μ n^ν = D²N/N",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.closed_mean.trace",
+   "name": "trace_reversed",
+   "route": "second",
+   "label": "Einstein’s equations trace-reversed, R_μν = κ(T_μν − ½ g_μν T), give R_μν n^μ n^ν = κ(E + S)/2, so D²N = (κ/2) N (E + S)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.closed_mean.trace",
+   "step": "step.closed_mean.trace",
+   "file": "paper/displays/display.closed_mean.trace.tex",
+   "sha256": "b14f8f0edeb21e2b87dde25537d1f65f0e2d75756645f15fe68a6d5112bf0c2a"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "working": "workings/hedgehog.py",
+ "passed": 12,
+ "failed": 0,
+ "seconds": 1.5,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/hedgehog.py": "106159317994bea976c88b8929029848b93a8742e2cf2d2fcbff73f713b63bf4"
+ },
+ "checks": [
+  {
+   "step": "step.twist_flux.hedgehog",
+   "name": "direction",
+   "route": "first",
+   "label": "ψ = (cos θ/2, sin θ/2 e^{iϕ}) has n = ψ†σψ/ψ†ψ = r̂, n·(∂_θn × ∂_ϕn) = sin θ, and degree 1",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.5
+  },
+  {
+   "step": "step.twist_flux.hedgehog",
+   "name": "curvature",
+   "route": "first",
+   "label": "A = Im(ψ†dψ) = sin²(θ/2)dϕ, F = dA = ½ sin θ dθ∧dϕ, half the area form n·(∂_θn × ∂_ϕn)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.twist_flux.hedgehog",
+   "name": "flux",
+   "route": "first",
+   "label": "its flux through every sphere about the origin is 2π, the radial field F_θϕ/(r² sin θ) = 1/2r²",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.twist_flux.hedgehog",
+   "name": "patches",
+   "route": "first",
+   "label": "ψ = (0, e^{iϕ}) at θ = π, not single-valued there; the south patch e^{−iϕ}ψ is (e^{−iϕ}, 0) at θ = 0 and has A = −cos²(θ/2)dϕ; the two differ by dϕ, a transition function e^{iϕ}",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.twist_flux.hedgehog",
+   "name": "zeros",
+   "route": "first",
+   "label": "ψ₂/ψ₁ = e^{iϕ}tan(θ/2): ψ₂ = 0 on the positive z-axis and ψ₁ = 0 on the negative, where a vortex line of the relative phase runs",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.6
+  },
+  {
+   "step": "step.twist_flux.hedgehog",
+   "name": "cartesian",
+   "route": "first",
+   "label": "for n = x/r, B_i = ¼ε_ijk n·(∂_jn × ∂_kn) = x_i/2r³, and ∇·B = 0 off the origin",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.3
+  },
+  {
+   "step": "step.twist_flux.hedgehog",
+   "name": "quadrature",
+   "route": "second",
+   "label": "by quadrature: the degree (1/4π)∫n·(∂_θn × ∂_ϕn) is 1 and the flux ∫F is 2π within 10⁻⁸, and the Cartesian B’s flux out of the cube [−1, 1]³ is 2π within 10⁻⁸",
+   "pass": true,
+   "detail": "degree 1.0000000000; cube flux 6.2831853072",
+   "seconds": 1.3
+  },
+  {
+   "step": "step.twist_flux.dirac_unit",
+   "name": "condition",
+   "route": "first",
+   "label": "with no node on the sphere the velocity λ(Im ψ†dψ − (g/ħ)A_g) is a smooth one-form on it, so its curl integrates to zero over the closed sphere: 2π deg = (g/ħ)Φ, and the hedgehog needs Φ = 2πħ/g",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.4
+  },
+  {
+   "step": "step.twist_flux.dirac_unit",
+   "name": "locked",
+   "route": "first",
+   "label": "on A_g = (ħ/g)sin²(θ/2)dϕ, whose flux is 2πħ/g, the content’s velocity λ(Im ψ†dψ − (g/ħ)A_g) vanishes: locked to the field",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.4
+  },
+  {
+   "step": "step.twist_flux.dirac_unit",
+   "name": "numeric",
+   "route": "second",
+   "label": "the integral of d(Im ψ†dψ) over the sphere by quadrature is 2π = 2π deg within 10⁻⁸; and at g/ħ = 1.7, at three points, Im ψ†∂_ϕψ by central differences equals (g/ħ) times A_g’s ϕ component within 10⁻⁸, so the locked velocity vanishes",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.4
+  },
+  {
+   "step": "step.twist_flux.string",
+   "name": "circulation",
+   "route": "first",
+   "label": "with no flux the velocity is λ sin²(θ/2)dϕ: its circulation round a loop at θ tends to 2πλ round the negative z-axis and 0 round the positive, and its speed λ sin²(θ/2)/(r sin θ) grows without bound at the negative axis: the content vanishes there, a vortex line of circulation 2πλ",
+   "pass": true,
+   "detail": "",
+   "seconds": 1.4
+  },
+  {
+   "step": "step.twist_flux.string",
+   "name": "numeric",
+   "route": "second",
+   "label": "λ = 1: the circulation on loops at θ = π − 10⁻³ and θ = 10⁻³ by quadrature is within 10⁻⁵ of 2π and 0",
+   "pass": true,
+   "detail": "θ = 3.1406: 6.28318374; θ = 0.0010: 0.00000157",
+   "seconds": 1.4
+  }
+ ],
+ "displays": []
+}

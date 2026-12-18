@@ -1,0 +1,1182 @@
+{
+  "repository": "https://github.com/davidtswanson903/nested-flow-equations-deposit",
+  "tag": "v0.2.0",
+  "declarations": {
+    "NestedFlow.Circulation.exists_circulation_eq_int_mul": [
+      "lean/NestedFlow/Circulation.lean",
+      52
+    ],
+    "NestedFlow.Circulation.exists_integral_div_eq_int_mul": [
+      "lean/NestedFlow/Circulation.lean",
+      24
+    ],
+    "NestedFlow.Circulation.exists_phase_lift_sub_eq_int_mul": [
+      "lean/NestedFlow/Circulation.lean",
+      63
+    ],
+    "NestedFlow.ClosedSpace.SolvesLap": [
+      "lean/NestedFlow/ClosedSpace.lean",
+      59
+    ],
+    "NestedFlow.ClosedSpace.eq_mean_of_latticeLap_eq": [
+      "lean/NestedFlow/ClosedSpace.lean",
+      149
+    ],
+    "NestedFlow.ClosedSpace.exists_solvesLap_iff": [
+      "lean/NestedFlow/ClosedSpace.lean",
+      113
+    ],
+    "NestedFlow.ClosedSpace.exists_solvesLap_of_mFourierCoeff_zero": [
+      "lean/NestedFlow/ClosedSpace.lean",
+      67
+    ],
+    "NestedFlow.ClosedSpace.lapSymbol": [
+      "lean/NestedFlow/ClosedSpace.lean",
+      26
+    ],
+    "NestedFlow.ClosedSpace.lapSymbol_zero": [
+      "lean/NestedFlow/ClosedSpace.lean",
+      30
+    ],
+    "NestedFlow.ClosedSpace.latticeLap": [
+      "lean/NestedFlow/ClosedSpace.lean",
+      129
+    ],
+    "NestedFlow.ClosedSpace.latticeStep": [
+      "lean/NestedFlow/ClosedSpace.lean",
+      125
+    ],
+    "NestedFlow.ClosedSpace.mFourierCoeff_zero_of_solvesLap": [
+      "lean/NestedFlow/ClosedSpace.lean",
+      62
+    ],
+    "NestedFlow.ClosedSpace.one_le_norm_lapSymbol": [
+      "lean/NestedFlow/ClosedSpace.lean",
+      34
+    ],
+    "NestedFlow.ClosedSpace.sub_eq_smul_of_solvesLap": [
+      "lean/NestedFlow/ClosedSpace.lean",
+      92
+    ],
+    "NestedFlow.ClosedSpace.sum_comp_add_right": [
+      "lean/NestedFlow/ClosedSpace.lean",
+      133
+    ],
+    "NestedFlow.ClosedSpace.sum_latticeLap_eq_zero": [
+      "lean/NestedFlow/ClosedSpace.lean",
+      139
+    ],
+    "NestedFlow.Continuation.HasPd": [
+      "lean/NestedFlow/Continuation.lean",
+      36
+    ],
+    "NestedFlow.Continuation.Spacetime": [
+      "lean/NestedFlow/Continuation.lean",
+      95
+    ],
+    "NestedFlow.Continuation.add": [
+      "lean/NestedFlow/Continuation.lean",
+      46
+    ],
+    "NestedFlow.Continuation.backward_heat_of_conj_schrodinger": [
+      "lean/NestedFlow/Continuation.lean",
+      313
+    ],
+    "NestedFlow.Continuation.bohm": [
+      "lean/NestedFlow/Continuation.lean",
+      134
+    ],
+    "NestedFlow.Continuation.cexp": [
+      "lean/NestedFlow/Continuation.lean",
+      84
+    ],
+    "NestedFlow.Continuation.congr": [
+      "lean/NestedFlow/Continuation.lean",
+      60
+    ],
+    "NestedFlow.Continuation.const_mul": [
+      "lean/NestedFlow/Continuation.lean",
+      56
+    ],
+    "NestedFlow.Continuation.continuity": [
+      "lean/NestedFlow/Continuation.lean",
+      130
+    ],
+    "NestedFlow.Continuation.density": [
+      "lean/NestedFlow/Continuation.lean",
+      119
+    ],
+    "NestedFlow.Continuation.density_eq": [
+      "lean/NestedFlow/Continuation.lean",
+      157
+    ],
+    "NestedFlow.Continuation.endB": [
+      "lean/NestedFlow/Continuation.lean",
+      113
+    ],
+    "NestedFlow.Continuation.endB_eq": [
+      "lean/NestedFlow/Continuation.lean",
+      149
+    ],
+    "NestedFlow.Continuation.endF": [
+      "lean/NestedFlow/Continuation.lean",
+      116
+    ],
+    "NestedFlow.Continuation.endF_eq": [
+      "lean/NestedFlow/Continuation.lean",
+      153
+    ],
+    "NestedFlow.Continuation.exp": [
+      "lean/NestedFlow/Continuation.lean",
+      74
+    ],
+    "NestedFlow.Continuation.forward_heat_of_schrodinger": [
+      "lean/NestedFlow/Continuation.lean",
+      303
+    ],
+    "NestedFlow.Continuation.hamiltonJacobi": [
+      "lean/NestedFlow/Continuation.lean",
+      138
+    ],
+    "NestedFlow.Continuation.hasPd_end": [
+      "lean/NestedFlow/Continuation.lean",
+      181
+    ],
+    "NestedFlow.Continuation.hasPd_psi": [
+      "lean/NestedFlow/Continuation.lean",
+      240
+    ],
+    "NestedFlow.Continuation.hasPd_ratio": [
+      "lean/NestedFlow/Continuation.lean",
+      176
+    ],
+    "NestedFlow.Continuation.heatB": [
+      "lean/NestedFlow/Continuation.lean",
+      122
+    ],
+    "NestedFlow.Continuation.heatF": [
+      "lean/NestedFlow/Continuation.lean",
+      126
+    ],
+    "NestedFlow.Continuation.heat_continuity_bohm_eq": [
+      "lean/NestedFlow/Continuation.lean",
+      196
+    ],
+    "NestedFlow.Continuation.mul": [
+      "lean/NestedFlow/Continuation.lean",
+      50
+    ],
+    "NestedFlow.Continuation.ofReal": [
+      "lean/NestedFlow/Continuation.lean",
+      80
+    ],
+    "NestedFlow.Continuation.pd": [
+      "lean/NestedFlow/Continuation.lean",
+      33
+    ],
+    "NestedFlow.Continuation.pd_eq": [
+      "lean/NestedFlow/Continuation.lean",
+      43
+    ],
+    "NestedFlow.Continuation.pd_pd_end": [
+      "lean/NestedFlow/Continuation.lean",
+      187
+    ],
+    "NestedFlow.Continuation.psi": [
+      "lean/NestedFlow/Continuation.lean",
+      142
+    ],
+    "NestedFlow.Continuation.schrodinger": [
+      "lean/NestedFlow/Continuation.lean",
+      145
+    ],
+    "NestedFlow.Continuation.schrodinger_eq": [
+      "lean/NestedFlow/Continuation.lean",
+      248
+    ],
+    "NestedFlow.Continuation.schrodinger_eq_zero_iff": [
+      "lean/NestedFlow/Continuation.lean",
+      279
+    ],
+    "NestedFlow.Continuation.sdir": [
+      "lean/NestedFlow/Continuation.lean",
+      101
+    ],
+    "NestedFlow.Continuation.slap": [
+      "lean/NestedFlow/Continuation.lean",
+      104
+    ],
+    "NestedFlow.Continuation.sqrt_density": [
+      "lean/NestedFlow/Continuation.lean",
+      162
+    ],
+    "NestedFlow.Continuation.tdir": [
+      "lean/NestedFlow/Continuation.lean",
+      98
+    ],
+    "NestedFlow.Filters.stress": [
+      "lean/NestedFlow/Filters.lean",
+      20
+    ],
+    "NestedFlow.Filters.stress_comp": [
+      "lean/NestedFlow/Filters.lean",
+      25
+    ],
+    "NestedFlow.HeatPair.HasPd": [
+      "lean/NestedFlow/HeatPair.lean",
+      37
+    ],
+    "NestedFlow.HeatPair.Spacetime": [
+      "lean/NestedFlow/HeatPair.lean",
+      86
+    ],
+    "NestedFlow.HeatPair.add": [
+      "lean/NestedFlow/HeatPair.lean",
+      47
+    ],
+    "NestedFlow.HeatPair.bohm": [
+      "lean/NestedFlow/HeatPair.lean",
+      125
+    ],
+    "NestedFlow.HeatPair.congr": [
+      "lean/NestedFlow/HeatPair.lean",
+      61
+    ],
+    "NestedFlow.HeatPair.const_mul": [
+      "lean/NestedFlow/HeatPair.lean",
+      57
+    ],
+    "NestedFlow.HeatPair.continuity": [
+      "lean/NestedFlow/HeatPair.lean",
+      121
+    ],
+    "NestedFlow.HeatPair.density": [
+      "lean/NestedFlow/HeatPair.lean",
+      110
+    ],
+    "NestedFlow.HeatPair.density_eq": [
+      "lean/NestedFlow/HeatPair.lean",
+      141
+    ],
+    "NestedFlow.HeatPair.endB": [
+      "lean/NestedFlow/HeatPair.lean",
+      104
+    ],
+    "NestedFlow.HeatPair.endB_eq": [
+      "lean/NestedFlow/HeatPair.lean",
+      133
+    ],
+    "NestedFlow.HeatPair.endF": [
+      "lean/NestedFlow/HeatPair.lean",
+      107
+    ],
+    "NestedFlow.HeatPair.endF_eq": [
+      "lean/NestedFlow/HeatPair.lean",
+      137
+    ],
+    "NestedFlow.HeatPair.exp": [
+      "lean/NestedFlow/HeatPair.lean",
+      75
+    ],
+    "NestedFlow.HeatPair.hamiltonJacobi": [
+      "lean/NestedFlow/HeatPair.lean",
+      129
+    ],
+    "NestedFlow.HeatPair.hasPd_end": [
+      "lean/NestedFlow/HeatPair.lean",
+      165
+    ],
+    "NestedFlow.HeatPair.hasPd_ratio": [
+      "lean/NestedFlow/HeatPair.lean",
+      160
+    ],
+    "NestedFlow.HeatPair.heatB": [
+      "lean/NestedFlow/HeatPair.lean",
+      113
+    ],
+    "NestedFlow.HeatPair.heatF": [
+      "lean/NestedFlow/HeatPair.lean",
+      117
+    ],
+    "NestedFlow.HeatPair.heat_continuity_bohm_eq": [
+      "lean/NestedFlow/HeatPair.lean",
+      180
+    ],
+    "NestedFlow.HeatPair.heat_div_add_eq_hamiltonJacobi": [
+      "lean/NestedFlow/HeatPair.lean",
+      239
+    ],
+    "NestedFlow.HeatPair.heat_div_sub_eq_continuity": [
+      "lean/NestedFlow/HeatPair.lean",
+      224
+    ],
+    "NestedFlow.HeatPair.heat_eq_zero_iff": [
+      "lean/NestedFlow/HeatPair.lean",
+      255
+    ],
+    "NestedFlow.HeatPair.mul": [
+      "lean/NestedFlow/HeatPair.lean",
+      51
+    ],
+    "NestedFlow.HeatPair.pd": [
+      "lean/NestedFlow/HeatPair.lean",
+      34
+    ],
+    "NestedFlow.HeatPair.pd_eq": [
+      "lean/NestedFlow/HeatPair.lean",
+      44
+    ],
+    "NestedFlow.HeatPair.pd_pd_end": [
+      "lean/NestedFlow/HeatPair.lean",
+      171
+    ],
+    "NestedFlow.HeatPair.sdir": [
+      "lean/NestedFlow/HeatPair.lean",
+      92
+    ],
+    "NestedFlow.HeatPair.slap": [
+      "lean/NestedFlow/HeatPair.lean",
+      95
+    ],
+    "NestedFlow.HeatPair.sqrt_density": [
+      "lean/NestedFlow/HeatPair.lean",
+      146
+    ],
+    "NestedFlow.HeatPair.tdir": [
+      "lean/NestedFlow/HeatPair.lean",
+      89
+    ],
+    "NestedFlow.LightCone.heldInterval": [
+      "lean/NestedFlow/LightCone.lean",
+      21
+    ],
+    "NestedFlow.LightCone.heldInterval_eq_exp_mul_mediumInterval": [
+      "lean/NestedFlow/LightCone.lean",
+      29
+    ],
+    "NestedFlow.LightCone.heldInterval_eq_zero_iff": [
+      "lean/NestedFlow/LightCone.lean",
+      40
+    ],
+    "NestedFlow.LightCone.heldInterval_eq_zero_iff_sum_sq_eq": [
+      "lean/NestedFlow/LightCone.lean",
+      46
+    ],
+    "NestedFlow.LightCone.mediumInterval": [
+      "lean/NestedFlow/LightCone.lean",
+      25
+    ],
+    "NestedFlow.Madelung.HasPd": [
+      "lean/NestedFlow/Madelung.lean",
+      39
+    ],
+    "NestedFlow.Madelung.Spacetime": [
+      "lean/NestedFlow/Madelung.lean",
+      113
+    ],
+    "NestedFlow.Madelung.add": [
+      "lean/NestedFlow/Madelung.lean",
+      52
+    ],
+    "NestedFlow.Madelung.bohm": [
+      "lean/NestedFlow/Madelung.lean",
+      152
+    ],
+    "NestedFlow.Madelung.cexp": [
+      "lean/NestedFlow/Madelung.lean",
+      102
+    ],
+    "NestedFlow.Madelung.congr": [
+      "lean/NestedFlow/Madelung.lean",
+      78
+    ],
+    "NestedFlow.Madelung.const": [
+      "lean/NestedFlow/Madelung.lean",
+      49
+    ],
+    "NestedFlow.Madelung.const_along": [
+      "lean/NestedFlow/Madelung.lean",
+      341
+    ],
+    "NestedFlow.Madelung.const_in_space": [
+      "lean/NestedFlow/Madelung.lean",
+      359
+    ],
+    "NestedFlow.Madelung.const_mul": [
+      "lean/NestedFlow/Madelung.lean",
+      66
+    ],
+    "NestedFlow.Madelung.continuity": [
+      "lean/NestedFlow/Madelung.lean",
+      148
+    ],
+    "NestedFlow.Madelung.density": [
+      "lean/NestedFlow/Madelung.lean",
+      137
+    ],
+    "NestedFlow.Madelung.density_eq": [
+      "lean/NestedFlow/Madelung.lean",
+      175
+    ],
+    "NestedFlow.Madelung.endB": [
+      "lean/NestedFlow/Madelung.lean",
+      131
+    ],
+    "NestedFlow.Madelung.endB_eq": [
+      "lean/NestedFlow/Madelung.lean",
+      167
+    ],
+    "NestedFlow.Madelung.endF": [
+      "lean/NestedFlow/Madelung.lean",
+      134
+    ],
+    "NestedFlow.Madelung.endF_eq": [
+      "lean/NestedFlow/Madelung.lean",
+      171
+    ],
+    "NestedFlow.Madelung.eulerRes": [
+      "lean/NestedFlow/Madelung.lean",
+      376
+    ],
+    "NestedFlow.Madelung.eulerRes_eq_zero_of_hamiltonJacobi": [
+      "lean/NestedFlow/Madelung.lean",
+      393
+    ],
+    "NestedFlow.Madelung.exp": [
+      "lean/NestedFlow/Madelung.lean",
+      92
+    ],
+    "NestedFlow.Madelung.hamiltonJacobi": [
+      "lean/NestedFlow/Madelung.lean",
+      156
+    ],
+    "NestedFlow.Madelung.hamiltonJacobi_const_of_eulerRes": [
+      "lean/NestedFlow/Madelung.lean",
+      415
+    ],
+    "NestedFlow.Madelung.hasPd_end": [
+      "lean/NestedFlow/Madelung.lean",
+      199
+    ],
+    "NestedFlow.Madelung.hasPd_hamiltonJacobi_residual": [
+      "lean/NestedFlow/Madelung.lean",
+      380
+    ],
+    "NestedFlow.Madelung.hasPd_psi": [
+      "lean/NestedFlow/Madelung.lean",
+      258
+    ],
+    "NestedFlow.Madelung.hasPd_ratio": [
+      "lean/NestedFlow/Madelung.lean",
+      194
+    ],
+    "NestedFlow.Madelung.heatB": [
+      "lean/NestedFlow/Madelung.lean",
+      140
+    ],
+    "NestedFlow.Madelung.heatF": [
+      "lean/NestedFlow/Madelung.lean",
+      144
+    ],
+    "NestedFlow.Madelung.heat_continuity_bohm_eq": [
+      "lean/NestedFlow/Madelung.lean",
+      214
+    ],
+    "NestedFlow.Madelung.mul": [
+      "lean/NestedFlow/Madelung.lean",
+      60
+    ],
+    "NestedFlow.Madelung.ofReal": [
+      "lean/NestedFlow/Madelung.lean",
+      98
+    ],
+    "NestedFlow.Madelung.pd": [
+      "lean/NestedFlow/Madelung.lean",
+      36
+    ],
+    "NestedFlow.Madelung.pd_eq": [
+      "lean/NestedFlow/Madelung.lean",
+      46
+    ],
+    "NestedFlow.Madelung.pd_pd_end": [
+      "lean/NestedFlow/Madelung.lean",
+      205
+    ],
+    "NestedFlow.Madelung.psi": [
+      "lean/NestedFlow/Madelung.lean",
+      160
+    ],
+    "NestedFlow.Madelung.psi_polar": [
+      "lean/NestedFlow/Madelung.lean",
+      319
+    ],
+    "NestedFlow.Madelung.schrodinger": [
+      "lean/NestedFlow/Madelung.lean",
+      163
+    ],
+    "NestedFlow.Madelung.schrodinger_eq": [
+      "lean/NestedFlow/Madelung.lean",
+      266
+    ],
+    "NestedFlow.Madelung.schrodinger_eq_zero_iff": [
+      "lean/NestedFlow/Madelung.lean",
+      297
+    ],
+    "NestedFlow.Madelung.schrodinger_of_rephase": [
+      "lean/NestedFlow/Madelung.lean",
+      441
+    ],
+    "NestedFlow.Madelung.sdir": [
+      "lean/NestedFlow/Madelung.lean",
+      119
+    ],
+    "NestedFlow.Madelung.slap": [
+      "lean/NestedFlow/Madelung.lean",
+      122
+    ],
+    "NestedFlow.Madelung.sqrt_density": [
+      "lean/NestedFlow/Madelung.lean",
+      180
+    ],
+    "NestedFlow.Madelung.sub": [
+      "lean/NestedFlow/Madelung.lean",
+      56
+    ],
+    "NestedFlow.Madelung.sum": [
+      "lean/NestedFlow/Madelung.lean",
+      70
+    ],
+    "NestedFlow.Madelung.tdir": [
+      "lean/NestedFlow/Madelung.lean",
+      116
+    ],
+    "NestedFlow.PostNewtonian.expCoeff": [
+      "lean/NestedFlow/PostNewtonian.lean",
+      21
+    ],
+    "NestedFlow.PostNewtonian.expCoeff_eq": [
+      "lean/NestedFlow/PostNewtonian.lean",
+      24
+    ],
+    "NestedFlow.PostNewtonian.exp_member_coefficients": [
+      "lean/NestedFlow/PostNewtonian.lean",
+      29
+    ],
+    "NestedFlow.PostNewtonian.schwarzschild_isotropic_coefficients": [
+      "lean/NestedFlow/PostNewtonian.lean",
+      38
+    ],
+    "NestedFlow.ProperLength.abs_numerator_le": [
+      "lean/NestedFlow/ProperLength.lean",
+      61
+    ],
+    "NestedFlow.ProperLength.abs_sqrt_sub_le": [
+      "lean/NestedFlow/ProperLength.lean",
+      51
+    ],
+    "NestedFlow.ProperLength.mul_stepLength": [
+      "lean/NestedFlow/ProperLength.lean",
+      39
+    ],
+    "NestedFlow.ProperLength.stepLength": [
+      "lean/NestedFlow/ProperLength.lean",
+      35
+    ],
+    "NestedFlow.ProperLength.stepLength_expansion": [
+      "lean/NestedFlow/ProperLength.lean",
+      92
+    ],
+    "NestedFlow.QuantumStress.HasPd": [
+      "lean/NestedFlow/QuantumStress.lean",
+      36
+    ],
+    "NestedFlow.QuantumStress.ax": [
+      "lean/NestedFlow/QuantumStress.lean",
+      99
+    ],
+    "NestedFlow.QuantumStress.bohmQ": [
+      "lean/NestedFlow/QuantumStress.lean",
+      112
+    ],
+    "NestedFlow.QuantumStress.bohmQ_eq": [
+      "lean/NestedFlow/QuantumStress.lean",
+      146
+    ],
+    "NestedFlow.QuantumStress.closedStress": [
+      "lean/NestedFlow/QuantumStress.lean",
+      108
+    ],
+    "NestedFlow.QuantumStress.closedStress_divergence": [
+      "lean/NestedFlow/QuantumStress.lean",
+      183
+    ],
+    "NestedFlow.QuantumStress.closedStress_eq": [
+      "lean/NestedFlow/QuantumStress.lean",
+      129
+    ],
+    "NestedFlow.QuantumStress.closedStress_force_eq_neg_grad": [
+      "lean/NestedFlow/QuantumStress.lean",
+      204
+    ],
+    "NestedFlow.QuantumStress.const_mul": [
+      "lean/NestedFlow/QuantumStress.lean",
+      56
+    ],
+    "NestedFlow.QuantumStress.div": [
+      "lean/NestedFlow/QuantumStress.lean",
+      60
+    ],
+    "NestedFlow.QuantumStress.hasPd_bohmQ": [
+      "lean/NestedFlow/QuantumStress.lean",
+      172
+    ],
+    "NestedFlow.QuantumStress.hasPd_closedStress": [
+      "lean/NestedFlow/QuantumStress.lean",
+      137
+    ],
+    "NestedFlow.QuantumStress.hessianStress": [
+      "lean/NestedFlow/QuantumStress.lean",
+      116
+    ],
+    "NestedFlow.QuantumStress.hessianStress_divergence": [
+      "lean/NestedFlow/QuantumStress.lean",
+      226
+    ],
+    "NestedFlow.QuantumStress.hessianStress_eq": [
+      "lean/NestedFlow/QuantumStress.lean",
+      212
+    ],
+    "NestedFlow.QuantumStress.kd": [
+      "lean/NestedFlow/QuantumStress.lean",
+      102
+    ],
+    "NestedFlow.QuantumStress.lap": [
+      "lean/NestedFlow/QuantumStress.lean",
+      105
+    ],
+    "NestedFlow.QuantumStress.log": [
+      "lean/NestedFlow/QuantumStress.lean",
+      88
+    ],
+    "NestedFlow.QuantumStress.mul": [
+      "lean/NestedFlow/QuantumStress.lean",
+      50
+    ],
+    "NestedFlow.QuantumStress.osmotic": [
+      "lean/NestedFlow/QuantumStress.lean",
+      120
+    ],
+    "NestedFlow.QuantumStress.pd": [
+      "lean/NestedFlow/QuantumStress.lean",
+      33
+    ],
+    "NestedFlow.QuantumStress.pd_eq": [
+      "lean/NestedFlow/QuantumStress.lean",
+      43
+    ],
+    "NestedFlow.QuantumStress.pd_osmotic_comm": [
+      "lean/NestedFlow/QuantumStress.lean",
+      262
+    ],
+    "NestedFlow.QuantumStress.sqrt": [
+      "lean/NestedFlow/QuantumStress.lean",
+      82
+    ],
+    "NestedFlow.QuantumStress.sub": [
+      "lean/NestedFlow/QuantumStress.lean",
+      46
+    ],
+    "NestedFlow.QuantumStress.sum": [
+      "lean/NestedFlow/QuantumStress.lean",
+      66
+    ],
+    "NestedFlow.Schrodinger.HasPd": [
+      "lean/NestedFlow/Schrodinger.lean",
+      35
+    ],
+    "NestedFlow.Schrodinger.Spacetime": [
+      "lean/NestedFlow/Schrodinger.lean",
+      94
+    ],
+    "NestedFlow.Schrodinger.add": [
+      "lean/NestedFlow/Schrodinger.lean",
+      45
+    ],
+    "NestedFlow.Schrodinger.bohm": [
+      "lean/NestedFlow/Schrodinger.lean",
+      133
+    ],
+    "NestedFlow.Schrodinger.cexp": [
+      "lean/NestedFlow/Schrodinger.lean",
+      83
+    ],
+    "NestedFlow.Schrodinger.congr": [
+      "lean/NestedFlow/Schrodinger.lean",
+      59
+    ],
+    "NestedFlow.Schrodinger.const_mul": [
+      "lean/NestedFlow/Schrodinger.lean",
+      55
+    ],
+    "NestedFlow.Schrodinger.continuity": [
+      "lean/NestedFlow/Schrodinger.lean",
+      129
+    ],
+    "NestedFlow.Schrodinger.density": [
+      "lean/NestedFlow/Schrodinger.lean",
+      118
+    ],
+    "NestedFlow.Schrodinger.density_eq": [
+      "lean/NestedFlow/Schrodinger.lean",
+      156
+    ],
+    "NestedFlow.Schrodinger.endB": [
+      "lean/NestedFlow/Schrodinger.lean",
+      112
+    ],
+    "NestedFlow.Schrodinger.endB_eq": [
+      "lean/NestedFlow/Schrodinger.lean",
+      148
+    ],
+    "NestedFlow.Schrodinger.endF": [
+      "lean/NestedFlow/Schrodinger.lean",
+      115
+    ],
+    "NestedFlow.Schrodinger.endF_eq": [
+      "lean/NestedFlow/Schrodinger.lean",
+      152
+    ],
+    "NestedFlow.Schrodinger.exp": [
+      "lean/NestedFlow/Schrodinger.lean",
+      73
+    ],
+    "NestedFlow.Schrodinger.hamiltonJacobi": [
+      "lean/NestedFlow/Schrodinger.lean",
+      137
+    ],
+    "NestedFlow.Schrodinger.hasPd_end": [
+      "lean/NestedFlow/Schrodinger.lean",
+      189
+    ],
+    "NestedFlow.Schrodinger.hasPd_psi": [
+      "lean/NestedFlow/Schrodinger.lean",
+      248
+    ],
+    "NestedFlow.Schrodinger.hasPd_ratio": [
+      "lean/NestedFlow/Schrodinger.lean",
+      184
+    ],
+    "NestedFlow.Schrodinger.heatB": [
+      "lean/NestedFlow/Schrodinger.lean",
+      121
+    ],
+    "NestedFlow.Schrodinger.heatF": [
+      "lean/NestedFlow/Schrodinger.lean",
+      125
+    ],
+    "NestedFlow.Schrodinger.heat_continuity_bohm_eq": [
+      "lean/NestedFlow/Schrodinger.lean",
+      204
+    ],
+    "NestedFlow.Schrodinger.mul": [
+      "lean/NestedFlow/Schrodinger.lean",
+      49
+    ],
+    "NestedFlow.Schrodinger.normSq_psi": [
+      "lean/NestedFlow/Schrodinger.lean",
+      169
+    ],
+    "NestedFlow.Schrodinger.ofReal": [
+      "lean/NestedFlow/Schrodinger.lean",
+      79
+    ],
+    "NestedFlow.Schrodinger.pd": [
+      "lean/NestedFlow/Schrodinger.lean",
+      32
+    ],
+    "NestedFlow.Schrodinger.pd_eq": [
+      "lean/NestedFlow/Schrodinger.lean",
+      42
+    ],
+    "NestedFlow.Schrodinger.pd_pd_end": [
+      "lean/NestedFlow/Schrodinger.lean",
+      195
+    ],
+    "NestedFlow.Schrodinger.psi": [
+      "lean/NestedFlow/Schrodinger.lean",
+      141
+    ],
+    "NestedFlow.Schrodinger.schrodinger": [
+      "lean/NestedFlow/Schrodinger.lean",
+      144
+    ],
+    "NestedFlow.Schrodinger.schrodinger_eq": [
+      "lean/NestedFlow/Schrodinger.lean",
+      256
+    ],
+    "NestedFlow.Schrodinger.sdir": [
+      "lean/NestedFlow/Schrodinger.lean",
+      100
+    ],
+    "NestedFlow.Schrodinger.slap": [
+      "lean/NestedFlow/Schrodinger.lean",
+      103
+    ],
+    "NestedFlow.Schrodinger.sqrt_density": [
+      "lean/NestedFlow/Schrodinger.lean",
+      161
+    ],
+    "NestedFlow.Schrodinger.tdir": [
+      "lean/NestedFlow/Schrodinger.lean",
+      97
+    ],
+    "NestedFlow.Selection.Sym3": [
+      "lean/NestedFlow/Selection.lean",
+      34
+    ],
+    "NestedFlow.Selection.diagSym": [
+      "lean/NestedFlow/Selection.lean",
+      40
+    ],
+    "NestedFlow.Selection.frobenius": [
+      "lean/NestedFlow/Selection.lean",
+      37
+    ],
+    "NestedFlow.Selection.frobenius_diagSym": [
+      "lean/NestedFlow/Selection.lean",
+      47
+    ],
+    "NestedFlow.Selection.matrix_monomials_linearIndependent": [
+      "lean/NestedFlow/Selection.lean",
+      63
+    ],
+    "NestedFlow.Selection.residuals_eq_zero_iff": [
+      "lean/NestedFlow/Selection.lean",
+      81
+    ],
+    "NestedFlow.Selection.scalar_monomials_linearIndependent": [
+      "lean/NestedFlow/Selection.lean",
+      52
+    ],
+    "NestedFlow.Selection.trace_diagSym": [
+      "lean/NestedFlow/Selection.lean",
+      43
+    ],
+    "NestedFlow.StrainParts.finrank_range_ttMap": [
+      "lean/NestedFlow/StrainParts.lean",
+      187
+    ],
+    "NestedFlow.StrainParts.strainAmp": [
+      "lean/NestedFlow/StrainParts.lean",
+      198
+    ],
+    "NestedFlow.StrainParts.strainAmp_divergence": [
+      "lean/NestedFlow/StrainParts.lean",
+      203
+    ],
+    "NestedFlow.StrainParts.sum_ttIndex_diag": [
+      "lean/NestedFlow/StrainParts.lean",
+      161
+    ],
+    "NestedFlow.StrainParts.trace_transverseProj": [
+      "lean/NestedFlow/StrainParts.lean",
+      78
+    ],
+    "NestedFlow.StrainParts.trace_transverseProj_mul_mul_transverseProj": [
+      "lean/NestedFlow/StrainParts.lean",
+      83
+    ],
+    "NestedFlow.StrainParts.trace_transverseProj_mul_transpose_mul_transverseProj": [
+      "lean/NestedFlow/StrainParts.lean",
+      88
+    ],
+    "NestedFlow.StrainParts.trace_ttMap": [
+      "lean/NestedFlow/StrainParts.lean",
+      178
+    ],
+    "NestedFlow.StrainParts.trace_ttMap_apply_eq_zero": [
+      "lean/NestedFlow/StrainParts.lean",
+      154
+    ],
+    "NestedFlow.StrainParts.transverseProj": [
+      "lean/NestedFlow/StrainParts.lean",
+      34
+    ],
+    "NestedFlow.StrainParts.transverseProj_mulVec_self": [
+      "lean/NestedFlow/StrainParts.lean",
+      68
+    ],
+    "NestedFlow.StrainParts.transverseProj_mul_self": [
+      "lean/NestedFlow/StrainParts.lean",
+      64
+    ],
+    "NestedFlow.StrainParts.transverseProj_symm": [
+      "lean/NestedFlow/StrainParts.lean",
+      57
+    ],
+    "NestedFlow.StrainParts.transverseProj_transpose": [
+      "lean/NestedFlow/StrainParts.lean",
+      53
+    ],
+    "NestedFlow.StrainParts.ttIndex": [
+      "lean/NestedFlow/StrainParts.lean",
+      37
+    ],
+    "NestedFlow.StrainParts.ttMap": [
+      "lean/NestedFlow/StrainParts.lean",
+      42
+    ],
+    "NestedFlow.StrainParts.ttMap_apply": [
+      "lean/NestedFlow/StrainParts.lean",
+      96
+    ],
+    "NestedFlow.StrainParts.ttMap_mulVec_eq_zero_and_vecMul_eq_zero": [
+      "lean/NestedFlow/StrainParts.lean",
+      139
+    ],
+    "NestedFlow.StrainParts.ttMap_strainAmp_eq_zero": [
+      "lean/NestedFlow/StrainParts.lean",
+      211
+    ],
+    "NestedFlow.StrainParts.ttMap_strainAmp_sub_smul": [
+      "lean/NestedFlow/StrainParts.lean",
+      231
+    ],
+    "NestedFlow.StrainParts.ttMap_ttMap": [
+      "lean/NestedFlow/StrainParts.lean",
+      108
+    ],
+    "NestedFlow.TwoDrifts.HasPd": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      48
+    ],
+    "NestedFlow.TwoDrifts.Spacetime": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      35
+    ],
+    "NestedFlow.TwoDrifts.acceleration": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      134
+    ],
+    "NestedFlow.TwoDrifts.acceleration_eq": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      259
+    ],
+    "NestedFlow.TwoDrifts.add": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      72
+    ],
+    "NestedFlow.TwoDrifts.bohm": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      139
+    ],
+    "NestedFlow.TwoDrifts.bohm_eq": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      194
+    ],
+    "NestedFlow.TwoDrifts.congr_deriv": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      68
+    ],
+    "NestedFlow.TwoDrifts.const_mul": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      80
+    ],
+    "NestedFlow.TwoDrifts.current": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      126
+    ],
+    "NestedFlow.TwoDrifts.div": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      90
+    ],
+    "NestedFlow.TwoDrifts.div_const": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      96
+    ],
+    "NestedFlow.TwoDrifts.drift": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      130
+    ],
+    "NestedFlow.TwoDrifts.drift_eq": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      252
+    ],
+    "NestedFlow.TwoDrifts.half_sum_sub_grad_eq_grad_hamiltonJacobi": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      298
+    ],
+    "NestedFlow.TwoDrifts.hamiltonJacobi": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      143
+    ],
+    "NestedFlow.TwoDrifts.hasPd_bohm": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      213
+    ],
+    "NestedFlow.TwoDrifts.hasPd_hamiltonJacobi": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      281
+    ],
+    "NestedFlow.TwoDrifts.hasPd_osmotic": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      160
+    ],
+    "NestedFlow.TwoDrifts.hasPd_osmotic_time": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      169
+    ],
+    "NestedFlow.TwoDrifts.hasPd_pd": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      64
+    ],
+    "NestedFlow.TwoDrifts.hasPd_pd_osmotic": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      179
+    ],
+    "NestedFlow.TwoDrifts.mul": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      84
+    ],
+    "NestedFlow.TwoDrifts.osmotic": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      122
+    ],
+    "NestedFlow.TwoDrifts.osmotic_eq": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      154
+    ],
+    "NestedFlow.TwoDrifts.osmotic_terms_eq_neg_grad_bohm": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      232
+    ],
+    "NestedFlow.TwoDrifts.pd": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      44
+    ],
+    "NestedFlow.TwoDrifts.pd_eq": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      60
+    ],
+    "NestedFlow.TwoDrifts.sdir": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      41
+    ],
+    "NestedFlow.TwoDrifts.slap": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      52
+    ],
+    "NestedFlow.TwoDrifts.sq": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      100
+    ],
+    "NestedFlow.TwoDrifts.sqrt": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      105
+    ],
+    "NestedFlow.TwoDrifts.sub": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      76
+    ],
+    "NestedFlow.TwoDrifts.sum": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      111
+    ],
+    "NestedFlow.TwoDrifts.tdir": [
+      "lean/NestedFlow/TwoDrifts.lean",
+      38
+    ],
+    "NestedFlow.WalkResolvent.adjacency": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      54
+    ],
+    "NestedFlow.WalkResolvent.adjacency_mulVec": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      97
+    ],
+    "NestedFlow.WalkResolvent.adjacency_mul_apply": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      67
+    ],
+    "NestedFlow.WalkResolvent.adjacency_nonneg": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      129
+    ],
+    "NestedFlow.WalkResolvent.adjacency_pow_apply": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      83
+    ],
+    "NestedFlow.WalkResolvent.bareCoefficient": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      236
+    ],
+    "NestedFlow.WalkResolvent.card_walks_succ": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      75
+    ],
+    "NestedFlow.WalkResolvent.exp_neg_bareCoefficient_mul": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      239
+    ],
+    "NestedFlow.WalkResolvent.hasSum_card_walks": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      224
+    ],
+    "NestedFlow.WalkResolvent.hasSum_pow_smul_adjacency": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      184
+    ],
+    "NestedFlow.WalkResolvent.hasSum_pow_smul_adjacency_resolvent": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      215
+    ],
+    "NestedFlow.WalkResolvent.lapMatrix": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      63
+    ],
+    "NestedFlow.WalkResolvent.lapMatrix_mulVec": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      105
+    ],
+    "NestedFlow.WalkResolvent.latticeLap": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      37
+    ],
+    "NestedFlow.WalkResolvent.latticeStep": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      33
+    ],
+    "NestedFlow.WalkResolvent.linfty_opNorm_adjacency": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      137
+    ],
+    "NestedFlow.WalkResolvent.norm_sum_range_sub_inv_le": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      151
+    ],
+    "NestedFlow.WalkResolvent.smul_neg_lapMatrix_add_eq": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      114
+    ],
+    "NestedFlow.WalkResolvent.smul_neg_lapMatrix_add_mul_inv": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      199
+    ],
+    "NestedFlow.WalkResolvent.sq_eq_of_bareCoefficient": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      245
+    ],
+    "NestedFlow.WalkResolvent.sum_adjacency_apply": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      123
+    ],
+    "NestedFlow.WalkResolvent.unitStep": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      50
+    ],
+    "NestedFlow.WalkResolvent.walks": [
+      "lean/NestedFlow/WalkResolvent.lean",
+      59
+    ]
+  }
+}

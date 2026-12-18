@@ -1,0 +1,69 @@
+{
+ "working": "workings/half_sum_components.py",
+ "passed": 6,
+ "failed": 0,
+ "seconds": 0.6,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/half_sum_components.py": "eeb740a545586c9f05ce53ba1b1c6ee491b17b10f738971cd3ee184eff419f74"
+ },
+ "checks": [
+  {
+   "step": "step.static_pair.half_sum",
+   "name": "line",
+   "route": "second",
+   "label": "in one dimension the half sum of the mean accelerations of v ± u is v_τ + vv′ + uu′ + (λ/2)u″, and for u = (λ/2)n′/n, uu′ + (λ/2)u″ = −Q′",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.static_pair.half_sum",
+   "name": "space",
+   "route": "second",
+   "label": "in three dimensions, along x, y and z, the same two identities with every component written out",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.static_pair.flux",
+   "name": "line",
+   "route": "second",
+   "label": "in one dimension nv² − τ_c = n(v² − u²) + (λ²/4)n″, and ∂_τ(nv) + (nv² − τ_c)′ − nV′ is v times continuity plus n times Euler with (V + Q)′",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.static_pair.flux",
+   "name": "space",
+   "route": "second",
+   "label": "in three dimensions the nine entries of nvv − τ_c, written out along x, y and z, are those of n(vv − uu) + (λ²/4)I∇²n",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.4
+  },
+  {
+   "step": "step.static_pair.isotropic",
+   "name": "line",
+   "route": "second",
+   "label": "in one dimension n(λ/2)u″ = (λ²/4)(n‴ − 3n′n″/n + 2n′³/n²) and nuu′ = (λ²/4)(n′n″/n − n′³/n²): n‴ enters only the first, with the isotropic part’s coefficient λ²/4; their sum is −τ_c′; for n = e^{−x²}, u = −λx, so u″ = 0, while (λ²/4)n‴ is not zero",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.5
+  },
+  {
+   "step": "step.schrodinger.closure",
+   "name": "components",
+   "route": "second",
+   "label": "written out along x, y and z, ∂_xτ_xx + ∂_yτ_xy + ∂_zτ_xz = n∂_xQ and its two companions hold, and the osmotic velocity’s curl vanishes component by component",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.5
+  }
+ ],
+ "displays": []
+}

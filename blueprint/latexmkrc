@@ -1,0 +1,5 @@
+# leanblueprint's latexmk configuration for the PDF, set to LuaLaTeX so that print.tex can omit the PDF's dates; the
+# environment's LATEXFLAGS, where it is set, passes options to lualatex.
+$pdf_mode = 4;
+$lualatex = 'lualatex -interaction=nonstopmode -halt-on-error ' . ($ENV{'LATEXFLAGS'} // '') . ' %O %S';
+@default_files = ('print.tex');

@@ -1,0 +1,172 @@
+{
+ "working": "workings/twist_flux.py",
+ "passed": 14,
+ "failed": 0,
+ "seconds": 21.5,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/twist_flux.py": "d52c953ea6c94294e9d89a28719ecf99924c0335b4410fb730ee1beaabc17f29"
+ },
+ "checks": [
+  {
+   "step": "step.twist_flux.planar",
+   "name": "core",
+   "route": "first",
+   "label": "about a core where the components wind N₁ and N₂ times, Π = κ_φ(∂_yφ, −∂_xφ) has no divergence away from the core, and its flux through a circle about it is 2πκ_φ(N₁ − N₂), for every radius",
+   "pass": true,
+   "detail": "divergence terms left 0; flux terms left 0",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.twist_flux.planar",
+   "name": "stokes",
+   "route": "second",
+   "label": "Π·n dl = κ_φ dφ along every closed curve, for every φ, so the flux is κ_φ times φ’s change around it: on a square about one core and beside another, 2πκ_φ times the enclosed core’s winding alone",
+   "pass": true,
+   "detail": "enclosed core 1; outside core 0",
+   "seconds": 8.7
+  },
+  {
+   "step": "step.twist_flux.line",
+   "name": "line",
+   "route": "first",
+   "label": "in three dimensions, about the line where φ = N arg(x + iy) winds, the planar form is κ_φN(x, y, 0)/(x² + y²), with no divergence off the line: its flux through a cylinder of length h about the line is 2πκ_φNh, a line’s, and through a sphere of radius R about a point of the line 4πκ_φNR, growing with R: no point charge",
+   "pass": true,
+   "detail": "",
+   "seconds": 8.8
+  },
+  {
+   "step": "step.twist_flux.line",
+   "name": "chord",
+   "route": "second",
+   "label": "the line’s charge per unit length, κ_φ times φ’s change around it, 2πκ_φN, times the chord 2R the sphere holds gives the same 4πκ_φNR",
+   "pass": true,
+   "detail": "",
+   "seconds": 8.9
+  },
+  {
+   "step": "step.twist_flux.one_phase",
+   "name": "turned",
+   "route": "first",
+   "label": "for one phase θ single-valued on the sphere, the planar form turned about any direction e, κ_φ∇θ × e, has zero flux through it, on three phases, one singular at the centre, and four directions",
+   "pass": true,
+   "detail": "fluxes 12",
+   "seconds": 18.6
+  },
+  {
+   "step": "step.twist_flux.one_phase",
+   "name": "gradient",
+   "route": "first",
+   "label": "the gradient κ_φ∇θ of θ = −Q/r has flux 4πκ_φQ through every sphere about 0, for every real Q: a point flux whose size is θ’s, not a winding, since θ’s change around every loop is zero",
+   "pass": true,
+   "detail": "",
+   "seconds": 18.6
+  },
+  {
+   "step": "step.twist_flux.one_phase",
+   "name": "divergence",
+   "route": "second",
+   "label": "for every θ and e the divergence of κ_φ∇θ × e = κ_φ∇ × (θe) is zero, so wherever θ is single-valued and smooth on a closed surface the flux through it is zero",
+   "pass": true,
+   "detail": "",
+   "seconds": 18.6
+  },
+  {
+   "step": "step.twist_flux.two_components",
+   "name": "hedgehog",
+   "route": "first",
+   "label": "ψ = (cos θ/2, e^{iϕ} sin θ/2) gives n = x/|x|, whose flux is (κ_φ/2)x/|x|³, Coulomb’s field, with flux 2πκ_φ through every sphere about 0; but on the axis below, θ = π, ψ = (0, e^{iϕ}) depends on ϕ: its components are not single-valued there",
+   "pass": true,
+   "detail": "",
+   "seconds": 18.9
+  },
+  {
+   "step": "step.twist_flux.two_components",
+   "name": "layer",
+   "route": "first",
+   "label": "across a layer where n turns from the south pole below to the north above, at polar angle f(z), with azimuth φ(x, y), Π = −(1/2) sin f f′(z) κ_φ(∂_yφ, −∂_xφ, 0), so the flux the layer carries is the planar form exactly",
+   "pass": true,
+   "detail": "across 1",
+   "seconds": 19.2
+  },
+  {
+   "step": "step.twist_flux.two_components",
+   "name": "single-valued",
+   "route": "first",
+   "label": "for components single-valued and never both zero on the sphere, n’s degree is zero: on (z + ix, y + 1/2) and (x + iy, z), the flux through the unit sphere by quadrature is 2πκ_φ times a degree within 10⁻⁹ of zero",
+   "pass": true,
+   "detail": "degree 0; degree 0",
+   "seconds": 20.2
+  },
+  {
+   "step": "step.twist_flux.two_components",
+   "name": "preimages",
+   "route": "second",
+   "label": "each degree as the signed count of the points carried to a regular value: two points of opposite sign for each single-valued example, so zero; for the hedgehog one point of sign one at every regular value, its Jacobian n·(∂_θn × ∂_ϕn) being sin θ > 0 away from the poles",
+   "pass": true,
+   "detail": "points 2; points 2",
+   "seconds": 20.3
+  },
+  {
+   "step": "step.twist_flux.gauss",
+   "name": "point",
+   "route": "first",
+   "label": "Maxwell’s time component carries a point charge: Π = ε₀E = q x/(4π|x|³) has no divergence away from it and flux q through every sphere about it, for every q",
+   "pass": true,
+   "detail": "",
+   "seconds": 20.4
+  },
+  {
+   "step": "step.twist_flux.gauss",
+   "name": "phase alone",
+   "route": "first",
+   "label": "a change of the phase S → S + λζ with its connection, A_μ → A_μ + (mλ/q)∂_μζ, leaves F = dA, and so Π, unchanged for every ζ: Π is no function of the phase alone",
+   "pass": true,
+   "detail": "",
+   "seconds": 20.4
+  },
+  {
+   "step": "step.twist_flux.gauss",
+   "name": "cube",
+   "route": "second",
+   "label": "the same flux q through a cube about the charge, each face carrying a sixth, the inner integral in closed form and the outer by quadrature to 10⁻³⁰",
+   "pass": true,
+   "detail": "faces 6",
+   "seconds": 21.5
+  }
+ ],
+ "displays": [
+  {
+   "key": "display.twist_flux.planar",
+   "step": "step.twist_flux.planar",
+   "file": "paper/displays/display.twist_flux.planar.tex",
+   "sha256": "d4df3fc681fbbd9da109f55281273c52ecce67f449c2a5ab23632e6ce273cbee"
+  },
+  {
+   "key": "display.twist_flux.line",
+   "step": "step.twist_flux.line",
+   "file": "paper/displays/display.twist_flux.line.tex",
+   "sha256": "dc29cafc2db91b3d030e985b2e2a4d684399a33c0eaa27f80314fac7d35a41e2"
+  },
+  {
+   "key": "display.twist_flux.two_components",
+   "step": "step.twist_flux.two_components",
+   "file": "paper/displays/display.twist_flux.two_components.tex",
+   "sha256": "61df754824d8fc73c00c73b6672dc380cf4d29e98f9b7450d9408db9fa7b8911"
+  },
+  {
+   "key": "display.twist_flux.layer",
+   "step": "step.twist_flux.two_components",
+   "file": "paper/displays/display.twist_flux.layer.tex",
+   "sha256": "1301a4705253724525597221d51cf566db4af97b5a132484b4bad49482ddf0e3"
+  },
+  {
+   "key": "display.twist_flux.hedgehog",
+   "step": "step.twist_flux.two_components",
+   "file": "paper/displays/display.twist_flux.hedgehog.tex",
+   "sha256": "3b7e905cdc19d24320ad5ecf9611f15aa314b54653b77f91229537d9ca3a515a"
+  }
+ ]
+}

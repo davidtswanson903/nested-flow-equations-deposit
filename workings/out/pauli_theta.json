@@ -1,0 +1,60 @@
+{
+ "working": "workings/pauli_theta.py",
+ "passed": 5,
+ "failed": 0,
+ "seconds": 0.3,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/pauli_theta.py": "ba64ad92fcab83296ca1646421b8c640a31e12e339d0add0a19f246171a7010e"
+ },
+ "checks": [
+  {
+   "step": "step.two_components.square",
+   "name": "identity",
+   "route": "first",
+   "label": "(σ·π)² = π² − qħ σ·B for π = p − qA, p = −iħ∇, B = ∇ × A, on every two-component u: the first-order form squares to Pauli’s operator with the magnetic coupling of g = 2",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.two_components.square",
+   "name": "numeric",
+   "route": "second",
+   "label": "for A = (yz + sin x, x² − z, x cos y), u = (e^(−x²−y²)(1 + iz), (x + 2iy)cos z), q = 0.8, ħ = 1.1, at (0.3, −0.4, 0.7): both sides by numerical differentiation agree within 10⁻¹⁵",
+   "pass": true,
+   "detail": "largest difference 2.47e-31",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.nonabelian_twist.theta",
+   "name": "odd",
+   "route": "first",
+   "label": "under A₀(t, x) → A₀(−t, x), A(t, x) → −A(−t, x), E(t, x) → E(−t, x) and B(t, x) → −B(−t, x), so E·B → −E·B: the θ-term’s density is odd under time reversal",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.2
+  },
+  {
+   "step": "step.nonabelian_twist.theta",
+   "name": "total_derivative",
+   "route": "first",
+   "label": "for one connection ε^{μνρσ}F_μνF_ρσ = −8E·B (ε^{0123} = 1, signature (+, −, −, −)) = 4∂_μ(ε^{μνρσ}A_ν∂_ρA_σ): a total derivative, entering no equation of the connection",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  },
+  {
+   "step": "step.nonabelian_twist.theta",
+   "name": "numeric",
+   "route": "second",
+   "label": "for A₀ = tx + y², A = (t²z + y, x sin t + zx, tyz), E·B of the reversed connection at (t, x) is minus E·B at (−t, x), at two points, within 10⁻¹²",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.3
+  }
+ ],
+ "displays": []
+}

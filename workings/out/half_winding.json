@@ -1,0 +1,78 @@
+{
+ "working": "workings/half_winding.py",
+ "passed": 7,
+ "failed": 0,
+ "seconds": 0.2,
+ "python": "3.14.7",
+ "sympy": "1.14.0",
+ "sources": {
+  "workings/adm.py": "ed29c07dd800e8b091e167e53e7d1c4a713493963ae7a88b6af5feda802e25d2",
+  "workings/half_winding.py": "61a63c170a86553d1566a2423c1a9af1b0a584beebf640ab64db87d4234222cb"
+ },
+ "checks": [
+  {
+   "step": "step.single_valuedness.half_winding",
+   "name": "continuity",
+   "route": "first",
+   "label": "n = r and v = (λ/2r)φ̂, static, solve continuity: ∇·(nv) = 0",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.single_valuedness.half_winding",
+   "name": "quantum_potential",
+   "route": "first",
+   "label": "Q = −(λ²/2)∇²√n/√n = −λ²/(8r²)",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.0
+  },
+  {
+   "step": "step.single_valuedness.half_winding",
+   "name": "euler",
+   "route": "first",
+   "label": "and Euler’s equation at V = 0: v·∇v = −(λ²/4r³)r̂ is balanced by ∇Q = (λ²/4r³)r̂",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.single_valuedness.half_winding",
+   "name": "potential",
+   "route": "first",
+   "label": "v = ∇S with S = λφ/2 wherever φ is continuous, so v is a potential flow off the cut",
+   "pass": true,
+   "detail": "",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.single_valuedness.half_winding",
+   "name": "circulation",
+   "route": "first",
+   "label": "the circulation about every circle centred at the origin is πλ, winding ½, outside 2πλℤ, so no single-valued ψ = √n e^{iS/λ} has these n and v",
+   "pass": true,
+   "detail": "pi*lambda",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.single_valuedness.half_winding",
+   "name": "differences",
+   "route": "second",
+   "label": "at four sample points the continuity and Euler residuals by central differences, Q itself by differences of √n, are below 10⁻⁵",
+   "pass": true,
+   "detail": "largest 2.2e-06",
+   "seconds": 0.1
+  },
+  {
+   "step": "step.single_valuedness.half_winding",
+   "name": "quadrature",
+   "route": "second",
+   "label": "the circulation by the midpoint rule about circles of radii 0.3, 1 and 4 is π at λ = 1, to 10⁻¹⁰",
+   "pass": true,
+   "detail": "3.141592653590, 3.141592653590, 3.141592653590",
+   "seconds": 0.1
+  }
+ ],
+ "displays": []
+}
